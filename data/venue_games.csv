@@ -1,0 +1,1253 @@
+wikidata,name,games,kind,lat,lon,linear,km_from_centre
+Q1133297,Athens Lawn Tennis Club,1896 Summer,built,37.97,23.73444444,False,0.2
+Q1133291,Bay of Zea,1896 Summer,open,37.9375,23.64861111,False,8.3
+Q478518,Kallithea,1896 Summer,area,37.95,23.7,False,3.6
+Q478518,Kallithea,2004 Summer,area,37.95,23.7,False,4.0
+Q212150,"Marathon, Greece",1896 Summer,area,38.15333333,23.96194444,False,28.6
+Q212150,"Marathon, Greece",2004 Summer,area,38.15333333,23.96194444,False,28.2
+Q1043946,Neo Phaliron Velodrome,1896 Summer,built,37.94616944,23.66453611,False,6.6
+Q208811,Panathenaic Stadium,1896 Summer,built,37.96833333,23.74111111,False,0.6
+Q208811,Panathenaic Stadium,2004 Summer,built,37.96833333,23.74111111,False,1.2
+Q147478,Zappeion,1896 Summer,built,37.97138889,23.73638889,False,0.4
+Q259463,7th arrondissement of Paris,1900 Summer,area,48.85916667,2.31277778,False,3.9
+Q209626,Bois de Boulogne,1900 Summer,open,48.86,2.25,False,0.7
+Q271639,Bois de Vincennes,1900 Summer,open,48.82806944,2.43291667,False,13.3
+Q172455,Boulogne-Billancourt,1900 Summer,area,48.8352,2.2409,False,3.3
+Q180871,Compiègne,1900 Summer,area,49.4149,2.8231,False,73.9
+Q42810,Le Havre,1900 Summer,area,49.49,0.1,False,171.8
+Q42810,Le Havre,1924 Summer,area,49.49,0.1,False,173.0
+Q275371,Meulan-en-Yvelines,1900 Summer,area,49.0067,1.9072,False,30.3
+Q275371,Meulan-en-Yvelines,1924 Summer,area,49.0067,1.9072,False,31.5
+Q48958,Neuilly-sur-Seine,1900 Summer,area,48.8881,2.2686,False,3.0
+Q234743,Puteaux,1900 Summer,area,48.885,2.2389,False,3.0
+Q3473975,Satory,1900 Summer,area,48.78638889,2.11194444,False,13.7
+Q1471,Seine,1900 Summer,open,49.43388889,0.20666667,True,
+Q1471,Seine,1924 Summer,open,49.43388889,0.20666667,True,
+Q1471,Seine,2024 Summer,open,49.43388889,0.20666667,True,
+Q818517,Tuileries Garden,1900 Summer,open,48.8639,2.3261,False,4.9
+Q818517,Tuileries Garden,2024 Summer,open,48.8639,2.3261,False,1.6
+Q420494,Vélodrome de Vincennes,1900 Summer,built,48.82633056,2.41152778,False,11.8
+Q420494,Vélodrome de Vincennes,1924 Summer,built,48.82633056,2.41152778,False,10.5
+Q5184767,Creve Coeur Lake Memorial Park,1904 Summer,open,38.714,-90.486,False,16.6
+Q594411,Forest Park (St. Louis),1904 Summer,open,38.6389,-90.2846,False,2.7
+Q14704289,Francis Gymnasium,1904 Summer,built,38.64880556,-90.31475,False,0.1
+Q1140737,Francis Olympic Field,1904 Summer,built,38.64777778,-90.31361111,False,0.1
+Q5567712,Glen Echo Country Club,1904 Summer,built,38.70111111,-90.30055556,False,5.9
+Q815369,All England Lawn Tennis and Croquet Club,1908 Summer,built,51.43416667,-0.21444444,False,6.0
+Q815369,All England Lawn Tennis and Croquet Club,2012 Summer,built,51.43416667,-0.21444444,False,17.8
+Q124917493,"City St George's, University of London",1908 Summer,area,51.5278,-0.1023,False,9.7
+Q5944776,Hunters Quay,1908 Summer,area,55.970717,-4.9115818,False,585.8
+Q1638472,The Hurlingham Club,1908 Summer,built,51.46694444,-0.20083333,False,2.9
+Q21474154,National Shooting Centre,1908 Summer,built,51.3113,-0.6554,False,35.6
+Q21474154,National Shooting Centre,1948 Summer,built,51.3113,-0.6554,False,32.1
+Q3921940,Prince's Skating Club,1908 Summer,built,51.501,-0.166,False,4.5
+Q1748936,Queen's Club,1908 Summer,built,51.4875,-0.21166667,False,1.1
+Q105883428,Royal Victoria Yacht Club (England),1908 Summer,built,,,False,
+Q1143832,The Solent,1908 Summer,open,50.78666667,-1.295,False,107.8
+Q502233,Southampton Water,1908 Summer,open,50.85611111,-1.3475,False,105.0
+Q7904060,Uxendon Shooting School Club,1908 Summer,built,51.5725,-0.28555556,False,10.3
+Q876286,White City Stadium,1908 Summer,built,51.5136,-0.2274,False,2.9
+Q2218918,Barkarby,1912 Summer,area,59.40027778,17.8625,False,12.5
+Q1232282,Djurgårdsbrunnsviken,1912 Summer,open,59.33111111,18.10888889,False,3.5
+Q5511468,Fältrittklubben,1912 Summer,built,59.351637,18.085985,False,2.3
+Q6349553,Kaknäs,1912 Summer,area,59.33588,18.14273,False,5.3
+Q201002,Liljeholmen,1912 Summer,area,59.31,18.0225,False,3.9
+Q15176488,Lindarängen,1912 Summer,area,59.33836111,18.10316667,False,3.0
+Q184492,Mälaren,1912 Summer,open,59.5,17.2,False,51.2
+Q738338,Nynäshamn,1912 Summer,area,58.9,17.95,False,49.5
+Q8079065,Östermalms IP,1912 Summer,built,59.34722222,18.08361111,False,2.0
+Q7386074,Råsunda IP,1912 Summer,built,59.36274167,17.99630833,False,3.9
+Q727078,Stockholm Olympic Stadium,1912 Summer,built,59.34527778,18.07916667,False,1.7
+Q727078,Stockholm Olympic Stadium,1956 Summer,built,59.34527778,18.07916667,False,15597.3
+Q4266901,Tranebergs Idrottsplats,1912 Summer,built,59.3347,17.98810556,False,3.6
+Q12892,Antwerp,1920 Summer,area,51.21777778,4.40027778,False,3.8
+Q220003,Antwerp Zoo,1920 Summer,built,51.21638889,4.42333333,False,4.2
+Q3414956,Royal Beerschot THC,1920 Summer,built,51.1411,4.43279,False,5.6
+Q2054357,Beverloo Camp,1920 Summer,open,,,False,
+Q2117579,Brussels–Scheldt Maritime Canal,1920 Summer,open,51.028,4.357,True,
+Q2429651,Egmont Palace,1920 Summer,built,50.83861111,4.35777778,False,38.5
+Q5897702,Hoogboom Military Camp,1920 Summer,built,,,False,
+Q338137,IJ (Amsterdam),1920 Summer,open,52.38083333,4.94388889,True,
+Q338137,IJ (Amsterdam),1928 Summer,open,52.38083333,4.94388889,True,
+Q3495665,Joseph Marien Stadium,1920 Summer,built,50.81777778,4.32916667,False,41.0
+Q1711746,Jules Ottenstadion,1920 Summer,built,51.03138889,3.76611111,False,46.8
+Q1892753,Nachtegalen Park,1920 Summer,open,51.18388889,4.40777778,False,1.2
+Q1057087,Olympisch Stadion (Antwerp),1920 Summer,built,51.185,4.38222222,False,0.6
+Q12996,Ostend,1920 Summer,area,51.22583333,2.91944444,False,102.6
+Q7126606,Palais de Glace d'Anvers,1920 Summer,built,,,False,
+Q7596186,Stade Nautique d'Antwerp,1920 Summer,built,,,False,
+Q7596290,Stadion Broodstraat,1920 Summer,built,51.2327003,4.471575,False,7.8
+Q7944519,Garden City Velodrome,1920 Summer,built,,,False,
+Q3135866,Auteuil Hippodrome,1924 Summer,built,48.85197222,2.25844444,False,2.1
+Q1320249,Stade Bauer,1924 Summer,built,48.90583333,2.34083333,False,6.4
+Q2935242,Camp de Châlons,1924 Summer,open,49.12416667,4.37861111,False,155.8
+Q2968405,Château de Bagatelle,1924 Summer,built,48.87166667,2.24722222,False,2.5
+Q182872,Fontainebleau,1924 Summer,area,48.4097,2.7025,False,59.3
+Q135265,Issy-les-Moulineaux,1924 Summer,area,48.8239,2.27,False,4.5
+Q6507700,Le Stand de Tir de Versailles,1924 Summer,built,48.8022,2.1139,False,13.9
+Q3389213,Piscine des Tourelles,1924 Summer,built,48.8754,2.4062,False,9.4
+Q3135925,Saint-Cloud Racecourse,1924 Summer,built,48.85694444,2.20277778,False,5.7
+Q3210514,Stade Bergeyre,1924 Summer,built,48.87722222,2.37694444,False,7.3
+Q7596189,Stade Olympique de Reims,1924 Summer,built,,,False,
+Q1546200,Stade Pershing,1924 Summer,built,48.83027778,2.45638889,False,13.5
+Q1274969,Vélodrome d'Hiver,1924 Summer,built,48.8538,2.2889,False,1.4
+Q754502,Stade Yves-du-Manoir,1924 Summer,built,48.92944444,2.24805556,False,7.6
+Q754502,Stade Yves-du-Manoir,2024 Summer,built,48.92944444,2.24805556,False,9.3
+Q16670201,Piste de Bobsleigh des Pellerins,1924 Winter,built,45.91527778,6.87194444,False,0.0
+Q2346436,Stade Olympique de Chamonix,1924 Winter,built,45.92666667,6.87388889,False,1.3
+Q1784243,Tremplin Olympique du Mont,1924 Winter,built,45.89833333,6.84194444,False,3.0
+Q992,Amersfoort,1928 Summer,area,52.15,5.38333333,False,40.6
+Q727,Amsterdam,1928 Summer,area,52.37277778,4.89361111,False,3.5
+Q9934,Hilversum,1928 Summer,area,52.23333333,5.16666667,False,23.2
+Q6435782,Krachtsportgebouw,1928 Summer,built,52.343196,4.856771,False,1.4
+Q2114978,Monnikenhuize,1928 Summer,built,51.994167,5.931111,False,81.7
+Q7085078,Old Stadion (Amsterdam),1928 Summer,built,52.344506,4.859717,False,1.2
+Q7089133,Olympic Sports Park Swim Stadium,1928 Summer,built,52.347611,4.856061,False,1.5
+Q503319,Olympic Stadium (Amsterdam),1928 Summer,built,52.34333333,4.85416667,False,1.5
+Q7431200,Schermzaal,1928 Summer,built,,,False,
+Q1024903,"Sloten, Amsterdam",1928 Summer,area,52.34194444,4.79694444,False,5.4
+Q668094,Sparta Stadion Het Kasteel,1928 Summer,built,51.919485,4.433619,False,56.0
+Q184374,Zeeburg,1928 Summer,area,52.36666667,4.96666667,False,6.6
+Q228655,Zuiderzee,1928 Summer,open,52.7,5.4,False,53.2
+Q647714,Cresta Run,1928 Winter,built,46.5025749,9.8450459,False,0.1
+Q647714,Cresta Run,1948 Winter,built,46.5025749,9.8450459,False,0.3
+Q666520,Olympiaschanze,1928 Winter,built,46.475182,9.824156,False,3.3
+Q666520,Olympiaschanze,1948 Winter,built,46.475182,9.824156,False,3.2
+Q68986,St. Moritz,1928 Winter,area,46.49722222,9.83777778,False,0.7
+Q68986,St. Moritz,1948 Winter,area,46.49722222,9.83777778,False,0.5
+Q68986,St. Moritz,2020 Youth Winter,area,46.49722222,9.83777778,False,236.6
+Q2455367,St. Moritz Olympic Ice Rink,1928 Winter,built,46.5014,9.8497,False,0.4
+Q2455367,St. Moritz Olympic Ice Rink,1948 Winter,built,46.5014,9.8497,False,0.6
+Q685571,St. Moritz-Celerina Olympic Bobrun,1928 Winter,built,46.501516,9.847418,False,0.2
+Q685571,St. Moritz-Celerina Olympic Bobrun,1948 Winter,built,46.501516,9.847418,False,0.5
+Q804862,"Baldwin Hills, Los Angeles",1932 Summer,area,34.013,-118.357,False,6.6
+Q909975,"Brentwood, Los Angeles",1932 Summer,area,34.05194444,-118.47444444,False,17.9
+Q550419,California State Route 1,1932 Summer,open,,,True,
+Q758077,California State Route 118,1932 Summer,open,,,True,
+Q805432,California State Route 232,1932 Summer,open,,,True,
+Q49300816,Colorado Lagoon,1932 Summer,open,33.7719,-118.134,False,30.4
+Q5368570,"Elysian Park, Los Angeles",1932 Summer,area,34.08055556,-118.24138889,False,8.4
+Q5407079,Exposition Park (urban park),1932 Summer,open,34.014659,-118.287177,False,0.2
+Q5407079,Exposition Park (urban park),1984 Summer,open,34.014659,-118.287177,False,1.1
+Q5407079,Exposition Park (urban park),2028 Summer,open,34.014659,-118.287177,False,4.0
+Q6411548,"Exposition Park, Los Angeles",1932 Summer,area,34.01467,-118.28509,False,0.0
+Q6411548,"Exposition Park, Los Angeles",1984 Summer,area,34.01467,-118.28509,False,1.0
+Q867163,Grand Olympic Auditorium,1932 Summer,built,34.0341,-118.268,False,2.7
+Q6456926,LA84 Foundation/John C. Argue Swim Stadium,1932 Summer,built,34.01229,-118.28951,False,0.5
+Q6672307,Long Beach Marine Stadium,1932 Summer,built,33.7611,-118.1216,False,32.0
+Q6672307,Long Beach Marine Stadium,2028 Summer,built,33.7611,-118.1216,False,33.9
+Q849784,Los Angeles Memorial Coliseum,1932 Summer,built,34.01416667,-118.28777778,False,0.3
+Q849784,Los Angeles Memorial Coliseum,1984 Summer,built,34.01416667,-118.28777778,False,1.2
+Q849784,Los Angeles Memorial Coliseum,2028 Summer,built,34.01416667,-118.28777778,False,4.1
+Q1308991,Port of Los Angeles,1932 Summer,open,33.73,-118.2625,False,31.7
+Q1308991,Port of Los Angeles,2028 Summer,open,33.73,-118.2625,False,34.8
+Q7338477,Riverside Drive (Los Angeles),1932 Summer,open,,,True,
+Q7338863,Riviera Country Club,1932 Summer,built,34.05,-118.5,False,20.2
+Q7338863,Riviera Country Club,2028 Summer,built,34.05,-118.5,False,22.0
+Q582280,Rose Bowl (stadium),1932 Summer,built,34.161,-118.168,False,19.5
+Q582280,Rose Bowl (stadium),1984 Summer,built,34.161,-118.168,False,18.6
+Q582280,Rose Bowl (stadium),2028 Summer,built,34.161,-118.168,False,15.7
+Q4551166,Wallis Annenberg Building,1932 Summer,built,34.01571,-118.283386,False,0.2
+Q4272085,"Westchester, Los Angeles",1932 Summer,area,33.95972,-118.39972,False,12.2
+Q107029358,Jack Shea Arena,1932 Winter,built,44.28385,-73.98463339,False,0.2
+Q2588112,James B. Sheffield Olympic Skating Rink,1932 Winter,built,44.28256,-73.984063,False,0.0
+Q2588112,James B. Sheffield Olympic Skating Rink,1980 Winter,built,44.28256,-73.984063,False,2.7
+Q655267,Lake Placid Olympic Ski Jumping Complex,1932 Winter,built,44.2561,-73.964,False,3.3
+Q655267,Lake Placid Olympic Ski Jumping Complex,1980 Winter,built,44.2561,-73.964,False,0.8
+Q131626163,Lake Placid Rink,1932 Winter,built,44.2825,-73.984,False,0.0
+Q3389263,Mt. Van Hoevenberg Olympic Bobsled Run,1932 Winter,built,44.217,-73.925,False,8.7
+Q3389263,Mt. Van Hoevenberg Olympic Bobsled Run,1980 Winter,built,44.217,-73.925,False,6.0
+Q22137273,Olympic Center,1932 Winter,built,44.2832,-73.9856,False,0.1
+Q22137273,Olympic Center,1980 Winter,built,44.2832,-73.9856,False,2.8
+Q155810,AVUS,1936 Summer,built,52.48055556,13.25138889,True,
+Q698126,Bay of Kiel,1936 Summer,open,54.52,10.40666667,False,291.0
+Q698126,Bay of Kiel,1972 Summer,open,54.52,10.40666667,False,702.9
+Q533295,Berliner SV 1892,1936 Summer,built,,,False,
+Q1805169,Langer See,1936 Summer,open,52.40522,13.627102,False,29.0
+Q583555,Dallgow-Döberitz,1936 Summer,area,52.53305556,13.05,False,12.9
+Q685725,Deutschlandhalle,1936 Summer,built,52.50027778,13.26972222,False,2.7
+Q2456562,Döberitz military training area,1936 Summer,open,52.51276667,13.05152222,False,12.7
+Q643857,Grünau (Berlin),1936 Summer,area,52.41666667,13.56666667,False,24.8
+Q5682806,Haus des Deutschen Sports,1936 Summer,built,52.5208,13.2421,False,0.5
+Q549184,Maifeld (Berlin),1936 Summer,built,52.5141,13.2344,False,0.4
+Q880881,Mommsenstadion,1936 Summer,built,52.50083333,13.26416667,False,2.4
+Q1953639,"Murellen mountains, Murellen gorge and Schanzenwald forest",1936 Summer,open,52.5167,13.225,False,1.0
+Q2021465,Olympiapark Berlin,1936 Summer,open,52.516,13.239,False,0.0
+Q2021402,Olympiapark Schwimmstadion Berlin,1936 Summer,built,52.5164,13.2391,False,0.0
+Q151374,Olympiastadion (Berlin),1936 Summer,built,52.51472222,13.23944444,False,0.2
+Q7209505,Police Stadium (Berlin),1936 Summer,built,,,False,
+Q176074,Poststadion,1936 Summer,built,52.53,13.35944444,False,8.3
+Q7378671,Ruhleben internment camp,1936 Summer,open,52.531238,13.2328,False,1.7
+Q320439,Stadion am Gesundbrunnen,1936 Summer,built,52.54998,13.39334,False,11.1
+Q7700305,Tennis Courts (Berlin),1936 Summer,built,52.51722222,13.24944444,False,0.7
+Q7700322,Tennis Stadium (Berlin),1936 Summer,built,52.51722222,13.24944444,False,0.7
+Q644028,Waldbühne,1936 Summer,built,52.51583333,13.22888889,False,0.7
+Q1949,Wannsee,1936 Summer,area,52.41666667,13.15,False,12.6
+Q2021389,Garmisch Olympia Stadium,1936 Winter,built,47.48888889,11.09555556,False,1.3
+Q669932,Große Olympiaschanze,1936 Winter,built,47.48138889,11.11777778,False,1.7
+Q328127,Gudiberg,1936 Winter,open,47.476,11.119,False,1.8
+Q268125,Kreuzeck (Wetterstein),1936 Winter,open,47.45333333,11.08055556,False,2.9
+Q6436892,Kreuzjoch (Wettersteingebirge),1936 Winter,open,47.464,11.075,False,2.2
+Q15264044,Olympia-Kunsteisstadion,1936 Winter,built,47.48888889,11.09555556,False,1.3
+Q254186,Riessersee,1936 Winter,open,47.4775,11.08,False,1.2
+Q646980,Aldershot,1948 Summer,area,51.24833333,-0.76138889,False,42.2
+Q205309,Arsenal Stadium,1948 Summer,built,51.55777778,-0.10277778,False,15.0
+Q5069998,Champion Hill,1948 Summer,built,51.46125,-0.08401,False,13.3
+Q318043,Craven Cottage,1948 Summer,built,51.475,-0.22166667,False,3.6
+Q1130746,Earls Court Exhibition Centre,1948 Summer,built,51.48888889,-0.19777778,False,5.5
+Q1130746,Earls Court Exhibition Centre,2012 Summer,built,51.48888889,-0.19777778,False,13.5
+Q15217697,Finchley Lido,1948 Summer,built,51.6045,-0.1724,False,16.0
+Q619531,Fratton Park,1948 Summer,built,50.79638889,-1.06388889,False,93.5
+Q3110131,Goldstone Ground,1948 Summer,built,50.83808056,-0.17408889,False,71.2
+Q15222104,Green Pond Road,1948 Summer,built,51.59138889,-0.03055556,False,21.2
+Q1546623,Griffin Park,1948 Summer,built,51.48818333,-0.30263889,False,2.4
+Q5664507,Harringay Arena,1948 Summer,built,51.576257,-0.097697,False,16.6
+Q2126703,Herne Hill Velodrome,1948 Summer,built,51.45111111,-0.09138889,False,12.9
+Q28195134,Lynn Road,1948 Summer,built,,,False,
+Q83394,Park Royal,1948 Summer,area,51.529088,-0.281267,False,6.0
+Q7757711,Polytechnic Stadium (London),1948 Summer,built,51.4759,-0.2685,False,0.4
+Q575618,Royal Military Academy Sandhurst,1948 Summer,area,51.34027778,-0.76861111,False,37.4
+Q1066373,Selhurst Park,1948 Summer,built,51.39833333,-0.08555556,False,15.6
+Q146346,"Sudbury, London",1948 Summer,area,51.5537,-0.3199,False,9.3
+Q1136118,Torbay,1948 Summer,area,50.45222222,-3.55694444,False,256.5
+Q7857855,Tweseldown Racecourse,1948 Summer,built,51.26,-0.8175,False,44.7
+Q815571,Wembley Arena,1948 Summer,built,51.55805556,-0.28305556,False,9.2
+Q815571,Wembley Arena,2012 Summer,built,51.55805556,-0.28305556,False,18.3
+Q43279,Wembley Stadium (1923),1948 Summer,built,51.55555556,-0.27972222,False,8.9
+Q186425,White Hart Lane,1948 Summer,built,51.60333333,-0.06583333,False,20.2
+Q3569306,Windsor Great Park,1948 Summer,open,51.43916667,-0.62472222,False,24.6
+Q676149,Piz Nair,1948 Winter,open,46.50625,9.78744444,False,4.2
+Q269541,Arto Tolsa Areena,1952 Summer,built,,,False,
+Q47034,Espoo,1952 Summer,area,60.20555556,24.65555556,False,14.9
+Q202158,Hämeenlinna,1952 Summer,area,60.99444444,24.46666667,False,91.2
+Q3127504,Harmaja,1952 Summer,built,60.10444444,24.97444444,False,11.6
+Q332219,Helsinki Olympic Stadium,1952 Summer,built,60.18694444,24.92722222,False,2.1
+Q5710554,Helsinki Swimming Stadium,1952 Summer,built,60.18883333,24.93094444,False,1.9
+Q1604554,Helsinki Velodrome,1952 Summer,built,60.20277778,24.94277778,False,1.0
+Q3105912,Huopalahti,1952 Summer,area,60.21,24.89,False,2.0
+Q2633668,Käpylä,1952 Summer,area,60.21444444,24.95055556,False,1.7
+Q2004864,Kupittaa Football Stadium,1952 Summer,built,60.44277778,22.29166667,False,147.4
+Q535020,Laakso,1952 Summer,area,60.19166667,24.91666667,False,1.6
+Q6473187,Lahden kisapuisto,1952 Summer,built,60.98638889,25.65027778,False,95.4
+Q28911,Lahti,1952 Summer,area,60.98333333,25.65,False,95.1
+Q385597,Liuskasaari,1952 Summer,open,60.15083333,24.94833333,False,6.2
+Q11880707,Malmi shooting range,1952 Summer,built,60.234691,25.060333,False,8.1
+Q3087996,"Malmi, Helsinki",1952 Summer,area,60.25027778,25.00972222,False,6.8
+Q2364040,Maunula,1952 Summer,area,,,False,
+Q3177103,Meilahti,1952 Summer,area,60.18333333,24.9,False,2.8
+Q1010544,Pakila,1952 Summer,area,60.25,24.95,False,5.1
+Q3068512,Ruskeasuo,1952 Summer,area,60.2,24.9,False,1.5
+Q3068786,"Tali, Helsinki",1952 Summer,area,60.213,24.856,False,3.9
+Q40840,Tampere,1952 Summer,area,61.49805556,23.76,False,157.0
+Q1419146,Tampere Stadium,1952 Summer,built,61.4925,23.76416667,False,156.3
+Q4117100,Tennispalatsi,1952 Summer,built,60.16972222,24.93027778,False,4.0
+Q7862362,Töölö Rowing Stadium,1952 Summer,built,60.1789,24.9112,False,3.1
+Q7862365,Töölö Sports Hall,1952 Summer,built,60.18333333,24.92555556,False,2.5
+Q3736268,Töölön Pallokenttä,1952 Summer,built,60.18583333,24.92472222,False,2.2
+Q866409,Bislett Stadium,1952 Winter,built,59.92472222,10.73388889,False,5.6
+Q521453,Dælenenga idrettspark,1952 Winter,built,59.92638889,10.76444444,False,6.7
+Q3485383,Holmenkollen National Arena,1952 Winter,built,59.96055556,10.6625,False,0.1
+Q33572,Holmenkollbakken,1952 Winter,built,59.96388889,10.66777778,False,0.4
+Q1703590,Jordal Amfi (1951),1952 Winter,built,59.91122778,10.78394167,False,8.6
+Q3191767,Kadettangen,1952 Winter,open,59.8889,10.5301,False,11.0
+Q3198970,Korketrekkeren,1952 Winter,built,,,False,
+Q3240896,Lillestrøm Stadion,1952 Winter,built,59.96083333,11.06833333,False,22.5
+Q1684431,Marienlyst Stadion,1952 Winter,built,59.73444444,10.20138889,False,36.1
+Q3041286,Norefjell,1952 Winter,open,60.26666667,9.48333333,False,73.8
+Q12064345,Norefjell Ski Resort,1952 Winter,open,60.22,9.6,False,65.7
+Q3458908,Rødkleiva,1952 Winter,open,59.98555556,10.65388889,False,2.8
+Q7848834,Tryvann stadion,1952 Winter,built,59.987,10.6669,False,2.9
+Q4972237,Broadmeadows,1956 Summer,area,-37.685,144.925,False,14.9
+Q102402203,Eastern Sportsground,1956 Summer,built,-37.82611111,144.98333333,False,4.3
+Q5445710,Festival Hall (Melbourne),1956 Summer,built,-37.81111111,144.94638889,False,1.2
+Q6547932,Lill-Jansskogen,1956 Summer,open,59.35138889,18.07916667,False,15597.2
+Q330136,Melbourne Cricket Ground,1956 Summer,built,-37.82,144.98333333,False,4.2
+Q330136,Melbourne Cricket Ground,2000 Summer,built,-37.82,144.98333333,False,703.5
+Q330136,Melbourne Cricket Ground,2032 Summer,built,-37.82,144.98333333,False,1372.9
+Q6811879,Melbourne Sports and Entertainment Centre,1956 Summer,built,-37.82416667,144.97972222,False,3.9
+Q6811880,Melbourne Sports and Entertainment Precinct,1956 Summer,area,-37.81666667,144.98333333,False,4.2
+Q7074081,Oaklands Hunt Club,1956 Summer,built,-37.63027778,144.8525,False,22.2
+Q1847793,Olympic Park Stadium (Melbourne),1956 Summer,built,-37.82472222,144.98111111,False,4.1
+Q1324526,Port Phillip,1956 Summer,open,-38.15,144.86666667,False,37.4
+Q695935,Royal Exhibition Building,1956 Summer,built,-37.80472222,144.97138889,False,3.5
+Q7593915,St Kilda Town Hall,1956 Summer,built,-37.868616,144.988192,False,7.2
+Q7879918,Ulriksdal dirt course,1956 Summer,built,,,False,
+Q4256116,Lake Wendouree,1956 Summer,open,-37.55055556,143.83333333,False,101.5
+Q1551483,RAAF Williams,1956 Summer,open,-37.93166667,144.75333333,False,20.4
+Q1012058,"Williamstown, Victoria",1956 Summer,area,-37.861,144.885,False,6.5
+Q4780397,Apollonio Stadium,1956 Winter,built,46.534761,12.136866,False,0.3
+Q2372538,Eugenio Monti Olympic Track (1923–2008),1956 Winter,built,46.5455,12.128,False,1.3
+Q6920725,Mount Faloria,1956 Winter,open,46.54811111,12.19491667,False,5.0
+Q1177961,Lake Misurina,1956 Winter,open,46.58194444,12.25388889,False,10.6
+Q2019856,Olimpia delle Tofane,1956 Winter,built,46.5347,12.1203,False,1.0
+Q2019856,Olimpia delle Tofane,2026 Winter,built,46.5347,12.1203,False,152.7
+Q6663182,Stadio della neve,1956 Winter,built,46.5206,12.1325,False,1.6
+Q2022888,Stadio olimpico del ghiaccio,1956 Winter,built,46.54444444,12.13305556,False,1.1
+Q2022888,Stadio olimpico del ghiaccio,2026 Winter,built,46.54444444,12.13305556,False,154.0
+Q944214,Tofane,1956 Winter,open,46.53333333,12.05,False,6.4
+Q1437062,Trampolino Olimpico,1956 Winter,built,46.511301,12.146738,False,2.8
+Q1092806,Acqua Santa Golf Club Course,1960 Summer,built,41.84833333,12.53833333,False,9.0
+Q189417,Appian Way,1960 Summer,open,41.84138889,12.5325,True,
+Q5786,Arch of Constantine,1960 Summer,built,41.88972222,12.49083333,False,3.0
+Q614154,Autostrada A90,1960 Summer,open,,,True,
+Q371921,Basilica of Maxentius,1960 Summer,built,41.8919,12.4883,False,2.7
+Q502098,Baths of Caracalla,1960 Summer,built,41.87944444,12.49305556,False,4.2
+Q5028456,Campo Tre Fontane,1960 Summer,built,,,False,
+Q5065401,Cesano Infantry School Range,1960 Summer,built,,,False,
+Q1348100,Stadio Flaminio,1960 Summer,built,41.92695556,12.4723,False,1.4
+Q201385,Gulf of Naples,1960 Summer,open,40.73527778,14.27527778,False,199.5
+Q849448,Lake Albano,1960 Summer,open,41.75,12.665,False,24.1
+Q6506011,Lazio Pigeon Shooting Stand,1960 Summer,built,,,False,
+Q4009428,"Olympic Velodrome, Rome",1960 Summer,built,41.82664722,12.45689722,False,9.8
+Q119882,PalaLottomatica,1960 Summer,built,41.82536389,12.46654167,False,9.9
+Q2033373,Palazzetto dello Sport,1960 Summer,built,41.929617,12.470732,False,1.7
+Q1764496,Palazzo dei Congressi,1960 Summer,built,41.83388889,12.47444444,False,8.9
+Q2453413,Passo Corese,1960 Summer,area,42.15694444,12.65277778,False,30.8
+Q3905735,Piscina delle Rose,1960 Summer,built,41.83083333,12.4625,False,9.3
+Q243228,Rocca di Papa,1960 Summer,area,,,False,
+Q1509993,Stadio Adriatico – Giovanni Cornacchia,1960 Summer,built,42.455,14.23,False,156.6
+Q777535,Stadio Armando Picchi,1960 Summer,built,43.52666667,10.31416667,False,251.6
+Q270474,Stadio Artemio Franchi,1960 Summer,built,43.78083333,11.28222222,False,229.2
+Q125290,Stadio dei Marmi,1960 Summer,built,41.93429,12.45738,False,2.6
+Q82709,Stadio Diego Armando Maradona,1960 Summer,built,40.828,14.193,False,187.5
+Q159884,Stadio Olimpico,1960 Summer,built,41.93388889,12.45472222,False,2.7
+Q115545,Stadio Olimpico Carlo Zecchini,1960 Summer,built,42.75888889,11.1075,False,146.4
+Q135910546,Stadio Olimpico del Nuoto,1960 Summer,built,41.929334,12.457627,False,2.2
+Q1092230,Stadio Tommaso Fattori,1960 Summer,built,42.35638889,13.40388889,False,91.1
+Q7881280,Umberto I Shooting Range,1960 Summer,built,,,False,
+Q849300,Via Cassia,1960 Summer,open,,,True,
+Q4010597,Via Cristoforo Colombo,1960 Summer,open,,,True,
+Q7924408,Via di Grottarossa,1960 Summer,open,,,True,
+Q374149,Via Flaminia,1960 Summer,open,,,True,
+Q678313,Villa Borghese gardens,1960 Summer,open,41.91416667,12.49222222,False,1.5
+Q2610457,Blyth Arena,1960 Winter,built,39.1974,-120.2327,False,0.3
+Q16878704,Ed Z'berg Sugar Pine Point State Park,1960 Winter,open,39.0575,-120.1225,False,18.0
+Q6801970,McKinney Creek Stadium,1960 Winter,built,,,False,
+Q2182804,Palisades Tahoe,1960 Winter,open,39.196,-120.235,False,0.3
+Q2004913,Papoose Peak Jumps,1960 Winter,built,39.194004,-120.231012,False,0.1
+Q2410226,Squaw Valley Olympic Skating Rink,1960 Winter,built,,,False,
+Q646834,"Asaka, Saitama",1964 Summer,area,35.79719444,139.59388889,False,15.5
+Q4803412,Camp Asaka,1964 Summer,open,35.779855,139.580344,False,14.3
+Q4803412,Camp Asaka,2020 Summer,open,35.779855,139.580344,False,22.0
+Q631237,Chichibunomiya Rugby Stadium,1964 Summer,built,,,False,
+Q210667,Chōfu,1964 Summer,area,35.65061389,139.54066667,False,10.8
+Q989803,Enoshima,1964 Summer,open,35.29972222,139.48027778,False,44.0
+Q989803,Enoshima,2020 Summer,open,35.29972222,139.48027778,False,46.6
+Q208818,"Fuchū, Tokyo",1964 Summer,area,35.66894444,139.47763889,False,16.3
+Q5637081,Hachioji Velodrome,1964 Summer,built,35.649354,139.288745,False,33.4
+Q208863,Hachiōji,1964 Summer,area,35.66644444,139.316,False,30.9
+Q1012064,"Karuizawa, Nagano",1964 Summer,area,36.34861111,138.59694444,False,121.8
+Q1012064,"Karuizawa, Nagano",1998 Winter,area,36.34861111,138.59694444,False,50.9
+Q7842,University of Tokyo,1964 Summer,area,35.71333333,139.76222222,False,10.7
+Q6428225,Komazawa Gymnasium,1964 Summer,built,,,False,
+Q6428226,Komazawa Hockey Field,1964 Summer,built,35.622349,139.663149,False,5.1
+Q2021485,Komazawa Olympic Park,1964 Summer,open,,,False,
+Q4229116,Komazawa Olympic Park Stadium,1964 Summer,built,35.625611,139.663664,False,4.8
+Q6428229,Komazawa Volleyball Courts,1964 Summer,built,35.623043,139.662867,False,5.0
+Q4389857,Korakuen Hall,1964 Summer,built,35.70431944,139.75193889,False,9.4
+Q720883,Lake Sagami,1964 Summer,open,35.61388889,139.18333333,False,43.3
+Q1189715,NACK5 Stadium Omiya,1964 Summer,built,35.916303,139.633377,False,27.7
+Q494832,Nagai Stadium,1964 Summer,built,34.61411944,135.51845,False,394.2
+Q330033,National Stadium (Tokyo),1964 Summer,built,35.67805556,139.71472222,False,5.2
+Q1749770,NHK Spring Mitsuzawa Football Stadium,1964 Summer,built,35.469156,139.603744,False,22.7
+Q386246,Nippon Budokan,1964 Summer,built,35.6933,139.75,False,8.8
+Q386246,Nippon Budokan,2020 Summer,built,35.6933,139.75,False,5.0
+Q231645,Setagaya,1964 Summer,area,35.64657222,139.65324722,False,2.4
+Q193638,Shibuya,1964 Summer,area,35.65944444,139.70055556,False,4.0
+Q1634356,Shibuya Public Hall,1964 Summer,built,35.66431944,139.69775278,False,3.6
+Q179645,Shinjuku,1964 Summer,area,35.70138889,139.70972222,False,5.9
+Q7040605,Takebishi Stadium Kyoto,1964 Summer,built,,,False,
+Q7812115,Toda Rowing Course,1964 Summer,built,35.801908,139.676807,False,15.0
+Q7813684,Tokorozawa Shooting Range,1964 Summer,built,35.814351,139.524597,False,20.2
+Q1066903,Tokyo Metropolitan Gymnasium,1964 Summer,built,35.6797,139.7125,False,5.1
+Q1066903,Tokyo Metropolitan Gymnasium,2020 Summer,built,35.6797,139.7125,False,5.8
+Q7813953,Tokyo Metropolitan Indoor Swimming Pool,1964 Summer,built,35.679078,139.711193,False,4.9
+Q274486,Waseda University,1964 Summer,area,35.709203,139.719333,False,7.2
+Q11121603,Yokohama Cultural Gymnasium,1964 Summer,built,35.44104722,139.63654167,False,25.3
+Q1069457,Yoyogi National Stadium,1964 Summer,built,35.6675,139.7003,False,3.8
+Q1069457,Yoyogi National Stadium,2020 Summer,built,35.6675,139.7003,False,6.1
+Q364061,Axamer Lizum,1964 Winter,area,47.19583333,11.30138889,False,10.5
+Q364061,Axamer Lizum,1976 Winter,area,47.19583333,11.30138889,False,10.4
+Q672833,Bergisel Ski Jump,1964 Winter,built,47.24888889,11.39916667,False,1.1
+Q672833,Bergisel Ski Jump,1976 Winter,built,47.24888889,11.39916667,False,0.9
+Q672833,Bergisel Ski Jump,2012 Youth Winter,built,47.24888889,11.39916667,False,0.6
+Q1053761,Eisschnelllaufbahn Innsbruck,1964 Winter,built,47.25694444,11.40972222,False,0.3
+Q1053761,Eisschnelllaufbahn Innsbruck,1976 Winter,built,47.25694444,11.40972222,False,0.4
+Q1053761,Eisschnelllaufbahn Innsbruck,2012 Youth Winter,built,47.25694444,11.40972222,False,0.6
+Q1924074,"Messehalle, Innsbruck",1964 Winter,built,47.271,11.4028,False,1.5
+Q1924074,"Messehalle, Innsbruck",1976 Winter,built,47.271,11.4028,False,2.1
+Q15264046,Olympiahalle (Innsbruck),1964 Winter,built,47.25778,11.40965,False,0.3
+Q15264046,Olympiahalle (Innsbruck),1976 Winter,built,47.25778,11.40965,False,0.5
+Q15264046,Olympiahalle (Innsbruck),2012 Youth Winter,built,47.25778,11.40965,False,0.7
+Q695845,OlympiaWorld Innsbruck,1964 Winter,built,47.25778,11.40965,False,0.3
+Q695845,OlympiaWorld Innsbruck,1976 Winter,built,47.25778,11.40965,False,0.5
+Q872847,Olympic Sliding Centre Innsbruck,1964 Winter,built,47.22216,11.43004,False,4.3
+Q872847,Olympic Sliding Centre Innsbruck,1976 Winter,built,47.22216,11.43004,False,3.8
+Q872847,Olympic Sliding Centre Innsbruck,2012 Youth Winter,built,47.22216,11.43004,False,3.9
+Q695264,Patscherkofel,1964 Winter,open,47.20888889,11.46083333,False,6.8
+Q695264,Patscherkofel,1976 Winter,open,47.20888889,11.46083333,False,6.2
+Q695264,Patscherkofel,2012 Youth Winter,open,47.20888889,11.46083333,False,6.5
+Q660035,Seefeld in Tirol,1964 Winter,area,47.32944444,11.18916667,False,18.2
+Q692473,Toni-Seelos-Olympiaschanze,1964 Winter,built,47.32083333,11.1775,False,18.6
+Q692473,Toni-Seelos-Olympiaschanze,2012 Youth Winter,built,47.32083333,11.1775,False,18.7
+Q399314,Agustín Melgar Olympic Velodrome,1968 Summer,built,19.40972222,-99.10333333,False,6.8
+Q2484285,Alberca Olímpica Francisco Márquez,1968 Summer,built,19.35916667,-99.15472222,False,5.3
+Q641374,Arena México,1968 Summer,built,19.42472222,-99.15194444,False,2.8
+Q286179,Auditorio Nacional (Mexico),1968 Summer,built,19.42472222,-99.19491667,False,3.5
+Q4829585,Avándaro Golf Club,1968 Summer,built,19.15944444,-100.13138889,False,104.7
+Q1031421,Campo Marte,1968 Summer,built,19.42472222,-99.19722222,False,3.7
+Q5028449,Campo Militar 1,1968 Summer,built,19.4422765,-99.231853,False,7.8
+Q966973,Club de Yates de Acapulco,1968 Summer,built,16.83777778,-99.90472222,False,295.9
+Q320454,Estadio Azteca,1968 Summer,built,19.303,-99.1505,False,11.5
+Q124769,Estadio Cuauhtémoc,1968 Summer,built,19.07805556,-98.16444444,False,111.5
+Q1346716,Estadio Jalisco,1968 Summer,built,20.705,-103.32805556,False,457.9
+Q1369443,"Estadio Jesús Martínez ""Palillo""",1968 Summer,built,19.40777778,-99.095,False,7.7
+Q1369510,Estadio León,1968 Summer,built,21.11555556,-101.65777778,False,321.9
+Q767558,Estadio Olímpico Universitario,1968 Summer,built,19.33194444,-99.19222222,False,8.5
+Q1406768,Fernando Montes de Oca Fencing Hall,1968 Summer,built,19.4075,-99.09166667,False,8.1
+Q1524795,Gimnasio Olímpico Juan de la Barrera,1968 Summer,built,19.36,-99.15472222,False,5.2
+Q1521381,Insurgentes Ice Rink,1968 Summer,built,19.35,-99.19,False,6.5
+Q3427932,Magdalena Mixhuca Sports City,1968 Summer,built,19.40527778,-99.09611111,False,7.6
+Q301937,Palacio de los Deportes,1968 Summer,built,19.40527778,-99.09972222,False,7.2
+Q1488680,Revolution Ice Rink,1968 Summer,built,,,False,
+Q7426031,Satellite Circuit,1968 Summer,built,,,False,
+Q1637094,Teatro de los Insurgentes,1968 Summer,built,19.36416667,-99.18222222,False,4.8
+Q7894588,University City Swimming Pool,1968 Summer,built,19.33027778,-99.185,False,8.5
+Q7925205,Vicente Suárez Shooting Range,1968 Summer,built,,,False,
+Q643026,Xochimilco,1968 Summer,area,,,False,
+Q1348507,Zócalo,1968 Summer,open,19.43277778,-99.13305556,False,4.8
+Q214364,Alpe d'Huez,1968 Winter,open,45.06027778,6.07138889,False,29.0
+Q475938,Autrans,1968 Winter,area,45.176,5.542,False,15.1
+Q696634,Chamrousse,1968 Winter,area,45.1092,5.8744,False,12.8
+Q1117985,Dauphine (ski jump hill),1968 Winter,built,45.1653,5.635,False,7.8
+Q2127931,L'Anneau de Vitesse,1968 Winter,built,45.18444444,5.7375,False,1.7
+Q3496212,Olympic Stadium (Grenoble),1968 Winter,built,45.16583333,5.73222222,False,0.4
+Q644431,Palais des Sports (Grenoble),1968 Winter,built,45.18556389,5.740625,False,1.9
+Q3126056,La Patinoire Municipale,1968 Winter,built,45.18472222,5.73888889,False,1.8
+Q817606,Saint-Nizier-du-Moucherotte,1968 Winter,area,45.1719,5.6311,False,8.1
+Q696499,Villard-de-Lans,1968 Winter,area,45.0708,5.5514,False,18.1
+Q2749,Augsburg,1972 Summer,area,48.36888889,10.89777778,False,48.9
+Q315807,Augsburg Eiskanal,1972 Summer,built,48.349,10.9366,False,45.5
+Q328464,BMW Park,1972 Summer,built,48.12611111,11.52555556,False,12.4
+Q10853,Bundesautobahn 96,1972 Summer,open,,,True,
+Q1165008,Dantebad,1972 Summer,built,48.16694444,11.53083333,False,7.8
+Q5295457,Donauhalle Ulm,1972 Summer,built,,,False,
+Q259573,Dreiflüssestadion,1972 Summer,built,48.56444444,13.42277778,False,144.5
+Q260223,Englischer Garten,1972 Summer,open,48.15277778,11.59194444,False,10.5
+Q833234,ESV-Stadion,1972 Summer,built,48.74444444,11.44305556,False,56.7
+Q871283,EWS Arena,1972 Summer,built,48.71083333,9.64805556,False,148.3
+Q220090,"Grünwald, Bavaria",1972 Summer,area,48.03333333,11.51666667,False,22.7
+Q1622633,Hockeyanlage,1972 Summer,built,48.18416667,11.54388889,False,6.0
+Q876415,Jahnstadion Regensburg (1926),1972 Summer,built,49.01555556,12.07388889,False,95.4
+Q152599,Max-Morlock-Stadion,1972 Summer,built,49.42611111,11.12583333,False,135.4
+Q4119712,Messe München,1972 Summer,built,,,False,
+Q131631,Nymphenburg Palace,1972 Summer,built,48.158056,11.503611,True,
+Q872352,Oberschleißheim Regatta Course,1972 Summer,built,48.24277778,11.515,False,1.1
+Q3882013,Olympia Schwimmhalle,1972 Summer,built,48.17361111,11.55166667,False,7.3
+Q48849,Olympiahalle,1972 Summer,built,48.175,11.55,False,7.1
+Q383296,Olympiapark (Munich),1972 Summer,open,48.17,11.55,False,7.7
+Q131610,Olympiastadion (Munich),1972 Summer,built,48.17305556,11.54666667,False,7.3
+Q2021398,Radstadion,1972 Summer,built,48.16972222,11.54111111,False,7.6
+Q7332935,"Riding Facility, Riem",1972 Summer,built,,,False,
+Q672377,Rosenaustadion,1972 Summer,built,48.35527778,10.87611111,False,50.0
+Q7431277,Olympia-Schießanlage,1972 Summer,built,48.232,11.6018,False,5.5
+Q2312523,Sporthalle (Böblingen),1972 Summer,built,48.67813889,9.01736111,False,191.5
+Q2312536,Sporthalle Augsburg,1972 Summer,built,48.35638889,10.88,False,49.7
+Q7940491,Volleyballhalle,1972 Summer,built,48.1333,11.5667,False,11.9
+Q1886406,Makomanai Ice Arena,1972 Winter,built,42.99944444,141.34734444,False,4.5
+Q673240,Makomanai Open Stadium,1972 Winter,built,42.99638889,141.34305556,False,4.6
+Q6739876,Makomanai Park,1972 Winter,open,,,False,
+Q6845655,Mikaho Gymnasium,1972 Winter,built,43.089368,141.357087,False,6.9
+Q1191109,Miyanomori Ski Jump Stadium,1972 Winter,built,43.039167,141.295556,False,2.0
+Q6920651,Mount Eniwa,1972 Winter,open,42.79333333,141.28555556,False,26.9
+Q385351,Okurayama Ski Jump Stadium,1972 Winter,built,43.051325,141.29,False,3.0
+Q7421109,Sapporo Teine,1972 Winter,built,43.084,141.205,False,10.8
+Q7850081,Tsukisamu Gymnasium,1972 Winter,built,43.029247,141.399268,False,6.5
+Q141983,Bromont,1976 Summer,area,45.31666667,-72.65,False,74.0
+Q2946127,Centre Étienne Desmarteau,1976 Summer,built,45.55555556,-73.58027778,False,5.4
+Q1054154,Centre Pierre Charbonneau,1976 Summer,built,45.56166667,-73.55,False,5.8
+Q512886,CEPSUM,1976 Summer,built,45.50888889,-73.61138889,False,4.3
+Q1121588,Complexe sportif Claude-Robillard,1976 Summer,built,45.55411944,-73.63663056,False,7.9
+Q292117,Notre Dame Island,1976 Summer,open,45.50416667,-73.52638889,True,
+Q202973,"Kingston, Ontario",1976 Summer,area,44.23055556,-76.48111111,False,270.8
+Q2866182,Maurice Richard Arena,1976 Summer,built,45.56222222,-73.54722222,False,5.9
+Q2904080,Montreal Biodome,1976 Summer,built,45.55972222,-73.54972222,False,5.6
+Q894652,Montreal Botanical Garden,1976 Summer,open,45.55722222,-73.55680556,False,5.3
+Q367272,Montreal Forum,1976 Summer,built,45.49027778,-73.58472222,False,3.1
+Q3389238,Montreal Olympic pool,1976 Summer,built,45.55944444,-73.55194444,False,5.5
+Q61602719,Montreal Tower,1976 Summer,built,45.5598,-73.5522,False,5.5
+Q6936282,Municipal Stadium (Sherbrooke),1976 Summer,built,45.41194444,-71.88194444,False,131.1
+Q7089033,"Olympic Archery Field, Joliette",1976 Summer,built,,,False,
+Q7089068,"Olympic Equestrian Centre, Bromont",1976 Summer,built,45.28861111,-72.67277778,False,73.3
+Q304838,Olympic Park (Montreal),1976 Summer,open,45.559662,-73.550828,False,5.5
+Q7089123,"Olympic Shooting Range, L'Acadie",1976 Summer,built,45.370774,-73.37633,False,20.9
+Q285467,Olympic Stadium (Montreal),1976 Summer,built,45.558,-73.552,False,5.4
+Q3361128,Palais des Sports Léopold-Drolet,1976 Summer,built,45.41055556,-71.88333333,False,131.0
+Q2866188,Paul Sauvé Arena,1976 Summer,built,45.56194444,-73.57944444,False,6.0
+Q3373081,PEPS,1976 Summer,built,,,False,
+Q732147,Percival Molson Memorial Stadium,1976 Summer,built,45.51,-73.58055556,False,1.9
+Q14875390,Portsmouth Olympic Harbour,1976 Summer,built,44.219,-76.516,False,273.8
+Q788625,Quebec Autoroute 40,1976 Summer,open,,,True,
+Q1757764,Mount Royal,1976 Summer,open,45.50638889,-73.58888889,False,2.5
+Q7590765,St. Michel Arena,1976 Summer,built,45.5654,-73.607,False,7.3
+Q1442809,TD Place Stadium,1976 Summer,built,45.39805556,-75.68361111,False,166.4
+Q3554861,Varsity Stadium,1976 Summer,built,43.66706052,-79.39719313,False,505.7
+Q136414,Alexander Gomelsky Universal Sports Hall CSKA,1980 Summer,built,55.78923056,37.54263333,False,1.9
+Q7832006,Bittsa Equestrian Complex,1980 Summer,built,55.64194444,37.58305556,False,14.6
+Q4794137,Central Dynamo Stadium,1980 Summer,built,55.79138889,37.55972222,False,2.3
+Q5014141,CSKA Sports Complex,1980 Summer,built,55.791076,37.538824,False,2.2
+Q1130487,Dinamo Stadium (Minsk),1980 Summer,built,53.89518611,27.56005556,False,672.1
+Q5309427,Druzhba Multipurpose Arena,1980 Summer,built,55.7125,37.56666667,False,6.7
+Q5319119,Dynamo Minor Arena,1980 Summer,built,55.7906,37.5667,False,2.4
+Q5319121,Dynamo Shooting Range,1980 Summer,built,,,False,
+Q18406719,Dynamo Sports Palace,1980 Summer,built,55.85555556,37.49527778,False,9.9
+Q6102049,Izmailovo Sports Palace,1980 Summer,built,,,False,
+Q1743567,Kirov Stadium,1980 Summer,built,59.97305556,30.22055556,False,636.4
+Q6915468,Krylatskoye Rowing Canal,1980 Summer,built,55.75472222,37.43722222,False,7.2
+Q6439629,Krylatskoye Sports Complex Archery Field,1980 Summer,built,55.7594,37.4347,False,7.2
+Q20965970,Krylatskoye Sports Complex Cycling Circuit,1980 Summer,built,,,False,
+Q2512593,Krylatskoye Sports Complex Velodrome,1980 Summer,built,55.76305556,37.43305556,False,7.3
+Q12284761,Light-Athletic Football Complex CSKA,1980 Summer,built,,,False,
+Q3263913,Luzhniki Small Sports Arena,1980 Summer,built,55.71833333,37.54888889,False,6.0
+Q202163,Luzhniki Stadium,1980 Summer,built,55.7158,37.5536,False,6.3
+Q1880899,M1 highway (Russia),1980 Summer,open,,,True,
+Q183529,Olympic Stadium (Kyiv),1980 Summer,built,50.43333333,30.52194444,False,755.8
+Q7089116,"Olympic Pool, Moscow",1980 Summer,built,55.71305556,37.55805556,False,6.6
+Q32960,Olympic Stadium (Moscow),1980 Summer,built,55.78111111,37.62638889,False,5.0
+Q1139148,Pirita (river),1980 Summer,open,59.46451944,24.83506667,True,
+Q1437562,Sokolniki Arena,1980 Summer,built,55.79277778,37.67138889,False,8.0
+Q1971579,Luzhniki Palace of Sports,1980 Summer,built,55.72244,37.547525,False,5.5
+Q7656228,Swimming Pool at the Olimpiysky Sports Complex,1980 Summer,built,55.78111111,37.62638889,False,5.0
+Q3664917,Tallinn Olympic Yachting Centre,1980 Summer,built,59.46709547,24.82699071,False,859.8
+Q8058369,Young Pioneers Stadium,1980 Summer,built,55.784531,37.562267,False,1.6
+Q1607853,Herb Brooks Arena,1980 Winter,built,44.28333333,-73.98555556,False,2.8
+Q3825213,Lake Placid Equestrian Stadium,1980 Winter,built,44.262937,-73.964765,False,0.1
+Q6477383,Lake Placid Olympic Sports Complex,1980 Winter,built,44.220222,-73.921337,False,5.8
+Q6477384,Lake Placid Olympic Sports Complex Cross Country Biathlon Center,1980 Winter,built,44.22442,-73.91352,False,5.9
+Q3434515,Whiteface Mountain,1980 Winter,open,44.36583333,-73.90277778,False,12.4
+Q4750878,Anaheim Convention Center,1984 Summer,built,33.802455,-117.919843,False,41.0
+Q624356,California State Route 91,1984 Summer,open,,,True,
+Q174710,"University of California, Los Angeles",1984 Summer,area,34.0722,-118.4427,False,16.3
+Q174710,"University of California, Los Angeles",2028 Summer,area,34.0722,-118.4427,False,17.0
+Q6475203,Lake Casitas,1984 Summer,open,34.3924,-119.3346,False,105.6
+Q2182879,"Coto de Caza, California",1984 Summer,area,33.59583333,-117.58777778,False,79.3
+Q247420,Dodger Stadium,1984 Summer,built,34.07361111,-118.24,False,6.8
+Q247420,Dodger Stadium,2028 Summer,built,34.07361111,-118.24,False,3.9
+Q5324976,Eagle's Nest Arena,1984 Summer,built,34.06638889,-118.16722222,False,11.4
+Q5351192,"El Dorado Regional Park, Long Beach, California",1984 Summer,built,,,False,
+Q5430024,Fairbanks Ranch Country Club,1984 Summer,built,32.97491667,-117.21516667,False,152.4
+Q60740692,Felix Field and Loker Stadium,1984 Summer,built,34.021,-118.286,False,0.8
+Q1515071,Gersten Pavilion,1984 Summer,built,33.9675,-118.41555556,False,14.0
+Q1587879,Harvard Stadium,1984 Summer,built,42.36638889,-71.12722222,False,4168.3
+Q639129,Kia Forum,1984 Summer,built,33.95833333,-118.34166667,False,9.1
+Q1757660,Long Beach Convention and Entertainment Center,1984 Summer,built,33.76388889,-118.18833333,False,29.7
+Q1757660,Long Beach Convention and Entertainment Center,2028 Summer,built,33.76388889,-118.18833333,False,31.8
+Q6672348,Long Beach Shoreline Marina,1984 Summer,built,33.757882,-118.183782,False,30.5
+Q564589,Los Angeles Convention Center,1984 Summer,built,34.039737,-118.270293,False,2.2
+Q564589,Los Angeles Convention Center,2028 Summer,built,34.039737,-118.270293,False,0.9
+Q1571403,Los Angeles Memorial Sports Arena,1984 Summer,built,34.013,-118.285,False,1.1
+Q1413312,Los Angeles Tennis Center,1984 Summer,built,34.069902,-118.4483,False,16.7
+Q506428,"Mission Viejo, California",1984 Summer,area,33.59694444,-117.65833333,False,74.1
+Q3337331,Navy–Marine Corps Memorial Stadium,1984 Summer,built,38.985,-76.507,False,3741.1
+Q7089143,"Olympic Velodrome (Carson, California)",1984 Summer,built,,,False,
+Q1126193,Pauley Pavilion,1984 Summer,built,34.070211,-118.446775,False,16.5
+Q7237482,Prado Regional Park,1984 Summer,built,33.9452,-117.6461,False,58.8
+Q1376293,Raleigh Runnels Memorial Pool,1984 Summer,built,34.03886,-118.7102,False,39.9
+Q1126370,Santa Anita Park,1984 Summer,built,34.140635,-118.044354,False,25.3
+Q1126370,Santa Anita Park,2028 Summer,built,34.140635,-118.044354,False,22.7
+Q1033692,Santa Monica College,1984 Summer,area,34.0168,-118.4707,False,17.8
+Q47164,"Santa Monica, California",1984 Summer,area,34.02194444,-118.48138889,False,18.8
+Q47164,"Santa Monica, California",2028 Summer,area,34.02194444,-118.48138889,False,20.4
+Q692470,Stanford Stadium,1984 Summer,built,37.43444444,-122.16111111,False,516.6
+Q2436828,Titan Gym,1984 Summer,built,33.883046,-117.88609,False,39.2
+Q4614,University of Southern California,1984 Summer,area,34.0206,-118.2848,False,0.7
+Q4614,University of Southern California,2028 Summer,area,34.0206,-118.2848,False,3.3
+Q6800872,Uytengsu Aquatics Center,1984 Summer,built,34.02406944,-118.28866667,False,1.1
+Q2555922,Weingart Stadium,1984 Summer,built,34.04277778,-118.15166667,False,11.9
+Q14682222,William Woollett Jr. Aquatics Center,1984 Summer,built,33.70111111,-117.78083333,False,58.0
+Q879414,Bjelašnica,1984 Winter,built,43.704,18.257,False,19.5
+Q1110607,Igman,1984 Winter,open,43.74,18.15,False,23.6
+Q1657209,Igman Olympic Jumps,1984 Winter,built,43.76833333,18.25055556,False,15.1
+Q31182739,Jahorina Ski Resort,1984 Winter,open,43.73666667,18.56638889,False,17.2
+Q1268862,Juan Antonio Samaranch Olympic Hall,1984 Winter,built,43.87180556,18.40955556,False,3.4
+Q903860,Koševo City Stadium,1984 Winter,built,43.87388889,18.40861111,False,3.6
+Q7422989,Sarajevo Olympic Bobsleigh and Luge Track,1984 Winter,built,43.84111111,18.44222222,False,2.7
+Q1280411,Skenderija,1984 Winter,built,43.85480833,18.41402778,False,1.6
+Q8069772,Zetra Ice Rink,1984 Winter,built,43.870403,18.409138,False,3.3
+Q5001263,Busan Gudeok Stadium,1988 Summer,built,35.116495,129.01449,False,316.0
+Q5001274,Busan Yachting Center,1988 Summer,built,,,False,
+Q262526,Daegu Civic Stadium,1988 Summer,built,35.881318,128.588335,False,223.8
+Q5208223,Daejeon Hanbat Sports Complex,1988 Summer,built,36.316145,127.431632,False,136.2
+Q489240,Dongdaemun Stadium,1988 Summer,built,37.56758,127.010595,False,11.5
+Q492662,Gwangju Mudeung Stadium,1988 Summer,built,35.15288611,126.84024722,False,263.9
+Q5651454,Hanyang University Gymnasium,1988 Summer,built,37.556537,127.049962,False,7.9
+Q5952071,Hwarang Archery Field,1988 Summer,built,37.62166667,127.09916667,False,12.0
+Q485012,Jamsil Arena,1988 Summer,built,37.516364,127.075958,False,4.1
+Q490616,Jamsil Baseball Stadium,1988 Summer,built,37.51238889,127.07197222,False,4.5
+Q6148264,Jamsil Indoor Swimming Pool,1988 Summer,built,37.52111111,127.12638889,False,0.7
+Q12614298,Jamsil Students' Gymnasium,1988 Summer,built,37.512225,127.07540278,False,4.2
+Q496884,Jangchung Arena,1988 Summer,built,37.55805556,127.00666667,False,11.3
+Q485073,LetsRun Park Seoul,1988 Summer,built,37.446925,127.015471,False,12.2
+Q492166,Misari Regatta,1988 Summer,built,37.561044,127.205629,False,8.9
+Q6899474,Mongchontoseong,1988 Summer,built,37.52166667,127.12277778,False,0.7
+Q487224,Olympic Gymnastics Arena,1988 Summer,built,37.51916,127.127514,False,0.6
+Q486694,"Olympic Park, Seoul",1988 Summer,open,37.5207,127.1227,False,0.6
+Q7089144,Olympic Velodrome (Seoul),1988 Summer,built,37.51693,127.123334,False,0.2
+Q7089147,Olympic Weightlifting Gymnasium,1988 Summer,built,37.516699,127.125096,False,0.2
+Q7373841,Royal Bowling Center,1988 Summer,built,,,False,
+Q7398294,Saemaul Sports Hall,1988 Summer,built,,,False,
+Q7418053,Sangmu Gymnasium,1988 Summer,built,37.43122,127.140013,False,9.5
+Q7451601,Seongnam Sports Complex,1988 Summer,built,37.433095,127.137614,False,9.3
+Q2271526,Seoul National University Gymnasium,1988 Summer,built,37.467527,126.952472,False,15.9
+Q7451681,Seoul Olympic Park Tennis Center,1988 Summer,built,37.515062,127.128918,False,0.5
+Q392086,Seoul Olympic Stadium,1988 Summer,built,37.51588889,127.07275,False,4.4
+Q562701,Seoul Sports Complex,1988 Summer,built,37.51388889,127.07361111,False,4.3
+Q7650616,Suwon Gymnasium,1988 Summer,built,37.298401,127.009071,False,26.1
+Q7674894,Taenung International Shooting Range,1988 Summer,built,35.25087,128.68491,False,288.0
+Q486345,Ticketlink Live Arena,1988 Summer,built,37.517345,127.126313,False,0.4
+Q7821087,Tongillo Road Course,1988 Summer,open,,,False,
+Q473655,Canada Olympic Park,1988 Winter,open,,,False,
+Q2407138,"Canada Olympic Park bobsleigh, luge, and skeleton track",1988 Winter,built,51.07972222,-114.21583333,False,6.3
+Q1003855,Canmore Nordic Centre Provincial Park,1988 Winter,open,51.0925,-115.39,False,88.3
+Q1398019,Father David Bauer Olympic Arena,1988 Winter,built,51.07388889,-114.12638889,False,0.4
+Q1612971,Max Bell Centre (Calgary),1988 Winter,built,51.04222222,-114.00361111,False,9.1
+Q1810204,McMahon Stadium,1988 Winter,built,51.07027778,-114.12138889,False,0.3
+Q1588256,Nakiska,1988 Winter,open,50.944,-115.147,False,72.8
+Q1341643,Olympic Oval,1988 Winter,built,51.077,-114.136,False,1.0
+Q1140083,Scotiabank Saddledome,1988 Winter,built,51.0375,-114.05194444,False,6.4
+Q1147148,Stampede Corral,1988 Winter,built,51.0375,-114.055,False,6.2
+Q4761637,Anella Olímpica,1992 Summer,open,41.3632598,2.1518317,False,3.4
+Q2583296,Autopista C-33,1992 Summer,open,,,True,
+Q791045,Avinguda Diagonal,1992 Summer,open,41.39638889,2.15805556,True,
+Q1412278,Palau Municipal d'Esports de Badalona,1992 Summer,built,41.44241389,2.23214444,False,8.7
+Q4888101,Camp de Tir Olímpic de Mollet,1992 Summer,built,41.55074167,2.21905278,False,18.3
+Q159848,Camp Nou,1992 Summer,built,41.3808,2.1228,False,2.7
+Q5027478,Camp Olímpic de Tir amb Arc,1992 Summer,built,,,False,
+Q4887991,Canal Olímpic de Catalunya,1992 Summer,built,41.2754,1.9924,False,18.6
+Q171404,Circuit de Barcelona-Catalunya,1992 Summer,built,41.57,2.26111111,False,21.6
+Q4888009,Club Hípic El Montanyà,1992 Summer,built,41.804475,2.25855833,False,46.5
+Q973726,Estació del Nord (Barcelona),1992 Summer,built,41.39398889,2.18280278,False,2.7
+Q5400062,Estadi Municipal de Futbol de L'Hospitalet,1992 Summer,built,41.34694444,2.10166667,False,6.6
+Q2438013,Estadi Olímpic de Terrassa,1992 Summer,built,41.57613333,2.01114167,False,23.3
+Q275715,Estadi Olímpic Lluís Companys,1992 Summer,built,41.36472222,2.15555556,False,3.3
+Q131623654,Institut Nacional d'Educació Física de Catalunya,1992 Summer,built,41.3649,2.1471,False,3.2
+Q17484,La Romareda,1992 Summer,built,41.63666667,-0.90194444,False,255.5
+Q1369765,Lake of Banyoles,1992 Summer,open,42.12527778,2.75527778,False,95.6
+Q11492,Mataró,1992 Summer,area,41.53333333,2.45,False,29.4
+Q202762,Mestalla Stadium,1992 Summer,built,,,False,
+Q1313926,Estadi de la Nova Creu Alta,1992 Summer,built,41.55472222,2.09194444,False,18.5
+Q930832,Palau Blaugrana,1992 Summer,built,41.3801,2.1201,False,2.9
+Q3434471,Palau d'Esports de Granollers,1992 Summer,built,41.59861111,2.28777778,False,25.5
+Q4889434,Palau de la Metal·lúrgia,1992 Summer,built,41.37361111,2.14944444,False,2.3
+Q4889424,Palau dels Esports de Barcelona,1992 Summer,built,41.37163333,2.15521944,False,2.5
+Q630630,Palau Sant Jordi,1992 Summer,built,41.36338889,2.15255556,False,3.4
+Q4888209,Pavelló Club Joventut Badalona,1992 Summer,built,41.44444444,2.23694444,False,9.2
+Q7155827,Pavelló Olímpic de Reus,1992 Summer,built,41.1405,1.1121,False,91.2
+Q4886147,Pavelló de l'Ateneu de Sant Sadurní,1992 Summer,built,41.42305556,1.78333333,False,30.8
+Q4888768,Pavelló de l'Espanya Industrial,1992 Summer,built,41.37736667,2.14233333,False,2.0
+Q4889501,Pavelló de la Mar Bella,1992 Summer,built,41.4,2.21188611,False,5.2
+Q3751016,Pavelló de la Vall d'Hebron,1992 Summer,built,41.4279,2.1451,False,3.8
+Q7155828,Pavelló del Club Patí Vic,1992 Summer,built,,,False,
+Q4888842,Piscina Municipal de Montjuïc,1992 Summer,built,41.36945,2.16504167,False,3.0
+Q4891648,Piscines Bernat Picornell,1992 Summer,built,41.3656,2.1502,False,3.2
+Q171204,Port Olímpic,1992 Summer,built,41.38666667,2.20027778,False,4.3
+Q1811130,Real Club de Polo de Barcelona,1992 Summer,built,41.3818,2.1111,False,3.5
+Q984508,Sant Sadurní d'Anoia,1992 Summer,area,,,False,
+Q1325234,Sarrià Stadium,1992 Summer,built,,,False,
+Q3782250,Segre Olympic Park,1992 Summer,built,42.355033,1.463278,False,121.1
+Q4889402,Tennis de la Vall d'Hebron,1992 Summer,built,41.42972222,2.14638889,False,4.0
+Q2238280,Velòdrom d'Horta,1992 Summer,built,,,False,
+Q2980149,CB Viladecans,1992 Summer,built,,,False,
+Q2343868,L'anneau de vitesse,1992 Winter,built,45.66403333,6.37089722,False,28.5
+Q670977,Les Arcs,1992 Winter,open,45.57166667,6.80777778,False,21.0
+Q3126105,La halle de glace Olympique,1992 Winter,built,45.66361111,6.37361111,False,28.3
+Q3389261,"La Plagne bobsleigh, luge, and skeleton track",1992 Winter,built,45.52166667,6.67777778,False,9.7
+Q3389261,"La Plagne bobsleigh, luge, and skeleton track",2030 Winter,built,45.52166667,6.67777778,False,18.3
+Q3830853,Les Saisies,1992 Winter,open,45.75722222,6.53916667,False,33.4
+Q1414722,Les Menuires,1992 Winter,open,45.32361111,6.5375,False,15.7
+Q914361,Méribel,1992 Winter,open,45.39673056,6.56626944,False,7.2
+Q1164064,Méribel Ice Palace,1992 Winter,built,45.39364444,6.56588333,False,7.6
+Q15265667,Patinoire olympique de Pralognan-la-Vanoise,1992 Winter,built,45.3770056,6.72221667,False,13.7
+Q678166,Pralognan-la-Vanoise,1992 Winter,area,45.3825,6.7222,False,13.3
+Q2698412,Théâtre des Cérémonies,1992 Winter,built,45.6616,6.3694,False,28.4
+Q330899,Tignes,1992 Winter,area,45.4683,6.9056,False,24.5
+Q1739981,Tremplin du Praz,1992 Winter,built,45.4314,6.61639,False,3.7
+Q1739981,Tremplin du Praz,2030 Winter,built,45.4314,6.61639,False,23.6
+Q207589,Val-d'Isère,1992 Winter,area,45.4506,6.9781,False,30.2
+Q207589,Val-d'Isère,2030 Winter,area,45.4506,6.9781,False,42.3
+Q3824486,Birkebeineren Ski Stadium,1994 Winter,built,61.134107,10.506368,False,2.0
+Q3824486,Birkebeineren Ski Stadium,2016 Youth Winter,built,61.134107,10.506368,False,1.8
+Q477911,CC Amfi,1994 Winter,built,60.8010588,11.0383415,False,47.0
+Q477911,CC Amfi,2016 Youth Winter,built,60.8010588,11.0383415,False,46.8
+Q3353373,Gjøvik Olympic Cavern Hall,1994 Winter,built,60.793078,10.684844,False,38.5
+Q3353373,Gjøvik Olympic Cavern Hall,2016 Youth Winter,built,60.793078,10.684844,False,38.4
+Q1305305,Håkons Hall,1994 Winter,built,61.12382,10.474063,False,0.1
+Q1305305,Håkons Hall,2016 Youth Winter,built,61.12382,10.474063,False,0.4
+Q954639,Hafjell,1994 Winter,built,61.24222222,10.44194444,False,13.3
+Q954639,Hafjell,2016 Youth Winter,built,61.24222222,10.44194444,False,13.4
+Q6365428,Kanthaugen Freestyle Arena,1994 Winter,built,61.124,10.49,False,0.7
+Q6365428,Kanthaugen Freestyle Arena,2016 Youth Winter,built,61.124,10.49,False,0.5
+Q256064,Kvitfjell,1994 Winter,open,61.45,10.12,False,41.0
+Q3133600,Lillehammer Art Museum,1994 Winter,built,61.11555556,10.46388889,False,1.1
+Q3133600,Lillehammer Art Museum,2016 Youth Winter,built,61.11555556,10.46388889,False,1.3
+Q6548008,Lillehammer Olympiapark,1994 Winter,built,61.1238,10.474,False,0.1
+Q3143296,Lillehammer Olympic Bobsleigh and Luge Track,1994 Winter,built,61.224291,10.427415,False,11.5
+Q3143296,Lillehammer Olympic Bobsleigh and Luge Track,2016 Youth Winter,built,61.224291,10.427415,False,11.6
+Q632041,Lysgårdsbakken,1994 Winter,built,61.125,10.48722222,False,0.6
+Q632041,Lysgårdsbakken,2016 Youth Winter,built,61.125,10.48722222,False,0.4
+Q389845,Maihaugen,1994 Winter,built,61.11282222,10.47843333,False,1.2
+Q7597497,Stampesletta,1994 Winter,built,61.12164,10.47391,False,0.3
+Q7597497,Stampesletta,2016 Youth Winter,built,61.12164,10.47391,False,0.4
+Q1782828,Vikingskipet,1994 Winter,built,60.79315,11.09979167,False,49.8
+Q1782828,Vikingskipet,2016 Youth Winter,built,60.79315,11.09979167,False,49.7
+Q641243,Atlanta–Fulton County Stadium,1996 Summer,built,33.739,-84.389,False,2.0
+Q199359,Camping World Stadium,1996 Summer,built,28.53888889,-81.40277778,False,646.0
+Q795345,Centennial Olympic Stadium,1996 Summer,built,33.73555556,-84.38944444,False,2.4
+Q5130203,Clayton County International Park,1996 Summer,built,,,False,
+Q5467228,Forbes Arena,1996 Summer,built,,,False,
+Q1058931,Georgia Dome,1996 Summer,built,33.758,-84.401,False,1.1
+Q1509294,Georgia International Horse Park,1996 Summer,built,33.66138889,-83.9325,False,43.6
+Q5547831,Georgia Tech Campus Recreation Center,1996 Summer,built,33.775687,-84.404089,False,2.5
+Q3103783,Georgia World Congress Center,1996 Summer,built,33.758652,-84.39841,False,0.9
+Q5514640,GSU Sports Arena,1996 Summer,built,33.75138889,-84.38611111,False,0.7
+Q628544,Herndon Stadium,1996 Summer,built,33.756021,-84.408807,False,1.8
+Q3295796,Lake Lanier,1996 Summer,open,34.24,-83.95,False,67.3
+Q3175504,Legion Field,1996 Summer,built,33.51138889,-86.84277778,False,228.8
+Q1492102,McCamish Pavilion,1996 Summer,built,33.78083333,-84.39277778,False,2.7
+Q619512,Miami Orange Bowl,1996 Summer,built,25.778,-80.22,False,973.9
+Q917384,Ocoee Whitewater Center,1996 Summer,built,35.068,-84.463,False,146.0
+Q1970067,Omni Coliseum,1996 Summer,built,33.7575,-84.39666667,False,0.7
+Q3503325,Panther Stadium,1996 Summer,built,33.75305556,-84.41111111,False,2.1
+Q1535023,Pinnacle Park (Georgia),1996 Summer,built,32.452348,-84.991541,False,155.5
+Q153312,Robert F. Kennedy Memorial Stadium,1996 Summer,built,38.89,-76.9719,False,875.4
+Q2221660,Sanford Stadium,1996 Summer,built,33.94980278,-83.37336389,False,96.2
+Q7606681,Stegeman Coliseum,1996 Summer,built,33.9428,-83.378,False,95.6
+Q609700,Stone Mountain,1996 Summer,open,33.80594444,-84.14542222,False,23.2
+Q7619000,Stone Mountain Tennis Center,1996 Summer,built,33.821095,-84.123387,False,25.6
+Q7972751,Wassaw Sound,1996 Summer,open,31.93361111,-80.94972222,False,379.9
+Q8029829,Wolf Creek Shooting Complex,1996 Summer,built,33.67416667,-84.5675,False,18.9
+Q1812023,Aqua Wing Arena,1998 Winter,built,36.66055556,138.23305556,False,3.4
+Q180156,Big Hat,1998 Winter,built,36.62972222,138.19583333,False,5.4
+Q1200201,Hakuba Ski Jumping Stadium,1998 Winter,built,36.695315,137.837391,False,32.5
+Q4251293,Hakuba Happo-one Snow Resort,1998 Winter,open,36.702077,137.837133,False,32.6
+Q11666652,Mount Iizuna,1998 Winter,open,36.73944444,138.13361111,False,9.1
+Q5995064,Iizuna Kogen Ski Area,1998 Winter,open,36.71706,138.139923,False,7.0
+Q6380849,Kazakoshi Park Arena,1998 Winter,built,36.323847,138.59872,False,53.0
+Q672924,M-Wave,1998 Winter,built,36.64055556,138.24031944,False,5.4
+Q11528763,Mount Higashidate,1998 Winter,open,36.73277778,138.52361111,False,29.4
+Q4537383,Mount Yakebitai,1998 Winter,open,36.76666667,138.51666667,False,29.8
+Q981819,Nagano Olympic Stadium,1998 Winter,built,36.57972222,138.16555556,False,11.4
+Q11654845,Nagano Sports Park,1998 Winter,open,,,False,
+Q7067399,Nozawa Onsen Snow Resort,1998 Winter,open,36.920031,138.451976,False,35.0
+Q7548232,Snow Harp,1998 Winter,built,36.6344477,137.8575934,False,31.0
+Q3493541,"Spiral (bobsleigh, luge, and skeleton)",1998 Winter,built,36.71083333,138.1575,False,5.3
+Q3133398,White Ring (arena),1998 Winter,built,36.60472222,138.20638889,False,8.2
+Q4664280,"Abbotsbury, New South Wales",2000 Summer,area,-33.86972222,150.86472222,False,18.8
+Q2905603,Blacktown International Sportspark,2000 Summer,built,-33.77138889,150.85361111,False,21.8
+Q673418,Bondi Beach,2000 Summer,area,-33.89111111,151.27416667,False,19.5
+Q141304958,Calmsley Hill City Farm,2000 Summer,open,-33.86872,150.85973,False,19.3
+Q1032882,Canberra Stadium,2000 Summer,built,-35.25,149.10277778,False,237.6
+Q5059201,Centennial Parklands,2000 Summer,open,-33.899,151.232,False,15.9
+Q5190004,Cruising Yacht Club of Australia,2000 Summer,built,-33.87416667,151.23388889,False,15.5
+Q1265332,Dunc Gray Velodrome,2000 Summer,built,-33.9075,150.99861111,False,8.7
+Q2462392,The Gabba,2000 Summer,built,-27.48583333,153.03805556,False,732.7
+Q927462,Hindmarsh Stadium,2000 Summer,built,-34.9075,138.56888889,False,1152.2
+Q7018249,Newington Armory,2000 Summer,built,-33.8284,151.0657,False,2.9
+Q3276625,North Sydney,2000 Summer,area,-33.83965,151.20541,False,12.8
+Q1354174,Penrith Whitewater Stadium,2000 Summer,built,-33.7205,150.6835,False,38.5
+Q2919661,Rushcutters Bay,2000 Summer,area,-33.8774,151.2282,False,15.0
+Q7384878,Ryde Aquatic Leisure Centre,2000 Summer,built,-33.82168,151.11896,False,5.9
+Q295886,Stadium Australia,2000 Summer,built,-33.84722222,151.06305556,False,0.9
+Q295886,Stadium Australia,2032 Summer,built,-33.84722222,151.06305556,False,732.5
+Q7603544,State Sports Centre,2000 Summer,built,-33.85333333,151.06944444,False,0.2
+Q54493,Sydney Convention and Exhibition Centre,2000 Summer,built,-33.87585,151.20015,False,12.4
+Q29726,Sydney Entertainment Centre,2000 Summer,built,-33.87833333,151.20277778,False,12.7
+Q1053447,Sydney Football Stadium (1988),2000 Summer,built,-33.88916667,151.22527778,False,15.0
+Q7659986,Sydney International Archery Park,2000 Summer,open,-33.834,151.073,False,2.3
+Q7659987,Sydney International Equestrian Centre,2000 Summer,built,-33.848713,150.854194,False,19.7
+Q3979055,Sydney International Regatta Centre,2000 Summer,built,-33.7224,150.6712,False,39.5
+Q7659988,Sydney International Shooting Centre,2000 Summer,built,-33.88888889,150.81861111,False,23.3
+Q1196395,Sydney Olympic Park,2000 Summer,area,-33.8475,151.065,False,0.8
+Q1058641,Sydney Olympic Park Aquatic Centre,2000 Summer,built,-33.85027778,151.06861111,False,0.4
+Q2333630,Sydney Olympic Park Hockey Centre,2000 Summer,built,-33.855,151.06805556,False,0.1
+Q2759057,Sydney Olympic Park Tennis Centre,2000 Summer,built,-33.855,151.07222222,False,0.4
+Q45178,Sydney Opera House,2000 Summer,built,-33.85681,151.21514,False,13.6
+Q12070422,Sydney Showground (Olympic Park),2000 Summer,built,-33.84555556,151.06805556,False,1.0
+Q5359559,Sydney Showground Stadium,2000 Summer,built,-33.84305556,151.06777778,False,1.2
+Q1851216,Sydney SuperDome,2000 Summer,built,-33.85,151.06666667,False,0.5
+Q14935035,Western Sydney Parklands,2000 Summer,open,-33.8393,150.8595,False,19.3
+Q3021172,Deer Valley,2002 Winter,open,40.62277778,-111.48944444,False,15.7
+Q82294,Delta Center,2002 Winter,built,40.76833333,-111.90111111,False,23.2
+Q3821992,The Ice Sheet at Ogden,2002 Winter,built,41.18333333,-111.94638889,False,58.9
+Q1911946,Maverik Center,2002 Winter,built,40.70272222,-111.95041667,False,26.3
+Q3821979,Park City Mountain Resort,2002 Winter,open,40.65083333,-111.5075,False,12.7
+Q482993,"Park City, Utah",2002 Winter,area,40.65027778,-111.50138889,False,13.2
+Q3822288,Peaks Ice Arena,2002 Winter,built,40.23472222,-111.63805556,False,52.6
+Q922761,Rice–Eccles Stadium,2002 Winter,built,40.75997458,-111.84885324,False,18.7
+Q7405909,Salt Palace,2002 Winter,built,40.76694444,-111.895,False,22.6
+Q2665933,Snowbasin,2002 Winter,open,41.216,-111.857,False,59.4
+Q1111563,Soldier Hollow,2002 Winter,built,40.47916667,-111.49722222,False,28.1
+Q1369595,Utah Olympic Oval,2002 Winter,built,40.64784,-112.00877,False,32.0
+Q2469941,Utah Olympic Park,2002 Winter,built,40.71207,-111.56193,False,6.4
+Q1606223,Utah Olympic Park Jumps,2002 Winter,built,40.7088,-111.5599,False,6.6
+Q3389264,Utah Olympic Park Track,2002 Winter,built,40.70777778,-111.56388889,False,6.3
+Q1415028,Agios Kosmas Olympic Sailing Centre,2004 Summer,built,37.87777778,23.72777778,False,10.9
+Q902726,Athens Olympic Aquatic Centre,2004 Summer,built,38.0387,23.7808,False,8.2
+Q387989,Athens Olympic Sports Complex,2004 Summer,built,38.03861111,23.78583333,False,8.4
+Q3497458,Athens Olympic Tennis Centre,2004 Summer,built,38.0393,23.791,False,8.7
+Q30621599,Athens Olympic Tennis Centre Main Court,2004 Summer,built,38.0393,23.791,False,8.7
+Q1343754,Athens Olympic Velodrome,2004 Summer,built,38.0401,23.7804,False,8.3
+Q4841041,Badminton Theater,2004 Summer,built,37.9861,23.7747,False,3.9
+Q139569,Faliro Coastal Zone Olympic Complex,2004 Summer,open,37.93333333,23.68333333,False,6.4
+Q5431891,Faliro Olympic Beach Volleyball Centre,2004 Summer,built,37.94062778,23.682675,False,5.9
+Q5431890,Faliro Sports Pavilion Arena,2004 Summer,built,37.93609444,23.69108611,False,5.7
+Q5511224,Fyli Municipal Stadium,2004 Summer,built,,,False,
+Q3314120,Galatsi Olympic Hall,2004 Summer,built,38.02722222,23.76027778,False,6.2
+Q360677,Goudi Olympic Complex,2004 Summer,built,37.983826,23.780349,False,4.3
+Q2756159,Hellinikon Fencing Hall,2004 Summer,built,37.8954,23.7228,False,9.0
+Q2756405,Hellinikon Olympic Arena,2004 Summer,built,37.89361111,23.72333333,False,9.2
+Q5707583,Hellinikon Olympic Canoe/Kayak Slalom Centre,2004 Summer,built,37.901,23.735,False,8.4
+Q1332245,Hellinikon Olympic Complex,2004 Summer,built,,,False,
+Q5707590,Hellinikon Olympic Hockey Centre,2004 Summer,built,37.899942,23.726952,False,8.5
+Q5707587,Hellinikon Olympic Softball Stadium,2004 Summer,built,37.8943,23.7278,False,9.1
+Q840069,Hellinikon Stadium,2004 Summer,built,37.897597,23.729256,False,8.7
+Q472710,Kaftanzoglio Stadium,2004 Summer,built,40.62549722,22.96700278,False,301.9
+Q213508,Karaiskakis Stadium,2004 Summer,built,,,False,
+Q3389927,Kotzia Square,2004 Summer,open,37.98166667,23.72777778,False,0.7
+Q27864248,Markopoulo Olympic Complex,2004 Summer,built,37.983826,23.780349,False,4.3
+Q1364613,Markopoulo Olympic Equestrian Centre,2004 Summer,built,37.87777778,23.97194444,False,23.7
+Q3235007,Markopoulo Olympic Shooting Centre,2004 Summer,built,37.87083333,23.90694444,False,19.3
+Q4887250,Nikaia Olympic Weightlifting Hall,2004 Summer,built,37.97055556,23.63388889,False,8.6
+Q7089099,Olympic Modern Pentathlon Centre,2004 Summer,built,37.98631,23.77489,False,3.9
+Q189663,Olympic Stadium (Athens),2004 Summer,built,,,False,
+Q1933966,Pampeloponnisiako Stadium,2004 Summer,built,38.22180556,21.75218889,False,175.4
+Q1928668,Pankritio Stadium,2004 Summer,built,35.33666667,25.10611111,False,318.0
+Q930369,Panthessaliko Stadium,2004 Summer,built,,,False,
+Q991969,Parnitha Olympic Mountain Bike Venue,2004 Summer,open,,,False,
+Q2720176,Peace and Friendship Stadium,2004 Summer,built,37.942475,23.66729722,False,6.8
+Q841521,Peristeri Olympic Boxing Hall,2004 Summer,built,38.01305556,23.71638889,False,4.3
+Q3499490,Peristeri Stadium,2004 Summer,built,38.00472222,23.68972222,False,4.9
+Q1413895,Schinias Olympic Rowing and Canoeing Centre,2004 Summer,built,38.15,24.01444444,False,31.4
+Q4357227,Stadium at Olympia,2004 Summer,built,37.63916667,21.63305556,False,188.2
+Q2707712,SUNEL Arena,2004 Summer,built,38.08166667,23.68666667,False,12.4
+Q32976,Telekom Center Athens,2004 Summer,built,38.037862,23.784676,False,8.3
+Q5136164,Vouliagmeni Olympic Centre,2004 Summer,built,37.819,23.7744,False,17.9
+Q9039,Bardonecchia,2006 Winter,area,,,False,
+Q1934014,Cesana Pariol,2006 Winter,built,44.952346,6.805147,False,43.2
+Q1992061,Cesana San Sicario,2006 Winter,built,44.95812,6.8062,False,43.0
+Q1393382,Inalpi Arena,2006 Winter,built,45.04166667,7.65222222,False,24.2
+Q978030,Oval Lingotto,2006 Winter,built,45.0275,7.66,False,24.6
+Q7126763,Palasport Olimpico and Stadio Comunale area in Turin,2006 Winter,built,45.0414,7.6521,False,24.2
+Q9573,Pinerolo,2006 Winter,area,44.88333333,7.33333333,False,13.8
+Q7195553,Pinerolo Palaghiaccio,2006 Winter,built,44.8911222,7.34870278,False,12.9
+Q10201,Pragelato,2006 Winter,area,,,False,
+Q7237623,Pragelato Plan,2006 Winter,built,,,False,
+Q2090349,San Sicario Fraiteve,2006 Winter,built,,,False,
+Q1093678,Sansicario,2006 Winter,area,44.95833333,6.80611111,False,43.0
+Q10295,Sauze d'Oulx,2006 Winter,area,,,False,
+Q7427648,Sauze d'Oulx-Jouvencaux,2006 Winter,built,,,False,
+Q10302,Sestriere,2006 Winter,area,44.95,6.88333333,False,37.1
+Q430461,Stadio del Trampolino,2006 Winter,built,45.00685278,6.94101944,False,32.1
+Q214629,Stadio Olimpico Grande Torino,2006 Winter,built,45.04166667,7.65,False,24.0
+Q164264,Torino Esposizioni,2006 Winter,built,45.04861111,7.68222222,False,26.6
+Q3993824,Torino Olympic Park,2006 Winter,built,,,False,
+Q241560,Torino Palavela,2006 Winter,built,45.02333333,7.66916667,False,25.3
+Q2983434,Beihang University Gymnasium,2008 Summer,built,39.97916667,116.34305556,False,3.5
+Q2670814,Beijing Institute of Technology Gymnasium,2008 Summer,built,39.95777778,116.30833333,False,6.9
+Q133525,Beijing National Stadium,2008 Summer,built,39.99166667,116.39055556,False,1.5
+Q133525,Beijing National Stadium,2022 Winter,built,39.99166667,116.39055556,False,9.9
+Q2461201,Beijing Science and Technology University Gymnasium,2008 Summer,built,39.98888889,116.35583333,False,2.6
+Q2278827,Beijing Shooting Range Clay Target Field,2008 Summer,built,39.94722222,116.20333333,False,15.8
+Q1519949,Beijing Shooting Range Hall,2008 Summer,built,39.94388889,116.20166667,False,16.0
+Q2383237,Beijing University of Technology Gymnasium,2008 Summer,built,39.87111111,116.4775,False,14.4
+Q1589654,Capital Indoor Stadium,2008 Summer,built,39.93888889,116.32111111,False,7.0
+Q1589654,Capital Indoor Stadium,2022 Winter,built,39.93888889,116.32111111,False,7.7
+Q2564838,Chaoyang Park Beach Volleyball Ground,2008 Summer,built,39.945,116.47888889,False,8.9
+Q2383278,China Agricultural University Gymnasium,2008 Summer,built,40.0025,116.35305556,False,3.7
+Q3244952,China National Convention Center,2008 Summer,built,39.99818333,116.38367222,False,2.1
+Q3244952,China National Convention Center,2022 Winter,built,39.99818333,116.38367222,False,9.3
+Q1763829,China National Tennis Center,2008 Summer,built,40.01913333,116.37345556,False,4.5
+Q1404713,Fengtai Softball Field,2008 Summer,built,39.86495278,116.26938889,False,16.0
+Q1675425,Hong Kong Sports Institute,2008 Summer,built,22.39496667,114.20206667,False,1966.1
+Q3312789,Laoshan Bicycle Moto Cross (BMX) Venue,2008 Summer,built,39.91361111,116.21722222,False,16.0
+Q1805724,Laoshan Mountain Bike Course,2008 Summer,built,39.9151,116.2165,False,16.0
+Q376606,Laoshan Velodrome,2008 Summer,built,39.91299444,116.20740278,False,16.8
+Q10942528,Ling Long Pagoda,2008 Summer,built,39.9959,116.3876,False,1.9
+Q268936,Ming Tombs Reservoir,2008 Summer,open,40.4175,116.44944444,False,49.1
+Q1139142,National Indoor Stadium,2008 Summer,built,39.99478056,116.38395833,False,1.7
+Q1139142,National Indoor Stadium,2022 Winter,built,39.99478056,116.38395833,False,9.3
+Q10926022,National Olympic Sports Centre,2008 Summer,built,39.98222222,116.39305556,False,0.8
+Q912817,Olympic Green,2008 Summer,area,40.00303056,116.38666944,False,2.7
+Q912817,Olympic Green,2022 Winter,area,40.00303056,116.38666944,False,9.6
+Q1326819,Olympic Green Archery Field,2008 Summer,built,40.0175,116.37083333,False,4.4
+Q2565487,Olympic Green Hockey Field,2008 Summer,built,40.01555556,116.37083333,False,4.2
+Q2448748,Olympic Sports Center Gymnasium (Beijing),2008 Summer,built,39.98472222,116.39333333,False,1.0
+Q2463916,Peking University Gymnasium,2008 Summer,built,39.98694444,116.30888889,False,6.5
+Q1252041,Qingdao International Sailing Centre,2008 Summer,built,36.05694444,120.38611111,False,559.4
+Q851446,Qinhuangdao Olympic Sports Center Stadium,2008 Summer,built,39.907325,119.547708,False,269.8
+Q739528,Shanghai Stadium,2008 Summer,built,31.18350278,121.4373,False,1079.0
+Q854018,Shenyang Olympic Sports Centre Stadium,2008 Summer,built,41.739037,123.457484,False,626.0
+Q376264,Shunyi Olympic Rowing-Canoeing Park,2008 Summer,built,40.1737,116.6866,False,33.6
+Q834369,Tianjin Olympic Centre,2008 Summer,built,39.07333333,117.16944444,False,121.2
+Q244877,Water Cube,2008 Summer,built,39.9917,116.3842,False,1.4
+Q244877,Water Cube,2022 Winter,built,39.9917,116.3842,False,9.4
+Q1443105,Workers' Gymnasium,2008 Summer,built,39.9308,116.4359,False,7.0
+Q627250,Workers' Stadium (1959),2008 Summer,built,39.92952778,116.44113889,False,7.4
+Q1321458,Wukesong Arena,2008 Summer,built,39.9099889,116.274664,False,12.1
+Q1321458,Wukesong Arena,2022 Winter,built,39.9099889,116.274664,False,9.8
+Q2036042,Ying Tung Natatorium,2008 Summer,built,39.98444444,116.39583333,False,1.2
+Q4917333,Bishan Sports Hall,2010 Youth Summer,built,1.35554444,103.85095556,False,3.9
+Q1108329,Bishan Stadium,2010 Youth Summer,built,1.35454444,103.851475,False,3.8
+Q3521764,East Coast Park,2010 Youth Summer,open,1.303956,103.926373,False,7.2
+Q82994,The Float @ Marina Bay,2010 Youth Summer,built,1.28833333,103.85888889,False,3.9
+Q3270373,Jalan Besar Stadium,2010 Youth Summer,built,1.310016,103.860347,False,1.5
+Q5370511,Kallang Field,2010 Youth Summer,built,1.30388889,103.88,False,2.7
+Q4042046,Kallang Tennis Centre,2010 Youth Summer,built,1.301551,103.877519,False,2.8
+Q6763896,Marina Reservoir,2010 Youth Summer,open,1.28625833,103.86753611,False,4.1
+Q6978228,National Sailing Centre,2010 Youth Summer,built,1.314851,103.961472,False,10.9
+Q7450581,Sengkang Sports Centre,2010 Youth Summer,built,1.39583333,103.88694444,False,8.5
+Q618988,Singapore Indoor Stadium,2010 Youth Summer,built,1.3006,103.8744,False,2.7
+Q7523127,Singapore Sports School,2010 Youth Summer,built,1.426725,103.78838611,False,14.3
+Q6147800,Singapore Turf Club,2010 Youth Summer,built,1.4215,103.7604,False,15.9
+Q7681795,Tampines Bike Park,2010 Youth Summer,built,1.362005,103.942959,False,9.8
+Q7811338,Toa Payoh Sports Hall,2010 Youth Summer,built,1.330366,103.851662,False,1.6
+Q7811340,Toa Payoh Swimming Complex,2010 Youth Summer,built,1.330492,103.850236,False,1.8
+Q612227,BC Place,2010 Winter,built,49.27666667,-123.11194444,False,0.2
+Q1137200,Cypress Mountain Ski Area,2010 Winter,open,,,False,
+Q1148247,Cypress Provincial Park,2010 Winter,open,49.39166667,-123.2125,False,14.5
+Q2010103,Hillcrest Centre,2010 Winter,built,49.24444444,-123.10805556,False,3.8
+Q840357,Hillcrest Park,2010 Winter,built,49.244872,-123.108147,False,3.8
+Q14874655,Larwill Park,2010 Winter,open,49.27956389,-123.11193333,False,0.1
+Q832644,Pacific Coliseum,2010 Winter,built,49.28583333,-123.04277778,False,5.1
+Q744568,Richmond Olympic Oval,2010 Winter,built,49.17472222,-123.15138889,False,11.9
+Q517318,Rogers Arena,2010 Winter,built,49.27777778,-123.10888889,False,0.2
+Q839071,Thunderbird Sports Centre,2010 Winter,built,49.26110556,-123.24305556,False,9.7
+Q2742735,Vancouver Convention Centre,2010 Winter,built,49.289167,-123.1137972,False,1.2
+Q1206060,Whistler Blackcomb,2010 Winter,open,50.10833333,-122.9425,False,93.1
+Q750571,Whistler Olympic Park,2010 Winter,built,50.13527778,-123.11916667,False,95.3
+Q909714,Whistler Sliding Centre,2010 Winter,built,,,False,
+Q810351,Basketball Arena (London),2012 Summer,built,51.5486,-0.0139,False,1.1
+Q172880,Brands Hatch,2012 Summer,built,51.35666667,0.2625,False,28.2
+Q5103466,Chobham Academy,2012 Summer,area,51.54928889,-0.00716667,False,1.4
+Q748774,Copper Box Arena,2012 Summer,built,51.54444444,-0.02,False,0.6
+Q842077,Coventry Building Society Arena,2012 Summer,built,52.44805556,-1.49555556,False,142.9
+Q958950,Dorney Lake,2012 Summer,built,51.4933,-0.6655,False,44.9
+Q826480,Excel London,2012 Summer,built,51.5081,0.0289,False,4.9
+Q929586,Greenwich Park,2012 Summer,open,51.4773,0.0,False,7.0
+Q65089057,Hadleigh Country Park,2012 Summer,open,,,False,
+Q1262578,Hadleigh Farm,2012 Summer,open,51.54387,0.60883,False,43.5
+Q193651,Hampden Park,2012 Summer,built,55.82583333,-4.25194444,False,551.9
+Q205666,Hampton Court Palace,2012 Summer,built,51.40333333,-0.3375,False,26.7
+Q1254964,Horse Guards Parade,2012 Summer,open,51.5047,-0.1283,False,8.4
+Q123738,"Hyde Park, London",2012 Summer,open,51.50861111,-0.16361111,False,10.5
+Q19875047,Lee Valley Hockey and Tennis Centre,2012 Summer,built,51.55305,-0.01513,False,1.6
+Q816241,Lee Valley VeloPark,2012 Summer,built,51.5504,-0.0153,False,1.3
+Q933416,Lee Valley White Water Centre,2012 Summer,built,51.6883,-0.0156,False,16.6
+Q308874,London Aquatics Centre,2012 Summer,built,51.5402,-0.0106,False,0.7
+Q172190,London Stadium,2012 Summer,built,51.5386,-0.0164,False,0.3
+Q331613,Lord's,2012 Summer,built,51.5294,-0.1727,False,10.6
+Q204496,Millennium Stadium,2012 Summer,built,51.47805556,-3.1825,False,218.9
+Q5364202,The O2 Arena,2012 Summer,built,51.5029,0.0032,False,4.4
+Q83457,Old Trafford,2012 Summer,built,53.46305556,-2.29138889,False,263.4
+Q1283094,2012 Olympic Marathon Course,2012 Summer,open,,,False,
+Q525481,Queen Elizabeth Olympic Park,2012 Summer,open,51.546,-0.016,False,0.8
+Q739341,Regent's Park,2012 Summer,open,51.53222222,-0.15666667,False,9.5
+Q841617,Riverbank Arena,2012 Summer,built,51.54944444,-0.02055556,False,1.1
+Q106639799,"Royal Artillery Barracks, Woolwich",2012 Summer,built,51.48722222,0.05861111,False,8.0
+Q191774,St James' Park,2012 Summer,built,54.97555556,-1.62166667,False,396.6
+Q7885035,Uniform Distribution and Accreditation Centre,2012 Summer,built,,,False,
+Q1140412,Water Polo Arena,2012 Summer,built,51.54153,-0.01292,False,0.6
+Q128468,Wembley Stadium,2012 Summer,built,51.5556,-0.2794,False,18.0
+Q928789,Weymouth and Portland National Sailing Academy,2012 Summer,built,50.57045,-2.45605,False,201.5
+Q1256872,Woolwich Garrison,2012 Summer,built,51.48722222,0.05861111,False,8.0
+Q26822192,Kühtai,2012 Youth Winter,area,47.21361111,11.02333333,False,29.1
+Q65078366,Seefeld Nordic Competence Centre,2012 Youth Winter,built,47.3224,11.1754,False,18.9
+Q7861551,Tyrolean Ice Arena,2012 Youth Winter,built,,,False,
+Q6191686,Jiangning Sports Center,2014 Youth Summer,built,31.914594,118.890846,False,18.7
+Q16924921,Nanjing International Exhibition Center,2014 Youth Summer,built,32.07447222,118.80906389,False,4.9
+Q6963664,Nanjing International Expo Center,2014 Youth Summer,built,31.9954,118.7097,False,8.0
+Q1304837,Nanjing Olympic Sports Centre,2014 Youth Summer,built,32.01064167,118.7197,False,6.1
+Q10906654,Nanjing Sport Institute,2014 Youth Summer,area,,,False,
+Q62508748,Nanjing Youth Olympic Sports Park,2014 Youth Summer,built,32.0432,118.6624,False,10.0
+Q8039369,Wutaishan Sports Center,2014 Youth Summer,open,32.05103611,118.76863333,False,0.4
+Q8039371,Wutaishan Stadium,2014 Youth Summer,built,32.050964,118.768673,False,0.4
+Q7361660,Xuanwu Lake,2014 Youth Summer,open,32.07305556,118.79833333,False,4.0
+Q1981080,Adler Arena Skating Center,2014 Winter,built,43.4086167,39.9528111,False,0.4
+Q2272937,Bolshoy Ice Dome,2014 Winter,built,43.4044778,39.9499333,False,0.8
+Q1149601,Fisht Olympic Stadium,2014 Winter,built,43.4022667,39.9561111,False,0.7
+Q2945286,Ice Cube Curling Center,2014 Winter,built,43.406731,39.949293,False,0.8
+Q2272957,Iceberg Skating Palace,2014 Winter,built,43.40739177,39.95835,False,0.1
+Q266071,"Krasnaya Polyana, Sochi, Krasnodar Krai",2014 Winter,area,43.67861111,40.20527778,False,36.0
+Q4255149,Laura Biathlon & Ski Complex,2014 Winter,built,43.692564,40.325396,False,43.3
+Q1335490,Rosa Khutor Alpine Resort,2014 Winter,area,43.646,40.332,False,40.1
+Q4063545,Rosa Khutor Extreme Park,2014 Winter,built,43.6573778,40.3196139,False,40.2
+Q257269,RusSki Gorki Jumping Center,2014 Winter,built,43.67588,40.241,False,37.4
+Q7385783,Rzhanaya Polyana,2014 Winter,built,,,False,
+Q2389693,Shayba Arena,2014 Winter,built,43.402352,39.951967,False,0.9
+Q3472326,Sliding Center Sanki,2014 Winter,built,43.667,40.28857,False,39.2
+Q15147493,Sochi Olympic Park,2014 Winter,open,43.4056472,39.9545917,False,0.4
+Q641527,Arena da Amazônia,2016 Summer,built,-3.08305556,-60.02805556,False,2845.5
+Q1362236,Arena Corinthians,2016 Summer,built,-23.54527778,-46.47416667,False,321.2
+Q6499360,Arena Fonte Nova,2016 Summer,built,-12.97861111,-38.50416667,False,1224.8
+Q808789,Barra da Tijuca,2016 Summer,area,-22.99944444,-43.36583333,False,4.6
+Q10345278,Barra Olympic Park,2016 Summer,open,-22.977,-43.394,False,1.1
+Q7089149,Carioca Arena 1,2016 Summer,built,,,False,
+Q23589938,Carioca Arena 2,2016 Summer,built,-22.9777,-43.3924,False,1.2
+Q23590999,Carioca Arena 3,2016 Summer,built,-22.9766,-43.3924,False,1.1
+Q1754172,City of Rock,2016 Summer,built,-22.979,-43.4,False,1.5
+Q5168265,Copacabana Stadium,2016 Summer,built,-22.9659,-43.1734,False,22.6
+Q202730,"Copacabana, Rio de Janeiro",2016 Summer,area,-22.96694444,-43.18055556,False,21.9
+Q23688724,Deodoro Aquatics Centre,2016 Summer,built,-22.8618,-43.4036,False,11.7
+Q5259955,Deodoro Military Club,2016 Summer,built,-22.872,-43.406,False,10.6
+Q18481149,Deodoro Olympic Park,2016 Summer,built,,,False,
+Q7089148,Deodoro Olympic Whitewater Stadium,2016 Summer,built,-22.8486,-43.4026,False,13.2
+Q23688674,Deodoro Stadium,2016 Summer,built,-22.8609,-43.4066,False,11.9
+Q336088,Estádio Nacional Mané Garrincha,2016 Summer,built,-15.78361111,-47.89916667,False,927.9
+Q17489,Estádio Olímpico Nilton Santos,2016 Summer,built,-22.89305556,-43.29222222,False,13.3
+Q1507437,Farmasi Arena,2016 Summer,built,-22.97527778,-43.39027778,False,1.0
+Q5470982,Fort Copacabana,2016 Summer,built,-22.9858,-43.1853,False,21.5
+Q24255536,Future Arena,2016 Summer,built,-22.9805,-43.3922,False,1.5
+Q1300456,Ginásio do Maracanãzinho,2016 Summer,built,-22.91391111,-43.22933333,False,17.9
+Q224101,Guanabara Bay,2016 Summer,open,-22.79027778,-43.15555556,False,31.3
+Q155174,Maracanã Stadium,2016 Summer,built,-22.9122,-43.2303,False,17.8
+Q2712903,"Maracanã, Rio de Janeiro",2016 Summer,area,-22.91388889,-43.22722222,False,18.1
+Q64136,Maria Lenk Aquatics Centre,2016 Summer,built,-22.97444444,-43.38777778,False,1.0
+Q6763959,Marina da Glória,2016 Summer,built,-22.92027778,-43.16972222,False,23.5
+Q910370,Mineirão,2016 Summer,built,-19.86583333,-43.97083333,False,350.0
+Q7089100,Mountain Bike Centre,2016 Summer,built,-22.85833333,-43.4125,False,12.2
+Q4847272,National Equestrian Center,2016 Summer,built,,,False,
+Q6978427,National Shooting Center,2016 Summer,built,-22.8589,-43.4112,False,12.1
+Q2892178,Olympic Aquatics Stadium,2016 Summer,built,-22.980746,-43.394918,False,1.5
+Q7089036,Olympic BMX Centre,2016 Summer,built,-22.84666667,-43.40111111,False,13.4
+Q6617188,Olympic Golf Course,2016 Summer,built,-23.005,-43.403,False,4.3
+Q7089085,Olympic Hockey Centre (Rio de Janeiro),2016 Summer,built,-22.8607,-43.4024,False,11.8
+Q7089145,Olympic Tennis Centre (Rio de Janeiro),2016 Summer,built,-22.978822,-43.396382,False,1.3
+Q10353082,Pontal (Rio de Janeiro),2016 Summer,open,-23.03047222,-43.47366944,False,10.8
+Q10359772,Reserva de Marapendi (Rio de Janeiro),2016 Summer,open,-23.01152778,-43.40944444,False,5.2
+Q63999,Rio Olympic Velodrome,2016 Summer,built,-22.97470278,-43.39223333,False,0.9
+Q3277433,Riocentro,2016 Summer,built,-22.97916667,-43.41333333,False,2.4
+Q429897,Rodrigo de Freitas Lagoon,2016 Summer,open,-22.971117,-43.211718,False,18.7
+Q281521,Sambadrome Marquês de Sapucaí,2016 Summer,built,-22.9112249,-43.1977481,True,
+Q7936437,Vista Chinesa,2016 Summer,built,-22.97315833,-43.24975556,False,14.8
+Q2893454,Youth Arena,2016 Summer,built,,,False,
+Q1346080,Eidsiva Arena,2016 Youth Winter,built,61.1232,10.47134,False,0.5
+Q1001850,Buenos Aires Lawn Tennis Club,2018 Youth Summer,built,-34.562008,-58.431323,False,1.8
+Q5055678,CeNARD,2018 Youth Summer,built,-34.54261111,-58.45391667,False,3.5
+Q18206049,Club Náutico San Isidro,2018 Youth Summer,built,,,False,
+Q5400360,Estadio Mary Terán de Weiss,2018 Youth Summer,built,-34.67722222,-58.44611111,False,11.6
+Q14321529,Hurlingham Club (Argentina),2018 Youth Summer,built,-34.587447,-58.63031,False,16.9
+Q20869938,Parque Olímpico de la Juventud,2018 Youth Summer,open,,,False,
+Q1276582,Parque Tres de Febrero,2018 Youth Summer,open,-34.57333333,-58.41472222,False,2.9
+Q922496,Club Atlético San Isidro,2018 Youth Summer,built,,,False,
+Q2893799,Tecnópolis,2018 Youth Summer,built,,,False,
+Q18492960,Alpensia Cross-Country Skiing Centre and Alpensia Biathlon Centre,2018 Winter,built,37.66416667,128.68527778,False,0.9
+Q18492960,Alpensia Cross-Country Skiing Centre and Alpensia Biathlon Centre,2024 Youth Winter,built,37.66416667,128.68527778,False,12.4
+Q498303,Alpensia Resort,2018 Winter,built,37.661,128.68,False,1.5
+Q498303,Alpensia Resort,2024 Youth Winter,built,37.661,128.68,False,12.9
+Q488308,Alpensia Ski Jumping Stadium,2018 Winter,built,37.66166667,128.68055556,False,1.4
+Q488308,Alpensia Ski Jumping Stadium,2024 Youth Winter,built,37.66166667,128.68055556,False,12.8
+Q6450154,Catholic Kwandong University Gymnasium,2018 Winter,built,37.7382222,128.877092,False,17.9
+Q5521161,Gangneung Gymnasium,2018 Winter,built,37.7737639,128.892519,False,21.1
+Q5521161,Gangneung Gymnasium,2024 Youth Winter,built,37.7737639,128.892519,False,13.5
+Q7885767,Gangneung Hockey Centre,2018 Winter,built,37.7761972,128.901272,False,21.9
+Q7885767,Gangneung Hockey Centre,2024 Youth Winter,built,37.7761972,128.901272,False,14.1
+Q5624072,Gangneung Ice Arena,2018 Winter,built,37.7793056,128.897111,False,21.8
+Q5624072,Gangneung Ice Arena,2024 Youth Winter,built,37.7793056,128.897111,False,14.2
+Q20807579,Gangneung Olympic Park,2018 Winter,built,37.7767611,128.898964,False,21.7
+Q20807579,Gangneung Olympic Park,2024 Youth Winter,built,37.7767611,128.898964,False,14.1
+Q13099333,Gangneung Oval,2018 Winter,built,37.778825,128.90011,False,22.0
+Q13099333,Gangneung Oval,2024 Youth Winter,built,37.778825,128.90011,False,14.3
+Q3190014,Jeongseon Alpine Centre,2018 Winter,open,37.474,128.61,False,22.6
+Q485409,Mona Yongpyong,2018 Winter,open,37.645,128.681,False,2.6
+Q4734818,Olympic Sliding Centre,2018 Winter,built,37.6537139,128.681389,False,1.8
+Q4734818,Olympic Sliding Centre,2024 Youth Winter,built,37.6537139,128.681389,False,12.8
+Q2909263,Phoenix Pyeongchang,2018 Winter,open,37.5798944,128.320203,False,34.4
+Q7089110,Pyeongchang Olympic Stadium,2018 Winter,built,37.667,128.706,False,0.9
+Q412824,Ajinomoto Stadium,2020 Summer,built,35.6643,139.5271,False,21.5
+Q28068157,Ariake Arena,2020 Summer,built,35.6435,139.7943,False,2.8
+Q3299452,Ariake Coliseum,2020 Summer,built,35.6364,139.7903,False,2.8
+Q55532859,Ariake Gymnastics Centre,2020 Summer,built,35.6414,139.7917,False,2.6
+Q11516419,Ariake Tennis Park,2020 Summer,built,,,False,
+Q64225270,Ariake Urban Sports Park,2020 Summer,built,,,False,
+Q11363815,Central Breakwater,2020 Summer,open,35.5999121,139.8097697,False,6.9
+Q171399,Fuji Speedway,2020 Summer,built,35.37166667,138.92666667,False,81.9
+Q15221182,Fukushima Azuma Baseball Stadium,2020 Summer,built,37.721442,140.363474,False,236.5
+Q104853175,Harumi Futo,2020 Summer,built,35.650361,139.774523,False,0.9
+Q11380533,Izu Velodrome,2020 Summer,built,35.01146,139.01543,False,98.2
+Q14862239,Japan National Stadium,2020 Summer,built,35.67833333,139.71472222,False,5.5
+Q82992191,Kasai Canoe Slalom Centre,2020 Summer,built,35.64352085,139.85526972,False,8.3
+Q494769,Kashima Soccer Stadium,2020 Summer,built,35.9917,140.6405,False,87.7
+Q11660816,Kasumigaseki Country Club,2020 Summer,built,35.90138889,139.40444444,False,42.9
+Q862452,Makuhari Messe,2020 Summer,built,35.64833,140.03472,False,24.4
+Q494773,Miyagi Stadium,2020 Summer,built,38.3354,140.9504,False,316.7
+Q21019690,Musashino Forest Sport Plaza,2020 Summer,built,35.6660398,139.5224072,False,21.9
+Q11546385,Musashinonomori Park,2020 Summer,open,35.67669444,139.52325,False,22.0
+Q116601,Nissan Stadium (Yokohama),2020 Summer,built,35.51004,139.60625,False,21.1
+Q211861,Odaiba,2020 Summer,open,35.63,139.775,False,2.4
+Q3107971,Odori Park,2020 Summer,open,43.05972222,141.34638889,True,
+Q65242048,Oi Hockey Stadium,2020 Summer,built,35.592764,139.753675,False,6.4
+Q176821,Ryōgoku Kokugikan,2020 Summer,built,,,False,
+Q482446,Saitama Stadium 2002,2020 Summer,built,35.9031,139.7175,False,28.5
+Q1052149,Saitama Super Arena,2020 Summer,built,35.89489,139.63083,False,29.8
+Q494860,Sapporo Dome,2020 Summer,built,43.0152,141.4098,False,831.1
+Q41795362,Sea Forest Waterway,2020 Summer,built,35.60111111,139.80694444,False,6.6
+Q6630204,Shiokaze Park,2020 Summer,open,35.62388889,139.76888889,False,2.9
+Q65038183,Tokyo Aquatics Centre,2020 Summer,built,35.6511,139.8151,False,4.6
+Q1359125,Tokyo Big Sight,2020 Summer,built,35.62972222,139.79416667,False,3.5
+Q11667807,Tokyo Equestrian Park,2020 Summer,built,35.637,139.633,False,11.9
+Q1359892,Tokyo International Forum,2020 Summer,built,35.67694444,139.76416667,False,3.1
+Q6148001,Tokyo Tatsumi International Swimming Center,2020 Summer,built,35.647668,139.818944,False,5.0
+Q1148681,Yokohama Stadium,2020 Summer,built,35.44342778,139.6401,False,25.5
+Q11431452,Yumenoshima Park,2020 Summer,open,35.6493854,139.8258119,False,5.6
+Q962246,Le Brassus,2020 Youth Winter,area,46.58333333,6.21666667,False,42.1
+Q70099,Champéry,2020 Youth Winter,area,46.18333333,6.86666667,False,34.2
+Q676846,CIG de Malley,2020 Youth Winter,built,46.52871667,6.60011111,False,12.5
+Q17064145,Lausanne campus,2020 Youth Winter,area,,,False,
+Q3222889,Le Flon (Lausanne),2020 Youth Winter,area,46.52166667,6.62694444,False,10.3
+Q3232074,Les Diablerets,2020 Youth Winter,area,46.35138889,7.15805556,False,34.6
+Q69610,Leysin,2020 Youth Winter,area,46.33333333,7.0,False,25.4
+Q764190,Prémanon,2020 Youth Winter,area,46.4628,6.0322,False,54.8
+Q60847049,Vaudoise Aréna,2020 Youth Winter,built,46.52861111,6.6,False,12.5
+Q674237,Villars-sur-Ollon,2020 Youth Winter,area,46.29555556,7.05555556,False,31.3
+Q20745708,Beijing National Speed Skating Oval,2022 Winter,built,40.01589167,116.37141389,False,8.5
+Q108425071,Big Air Shougang,2022 Winter,built,39.91057,116.14522,False,14.7
+Q111947547,Ice River (ski course),2022 Winter,open,40.5418,115.802567,False,72.5
+Q110952832,Rock (ski course),2022 Winter,open,40.5418,115.802567,False,72.5
+Q393475,"Shijingshan, Beijing",2022 Winter,area,39.9063,116.223,False,11.1
+Q97182470,Snow Ruyi National Ski Jumping Centre,2022 Winter,built,40.908528,115.465694,False,122.2
+Q55642733,Yanqing National Alpine Skiing Centre,2022 Winter,built,40.5418,115.802567,False,72.5
+Q20984069,Yanqing National Sliding Centre,2022 Winter,built,40.5205361,115.780856,False,71.6
+Q537720,Accor Arena,2024 Summer,built,48.83861111,2.37861111,False,5.5
+Q48748155,Adidas Arena,2024 Summer,built,48.89959,2.36075,False,6.3
+Q127372,Allianz Riviera,2024 Summer,built,43.70527778,7.1925,False,684.4
+Q272906,Le Bourget,2024 Summer,area,48.9353,2.4256,False,12.4
+Q217925,Champ de Mars,2024 Summer,open,48.85611111,2.29833333,False,0.7
+Q550,Champs-Élysées,2024 Summer,open,,,True,
+Q2983430,Colline d'Élancourt,2024 Summer,open,48.78833333,1.96805556,False,26.0
+Q189503,Place de la Concorde,2024 Summer,open,48.8656331,2.3212357,False,1.5
+Q243,Eiffel Tower,2024 Summer,built,48.85822222,2.2945,False,1.0
+Q3058615,Le Golf National,2024 Summer,built,48.7532,2.0755,False,20.5
+Q457318,Grand Palais,2024 Summer,built,48.8661,2.3125,False,1.2
+Q105200341,Grand Palais Éphémère,2024 Summer,built,48.853001,2.302726,False,0.5
+Q733971,L'Île-Saint-Denis,2024 Summer,area,48.9333,2.3333,False,8.8
+Q188977,Les Invalides,2024 Summer,built,48.855,2.3125,False,0.4
+Q1683459,Jardins du Trocadéro,2024 Summer,open,48.86083333,2.29,False,1.4
+Q670499,Stade Jean-Bouin (Paris),2024 Summer,built,48.84305556,2.25277778,False,4.2
+Q28457846,National Shooting Centre (France),2024 Summer,built,46.81555556,1.75972222,False,230.5
+Q437959,Old Port of Marseille,2024 Summer,open,43.29472222,5.37083333,False,661.8
+Q2946,Palace of Versailles,2024 Summer,built,48.8047,2.1203,False,14.8
+Q3364312,Parc des Expositions de Villepinte,2024 Summer,built,48.97111111,2.5175,False,20.0
+Q193431,Parc des Princes,2024 Summer,built,,,False,
+Q8507,Parc Olympique Lyonnais,2024 Summer,built,45.76522389,4.98213111,False,398.4
+Q30739928,Paris Aquatic Centre,2024 Summer,built,,,False,
+Q3364319,Paris Expo Porte de Versailles,2024 Summer,built,48.8319,2.2891,False,3.0
+Q2860806,Plenitude Arena,2024 Summer,built,48.8958,2.2302,False,7.2
+Q540781,Pont d'Iéna,2024 Summer,built,48.85972222,2.29222222,False,1.2
+Q1613027,Stade Roland Garros,2024 Summer,built,48.84722222,2.24638889,False,4.6
+Q12761,Seine-Saint-Denis,2024 Summer,area,48.9,2.48333333,False,13.8
+Q252481,Stade Atlantique,2024 Summer,built,44.89722222,-0.56166667,False,491.1
+Q13205,Stade de France,2024 Summer,built,48.9244,2.36,False,8.6
+Q1053455,Stade de la Beaujoire,2024 Summer,built,,,False,
+Q861000,Stade Geoffroy-Guichard,2024 Summer,built,45.46083333,4.39027778,False,409.0
+Q1410402,Stade Pierre-Mauroy,2024 Summer,built,50.6119,3.1304,False,204.0
+Q202150,Stade Vélodrome,2024 Summer,built,43.26972222,5.39583333,False,665.1
+Q738044,Stadium de Toulouse,2024 Summer,built,43.58305556,1.43416667,False,590.1
+Q2304257,Taiʻarapu-Ouest,2024 Summer,area,-17.83,-149.28,False,15722.7
+Q1426729,Teahupoʻo,2024 Summer,area,-17.84722222,-149.26722222,False,15723.6
+Q20423268,"Trocadéro, Paris",2024 Summer,area,48.86277778,2.28722222,False,1.7
+Q116692951,Vaires-sur-Marne Nautical Stadium,2024 Summer,built,48.8636,2.624,False,23.2
+Q675577,Vaires-sur-Marne,2024 Summer,area,48.8667,2.65,False,25.1
+Q3564108,Vélodrome National,2024 Summer,built,48.78777778,2.03472222,False,21.4
+Q247566,Zénith Paris,2024 Summer,built,48.89416667,2.39305556,False,7.6
+Q482663,Gangneung–Wonju National University,2024 Youth Winter,area,37.76877778,128.87013889,False,12.3
+Q12622505,High1 Resort,2024 Youth Winter,open,37.20805556,128.82611111,False,50.7
+Q61099801,Welli Hilli Park,2024 Youth Winter,open,37.49055556,128.25055556,False,54.3
+Q42186214,Yongpyong Dome,2024 Youth Winter,built,37.658,128.696,False,11.5
+Q56310997,Dakar Arena,2026 Youth Summer,built,14.73393,-17.21235806,False,0.6
+Q85822061,Abdoulaye Wade Stadium,2026 Youth Summer,built,14.7325,-17.20111111,False,0.6
+Q40516,Bormio,2026 Winter,area,46.46666667,10.36666667,False,64.5
+Q134738191,Cortina Sliding Centre,2026 Winter,built,,,False,
+Q26996740,Cross country and biathlon center Fabio Canal,2026 Winter,built,46.28111111,11.52305556,False,99.1
+Q2524205,Fiera Milano,2026 Winter,built,,,False,
+Q604681,Forum di Milano,2026 Winter,built,45.40111111,9.14222222,False,109.7
+Q616480,Giuseppe Dal Ben Ski Jumping Arena,2026 Winter,built,46.3299,11.6057,False,107.2
+Q40871,Livigno,2026 Winter,area,46.53333333,10.13333333,False,74.3
+Q64825395,PalaItalia,2026 Winter,built,45.44138889,9.255,False,99.9
+Q3889354,PalaLido,2026 Winter,built,45.4826,9.1423,False,105.5
+Q3889169,Palatrussardi,2026 Winter,built,45.49138889,9.12916667,False,106.0
+Q51108,"Piazza del Duomo, Milan",2026 Winter,open,45.46416667,9.19,False,103.1
+Q133566,San Siro,2026 Winter,built,45.47805556,9.12388889,False,107.0
+Q576783,South Tyrol Arena,2026 Winter,built,46.88369,12.15252,False,175.9
+Q1648285,Stelvio (ski course),2026 Winter,open,46.463116,10.376646,False,64.1
+Q3527898,Teatro Filarmonico,2026 Winter,built,45.43805556,10.99,False,69.2
+Q641556,Verona Arena,2026 Winter,built,45.43888889,10.99444444,False,69.4
+Q4705932,"Alamitos Beach, Long Beach, California",2028 Summer,area,33.7680875,-118.1751669,False,31.6
+Q4884437,Belmont Veterans Memorial Pier,2028 Summer,built,33.755403,-118.148872,False,33.6
+Q22096111,BMO Stadium,2028 Summer,built,34.01277778,-118.28408333,False,4.0
+Q19867778,Boathouse District,2028 Summer,built,35.457924,-97.502494,False,1899.6
+Q927094,"City of Industry, California",2028 Summer,area,34.005,-117.939,False,30.0
+Q186080,Crypto.com Arena,2028 Summer,built,34.04305556,-118.26722222,False,0.6
+Q4654058,Devon Park (stadium),2028 Summer,built,35.524796,-97.463719,False,1902.9
+Q200684,Dignity Health Sports Park,2028 Summer,built,33.864,-118.261,False,19.9
+Q7740065,Dignity Health Sports Park (tennis),2028 Summer,built,33.8625226,-118.2610953,False,20.1
+Q5303491,Downtown Long Beach,2028 Summer,area,33.7721,-118.1935,False,30.8
+Q16845912,Etihad Park,2028 Summer,built,40.75805556,-73.84333333,False,3951.0
+Q5447985,Figueroa Street,2028 Summer,open,,,True,
+Q3094568,Galen Center,2028 Summer,built,34.021,-118.28,False,3.0
+Q47528203,Geodis Park,2028 Summer,built,36.13008333,-86.766,False,2862.6
+Q5594874,Grand Park,2028 Summer,open,34.056744,-118.24728,False,2.0
+Q575901,Griffith Observatory,2028 Summer,built,34.11833333,-118.30033333,False,9.1
+Q1340614,Griffith Park,2028 Summer,open,34.13333333,-118.3,False,10.7
+Q774138,Honda Center,2028 Summer,built,33.80777778,-117.87666667,False,44.1
+Q54958436,Intuit Dome,2028 Summer,built,33.9451,-118.3431,False,13.3
+Q139025997,Knight Riders Cricket Ground,2028 Summer,built,34.08638889,-117.76638889,False,45.8
+Q3267860,L.A. Live,2028 Summer,built,34.04444444,-118.26666667,False,0.5
+Q1370924,Los Angeles Zoo,2028 Summer,built,34.148146,-118.28388,False,11.9
+Q3443498,Oklahoma City University,2028 Summer,area,35.49472222,-97.54138889,False,1896.0
+Q3046470,PayPal Park,2028 Summer,built,37.35138889,-121.925,False,494.7
+Q7048038,Peacock Theater,2028 Summer,built,34.0444,-118.2675,False,0.6
+Q7367657,Rose Bowl Aquatics Center,2028 Summer,built,34.151342,-118.164386,False,15.0
+Q30591730,Energizer Park,2028 Summer,built,38.63138889,-90.21027778,False,2553.3
+Q65045869,ScottsMiracle-Gro Field,2028 Summer,built,39.96846,-83.01709,False,3176.6
+Q7452396,Sepulveda Dam,2028 Summer,open,34.1671,-118.4732,False,23.9
+Q100272042,Snapdragon Stadium,2028 Summer,built,32.78444444,-117.12277778,False,175.3
+Q19520501,SoFi Stadium,2028 Summer,built,33.953,-118.339,False,12.3
+Q2749208,Trestles (surfing),2028 Summer,open,33.385,-117.595,False,95.6
+Q30632606,Universal Studios Lot,2028 Summer,built,,,False,
+Q4651205,Velo Sports Center,2028 Summer,built,33.85888889,-118.25972222,False,20.5
+Q773853,"Venice, Los Angeles",2028 Summer,area,33.99083333,-118.45916667,False,19.2
+Q5149808,Warner Bros. Ranch,2028 Summer,open,34.15888889,-118.34555556,False,15.1
+Q530721,La Clusaz,2030 Winter,area,45.905,6.4239,False,31.6
+Q290817,Courchevel,2030 Winter,open,45.415,6.63388889,False,25.8
+Q3060504,Eurexpo,2030 Winter,built,45.7308,4.9503,False,120.7
+Q389882,Le Grand-Bornand,2030 Winter,area,45.9425,6.4258,False,35.6
+Q4233,Halle Tony Garnier,2030 Winter,built,45.72988889,4.82494444,False,130.4
+Q107719069,LDLC Arena,2030 Winter,built,45.76861111,4.97833333,False,118.9
+Q933254,Montgenèvre,2030 Winter,area,44.9316,6.7219,False,79.2
+Q2274046,Serre Chevalier,2030 Winter,open,44.94444444,6.56666667,False,76.0
+Q1371953,Thialf,2030 Winter,built,52.9386,5.94201,False,814.1
+Q1531050,"Alexandra Headland, Queensland",2032 Summer,area,-26.6733,153.1011,False,89.9
+Q2881431,Ballymore Stadium,2032 Summer,built,-27.44194444,153.01777778,False,4.1
+Q4861217,Barlow Park,2032 Summer,built,-16.93027778,145.76722222,False,1389.7
+Q4968560,Brisbane Convention & Exhibition Centre,2032 Summer,built,-27.47638889,153.01833333,False,0.5
+Q4968564,Brisbane Entertainment Centre,2032 Summer,built,-27.34222222,153.07111111,False,15.9
+Q111913644,Brisbane Live,2032 Summer,built,,,False,
+Q133850271,Brisbane Stadium,2032 Summer,built,-27.45027778,153.02,False,3.2
+Q3534981,Carrara Stadium,2032 Summer,built,-28.00638889,153.36722222,False,67.8
+Q17511065,Coomera Indoor Sports Centre,2032 Summer,built,,,False,
+Q96379668,Gold Coast Arena,2032 Summer,built,-27.9712,153.4182,False,67.2
+Q14935428,Gold Coast Convention and Exhibition Centre,2032 Summer,built,-28.02861111,153.42861111,False,73.1
+Q48990312,Gold Coast Sports and Leisure Centre,2032 Summer,built,,,False,
+Q643328,Lang Park,2032 Summer,built,-27.46472222,153.00944444,False,2.0
+Q1381223,Melbourne Rectangular Stadium,2032 Summer,built,-37.82527778,144.98388889,False,1373.4
+Q140753291,Nikiforides Family Park,2032 Summer,open,-28.02191,153.43194,False,72.6
+Q24090121,North Queensland Stadium,2032 Summer,built,-19.26611111,146.81666667,False,1110.9
+Q7271019,Queensland Tennis Centre,2032 Summer,built,-27.525,153.00722222,False,5.3
+Q4968606,Riverstage,2032 Summer,built,-27.479,153.03008056,False,0.8
+Q1711881,Robina Stadium,2032 Summer,built,-28.06694444,153.37888889,False,74.2
+Q7539653,Sleeman Sports Complex,2032 Summer,built,-27.513,153.147,False,12.9
+Q3492231,South Bank Parklands,2032 Summer,open,-27.4787,153.0229,False,0.1
+Q14935395,South Bank Piazza,2032 Summer,built,-27.477027,153.021484,False,0.2
+Q7618109,Sunshine Coast Stadium,2032 Summer,built,-26.73388889,153.12611111,False,83.5
+Q65091153,Sydney Football Stadium (2022),2032 Summer,built,-33.88916667,151.22527778,False,733.2
+Q21030032,"Victoria Park, Brisbane",2032 Summer,open,-27.4546,153.0248,False,2.7

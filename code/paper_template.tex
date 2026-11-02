@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\newfontfamily\headfont{Inter}[UprightFont=*-ExtraBold,BoldFont=*-ExtraBold,Extension=.otf,Path=/usr/share/fonts/opentype/inter/]
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{graphicx,booktabs,float,caption,array,xcolor,longtable}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage[round]{natbib}
+\usepackage{setspace}
+\setstretch{1.05}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\titleformat{\section}{\headfont\Large}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\headfont\large}{\thesubsection}{0.8em}{}
+\captionsetup{font=small,labelfont=bf}
+\urlstyle{same}
+\hypersetup{pdftitle={After the Games},pdfauthor={Tristan Hotham}}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries After the Games\par}
+\vspace{0.4em}
+{\large Where the Olympics went, how far their venues spread and what became of them:\\{{source.venues|int}} venues of {{source.games|int}} Summer, Winter and Youth Games from Wikipedia and Wikidata\par}
+\vspace{1.2em}
+{\large Tristan Hotham\par}
+\vspace{0.3em}
+{\small Independent researcher\\
+ORCID: 0000-0003-4931-9349\\
+DOI: \href{https://doi.org/{{meta.doi}}}{https://doi.org/{{meta.doi}}}\par}
+\vspace{0.8em}
+2026
+\end{center}
+
+\begin{quote}
+\small
+\begin{center}\textbf{Abstract}\end{center}
+I map every venue that English Wikipedia files under its {{source.categories|int}} categories of Olympic venues, from Athens 1896 to the Games planned for Brisbane in 2032: {{source.venues|int}} venues, after removing lists, athletes' villages, media centres and events, for {{source.games_main|int}} Summer and Winter Games and {{source.games_youth|int}} Youth Olympics. Of the {{source.held_main|int}} Summer and Winter Games held so far, {{continents.europe_pct|int}}\% were in Europe and none in Africa. The number of venues per Summer Games rose from {{counts.summer_pre1940|f1}} on average before 1940 to {{counts.summer_post1990|f1}} since 1990. Measured as the median distance of venues from the median of their coordinates, Summer Games have stayed compact (a median of {{spread.summer_median_of_medians|f1}} km across Games) while the Winter Games have spread out, from {{spread.winter_pre1990_mm|f1}} km before 1990 to {{spread.winter_post1990_mm|f1}} km since, culminating in Milan Cortina 2026 ({{spread.2026_Winter.median_km|int}} km). {{reuse.n2|int}} venues ({{reuse.n2_pct|f1}}\%) served more than one Games and {{reuse.summer_and_winter|int}} served both a Summer and a Winter Games. Classifying the fate of the {{fates.n|int}} built venues of past Games conservatively from Wikidata and the opening paragraph of each Wikipedia article, the sources state a fate for {{fates.known|int}} ({{fates.known_pct|int}}\%). Of these, {{fates.pct_known.in_use|int}}\% are still in use, {{fates.pct_known.demolished|int}}\% have been demolished, {{fates.pct_known.closed|int}}\% are closed or gone and {{fates.pct_known.temporary|int}}\% were temporary venues removed after the Games; the share gone or closed falls from {{fate_eras.0.gone_pct_known|int}}\% for venues first used before 1940 to {{fate_eras.2.gone_pct_known|int}}\% for those first used since 1992. Coverage of fates is thin and uneven, and the unknowns are not a random sample.
+
+\textbf{Keywords:} Olympic Games; sports venues; sporting events; legacy; white elephants; Wikipedia; Wikidata; open data; mapping
+\end{quote}
+
+\section{Introduction}
+Hosting the Olympics means finding, and often building, dozens of sports venues for a few weeks of competition. What happens to them afterwards, the so-called legacy, is one of the most argued-about aspects of the Games: abandoned bobsleigh tracks and empty stadiums are the familiar images of failure, temporary venues and reused stadiums the modern answer. Yet there is little systematic public evidence across the whole history of the Games. This paper assembles one from the most complete open source available, English Wikipedia's categories of Olympic venues linked to Wikidata, and asks four questions. Where did the Games go? How many venues did each use, and how spread out were they? Which venues were used again? And what became of them? It accompanies an interactive map (\url{{{meta.page}}}).
+
+\section{Data}
+\textbf{Venues.} The {{source.categories|int}} categories ``Venues of the YYYY Summer/Winter/Youth Olympics'' contain {{source.member_rows|int}} entries for {{source.titles|int}} articles. For each article the inputs give its coordinates, its Wikidata item and the first 1,500 characters of its plain text introduction; the introduction was available for {{source.with_extract_pct|int}}\% of venues. From Wikidata come the opening date (P1619), closing date (P3999), dissolved, abolished or demolished date (P576), capacity (P1083), state of use (P5817) and the item's types (P31), for {{source.wd_items|int}} items.
+
+\textbf{Games.} Hosts, opening and closing dates and continents come from the main table of ``List of Olympic Games host cities'' (revision {{source.revid_hosts|raw}}); the Youth Games, for which only host and year are given, from the same article's navigation box. Wikipedia's ``List of Olympic venues'' (revision {{source.revid_venues|raw}}) gives a count of venues per Games, used as a check. Natural Earth supplies outlines and the host city points shown on the map \citep{naturalearth}. Wikipedia text is CC BY-SA 4.0 \citep{wiki}; Wikidata is CC0 \citep{wikidata}.
+
+\section{Methods}
+\subsection{Which members are venues}
+Articles are merged by Wikidata item after following redirects ({{source.items|int}} items). Members that are not venues are excluded by rule: the category's own list page, Games articles, lists and disambiguation pages; athletes' accommodation (Olympic villages, a university dormitory, the federal prison at Ray Brook built as the 1980 athletes' village, and national supporters' houses); a media centre and a railway station; articles about events rather than places; and a ship. {{source.excluded|int}} items are excluded. The remaining {{source.venues|int}} are classified by their Wikidata types as built venues ({{source.built|int}}: any type naming a building or built sports facility), towns, districts or campuses ({{source.area|int}}) and open air sites such as parks, lakes, roads and ski areas ({{source.open|int}}). The Youth Games are reported separately. Two category links, from Sapporo 1972 to the Austrian village of Seefeld and its ski jump (used by Innsbruck in 1964 and 1976), more than 8,000 km away, are treated as category errors, since no Winter Games has held events on another continent.
+
+\subsection{Spread}
+For each Games the middle of its venues is the median latitude and the median longitude of those with coordinates ({{source.located_pct|int}}\% of all venues); great circle distances are measured from that point. The same rule is used for every Games, so that small resorts absent from Natural Earth are treated like large cities. Linear features (rivers, roads, canals; {{source.linear|int}} of them), whose single coordinate is often far from the Olympic stretch, are left out of distances. I report the median distance (half the venues are closer) and the maximum.
+
+\subsection{Fate}
+Fate is assessed for built venues only, in this order. (1) Wikidata: a P576 date counts as demolition unless it is earlier than the venue's last Games; a venue that opened within two years before its last Games and was demolished within a year after it counts as temporary, as does a type of temporary sports venue or temporary structure; the type ``destroyed building or structure'' counts as demolished; a state of use of permanently closed or decommissioned, a P3999 date no earlier than the last Games, or the type ``defunct sports venue'' count as closed; a state of use of in use, open to the public or under reconstruction counts as in use. (2) The Wikipedia introduction, split into sentences: a demolition, closure or conversion counts only when its grammatical subject is the venue itself (``It'', ``The stadium\dots'', or the article's name, at most three words before the verb), and sentences about predecessors, parts or Games-time arrangements are skipped; then temporary venues (``a temporary venue'', ``was dismantled''); then abandonment and closure (``abandoned'', ``derelict'', ``is a former\dots''); then conversion. An introduction that describes the venue in the past tense (``was a football stadium'') counts as closed or gone, and one that describes it in the present tense as an existing venue counts as in use. Otherwise the fate is unknown. Each classification keeps its evidence. Where Wikidata and the introduction disagree, Wikidata is kept; in the {{fates.n|int}} venues the disagreements are mostly between ``demolished'' and ``described in the past tense''.
+
+\section{Results}
+\subsection{Hosts}
+Table~\ref{tab:cont} and Figure~\ref{fig:cont} count Games by continent. Europe has hosted {{continents.europe_summer|int}} Summer and {{continents.europe_winter|int}} Winter Games, North America {{continents.na_summer|int}} and {{continents.na_winter|int}}, Asia {{continents.asia_summer|int}} and {{continents.asia_winter|int}}, Oceania {{continents.oce_summer|int}} Summer Games and South America {{continents.sa_summer|int}}. No Winter Games has been held in the southern hemisphere and no Olympics of any kind in Africa until the Youth Games of Dakar in 2026.
+
+{{TABLE_CONT}}
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_continents.png}
+\caption{Olympic Games by host continent: Summer, Winter and Youth Games held to {{source.today|raw}}, and Games awarded but not yet held.}\label{fig:cont}\end{figure}
+
+\subsection{Venues per Games}
+Figure~\ref{fig:map} maps the venues and Figure~\ref{fig:counts} counts them per Games. Summer Games grew from {{counts.summer_first|int}} venues in 1896 to {{counts.summer_max|int}} in Paris 2024; Los Angeles lists {{counts.la28|int}} for 2028. Winter Games grew from {{counts.winter_first|int}} in 1924 to {{counts.winter_max|int}} at Turin 2006. As a check on coverage, the category counts total {{coverage.cat_total|int}} for the {{coverage.n|int}} Games in Wikipedia's ``List of Olympic venues'', which counts {{coverage.list_total|int}}; the two are closely correlated across Games ($r = {{coverage.corr|f2}}$). Categories include some towns and open sites alongside buildings, which explains most of the difference.
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_map.png}
+\caption{Olympic venues with coordinates, 1896 to 2032, coloured by fate.}\label{fig:map}\end{figure}
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_counts.png}
+\caption{Venues per Games by kind. Dashed: Games not yet held.}\label{fig:counts}\end{figure}
+
+\subsection{Spread}
+Across Summer Games the median distance of venues from their middle has a median of {{spread.summer_median_of_medians|f1}} km, little changed between Games before 1990 ({{spread.summer_pre1990_mm|f1}} km) and since ({{spread.summer_post1990_mm|f1}} km) (Figure~\ref{fig:spread}). The most compact were Berlin 1936 ({{spread.summer_most_compact.0.median_km|f1}} km) and St.~Louis 1904 ({{spread.summer_most_compact.1.median_km|f1}} km), the most scattered Atlanta 1996 ({{spread.summer_most_spread.0.median_km|f1}} km) and Los Angeles 1984 ({{spread.1984_Summer.median_km|f1}} km). {{spread.summer_with_far|int}} Summer Games had a venue more than 1,000 km away: Melbourne 1956 (equestrian events in Stockholm, {{spread.1956_Summer.max_km|int}} km, because of Australian quarantine laws), Los Angeles 1984, Sydney 2000, Beijing 2008 (equestrian events in Hong Kong), Rio 2016 (football in Manaus) and Paris 2024 (surfing at Teahupo'o, {{spread.2024_Summer.max_km|int}} km). Winter Games changed character: the median of their medians was {{spread.winter_pre1990_mm|f1}} km before 1990, when most were held in a single resort, and {{spread.winter_post1990_mm|f1}} km since, as hosts paired a city for ice events with mountain resorts. Milan Cortina 2026 is the most dispersed Games in the record ({{spread.2026_Winter.median_km|f1}} km; farthest {{spread.2026_Winter.max_km|int}} km), and the French Alps plan for 2030 follows ({{spread.2030_Winter.median_km|f1}} km). Figure~\ref{fig:compare} draws four Games at one scale.
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_spread.png}
+\caption{Median distance of each Games' venues from their middle (dots) and distance to the farthest venue (ticks), logarithmic scale.}\label{fig:spread}\end{figure}
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_compare.png}
+\caption{Four Games at the same scale, 380 km across; dashed circle: the median distance.}\label{fig:compare}\end{figure}
+
+\subsection{Reuse}
+{{reuse.n2|int}} venues ({{reuse.n2_pct|f1}}\%) are listed for two or more Games and {{reuse.n3|int}} for three (Figure~\ref{fig:reuse}), among them the Los Angeles Memorial Coliseum and the Rose Bowl (1932, 1984, 2028), the Melbourne Cricket Ground (1956, 2000, 2032) and four Innsbruck venues (1964, 1976 and the 2012 Youth Games). {{reuse.summer_and_winter|int}} venues served both a Summer and a Winter Games: seven in Beijing (2008 and 2022) and the resort of Karuizawa (1964 and 1998). Every venue of Innsbruck 1976 also served another Games. {{reuse.youth_and_main|int}} venues served both a Youth and a Summer or Winter Games.
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_reuse.png}
+\caption{Built venues listed for the most Games.}\label{fig:reuse}\end{figure}
+
+\subsection{Fates}
+Of the {{fates.n|int}} built venues that served at least one Games held to {{source.today|raw}}, the sources state a fate for {{fates.known|int}} ({{fates.known_pct|f1}}\%): {{fates.src.wikidata|int}} from Wikidata and {{fates.src.wikipedia|int}} from the Wikipedia introduction. Among them {{fates.counts.in_use|int}} ({{fates.pct_known.in_use|f1}}\%) are in use, {{fates.counts.demolished|int}} ({{fates.pct_known.demolished|f1}}\%) demolished, {{fates.counts.closed|int}} ({{fates.pct_known.closed|f1}}\%) closed, abandoned or gone, {{fates.counts.temporary|int}} ({{fates.pct_known.temporary|f1}}\%) temporary and {{fates.counts.converted|int}} converted (Table~\ref{tab:era}, Figure~\ref{fig:fates}). The share gone or closed declines with the era of first use, from {{fate_eras.0.gone_pct_known|int}}\% to {{fate_eras.1.gone_pct_known|int}}\% to {{fate_eras.2.gone_pct_known|int}}\%, as one would expect from age alone. Of the {{demolished.with_year|int}} demolitions with a year, {{demolished.since2000|int}} took place in 2000 or later, a median of {{demolished.median_gap|f1}} years after the venue's last Games. Among Summer venues with a known fate, {{fates.summer.gone_pct_known|int}}\% are gone or closed; among Winter venues {{fates.winter.gone_pct_known|int}}\%.
+
+{{TABLE_ERA}}
+
+\begin{figure}[tbp]\centering\includegraphics[width=\textwidth]{f_fates.png}
+\caption{Fates of built venues of past Games by era of first use: all venues (left) and those with a stated fate (right).}\label{fig:fates}\end{figure}
+
+{{TABLE_GAMES}}
+
+\section{Limitations}
+First, the venue list is Wikipedia's: venues without an article are missing, some categories list towns or parks where a venue stood, and category membership has errors. Second, coordinates are those of the article, which for large sites may not mark the competition venue. Third, the fate classification is deliberately conservative and depends on what two crowd-sourced sources happen to say: most venues ({{fates.pct.unknown|int}}\%) have no stated fate, the introduction was available for only {{fates.with_extract_pct|int}}\% of built venues, and venues that are well documented, often because something dramatic happened to them, are over-represented among the known. ``In use'' means that the article describes a working venue in the present tense, not that it is busy or financially sustainable. Conversions are under-counted because articles rarely use the phrases the rules look for. Fourth, Wikidata dates are sometimes ambiguous (P576 can mean dissolution of an organisation), which the date check only partly guards against. Fifth, the Youth Games lack dates in the source, and Games after the snapshot date are excluded from fate statistics.
+
+\section{Conclusion}
+The Olympics have moved from a handful of venues in one city to forty or more, and the Winter Games from one resort to whole regions. Most venues whose fate is recorded are still in use, but the record is thin, and among older venues nearly half of those with a stated fate are gone. The rise of temporary venues and of reuse, from Beijing's double Games to Los Angeles' third, are visible in the data; whether they solve the legacy problem is a question the sources here can frame but not answer.
+
+\section*{Data and code availability}
+The interactive map is at \url{{{meta.page}}}. Data and code are at \url{{{meta.repo}}} and archived with this paper at \url{https://doi.org/{{meta.doi}}}. Derived data are released under CC BY 4.0 and code under the MIT licence; sentences quoted from Wikipedia as evidence remain under CC BY-SA 4.0.
+
+\section*{AI statement}
+I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+\begin{thebibliography}{9}
+\bibitem[Natural Earth(2026)]{naturalearth} Natural Earth (2026) Admin 0 countries and populated places, 1:50m and 1:10m. Public domain. \url{https://www.naturalearthdata.com/}
+\bibitem[Wikipedia(2026)]{wiki} Wikipedia contributors (2026) Categories ``Venues of the \dots\ Olympics''; List of Olympic Games host cities (revision {{source.revid_hosts|raw}}); Olympic Games (revision {{source.revid_games|raw}}); List of Olympic venues (revision {{source.revid_venues|raw}}). English Wikipedia. CC BY-SA 4.0. \url{https://en.wikipedia.org/}
+\bibitem[Wikidata(2026)]{wikidata} Wikidata contributors (2026) Wikidata. CC0. \url{https://www.wikidata.org/}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,5554 @@
+{
+ "centres": {
+  "1896 Summer": {
+   "lat": 37.9683,
+   "lon": 23.7344,
+   "src": "median of venue coordinates"
+  },
+  "1900 Summer": {
+   "lat": 48.862,
+   "lon": 2.2593,
+   "src": "median of venue coordinates"
+  },
+  "1904 Summer": {
+   "lat": 38.6488,
+   "lon": -90.3136,
+   "src": "median of venue coordinates"
+  },
+  "1908 Summer": {
+   "lat": 51.4875,
+   "lon": -0.2274,
+   "src": "median of venue coordinates"
+  },
+  "1912 Summer": {
+   "lat": 59.3418,
+   "lon": 18.0508,
+   "src": "median of venue coordinates"
+  },
+  "1920 Summer": {
+   "lat": 51.1844,
+   "lon": 4.3912,
+   "src": "median of venue coordinates"
+  },
+  "1924 Summer": {
+   "lat": 48.8643,
+   "lon": 2.2794,
+   "src": "median of venue coordinates"
+  },
+  "1924 Winter": {
+   "lat": 45.9153,
+   "lon": 6.8719,
+   "src": "median of venue coordinates"
+  },
+  "1928 Summer": {
+   "lat": 52.3433,
+   "lon": 4.8767,
+   "src": "median of venue coordinates"
+  },
+  "1928 Winter": {
+   "lat": 46.5014,
+   "lon": 9.845,
+   "src": "median of venue coordinates"
+  },
+  "1932 Summer": {
+   "lat": 34.0147,
+   "lon": -118.2851,
+   "src": "median of venue coordinates"
+  },
+  "1932 Winter": {
+   "lat": 44.2825,
+   "lon": -73.984,
+   "src": "median of venue coordinates"
+  },
+  "1936 Summer": {
+   "lat": 52.5162,
+   "lon": 13.2393,
+   "src": "median of venue coordinates"
+  },
+  "1936 Winter": {
+   "lat": 47.4775,
+   "lon": 11.0956,
+   "src": "median of venue coordinates"
+  },
+  "1948 Summer": {
+   "lat": 51.4755,
+   "lon": -0.2741,
+   "src": "median of venue coordinates"
+  },
+  "1948 Winter": {
+   "lat": 46.5015,
+   "lon": 9.8414,
+   "src": "median of venue coordinates"
+  },
+  "1952 Summer": {
+   "lat": 60.2056,
+   "lon": 24.9256,
+   "src": "median of venue coordinates"
+  },
+  "1952 Winter": {
+   "lat": 59.9607,
+   "lon": 10.6647,
+   "src": "median of venue coordinates"
+  },
+  "1956 Summer": {
+   "lat": -37.8183,
+   "lon": 144.9357,
+   "src": "median of venue coordinates"
+  },
+  "1956 Winter": {
+   "lat": 46.5348,
+   "lon": 12.1331,
+   "src": "median of venue coordinates"
+  },
+  "1960 Summer": {
+   "lat": 41.9142,
+   "lon": 12.4744,
+   "src": "median of venue coordinates"
+  },
+  "1960 Winter": {
+   "lat": 39.195,
+   "lon": -120.2319,
+   "src": "median of venue coordinates"
+  },
+  "1964 Summer": {
+   "lat": 35.6682,
+   "lon": 139.6581,
+   "src": "median of venue coordinates"
+  },
+  "1964 Winter": {
+   "lat": 47.2574,
+   "lon": 11.4062,
+   "src": "median of venue coordinates"
+  },
+  "1968 Summer": {
+   "lat": 19.4053,
+   "lon": -99.1685,
+   "src": "median of venue coordinates"
+  },
+  "1968 Winter": {
+   "lat": 45.1689,
+   "lon": 5.7349,
+   "src": "median of venue coordinates"
+  },
+  "1972 Summer": {
+   "lat": 48.2374,
+   "lon": 11.5282,
+   "src": "median of venue coordinates"
+  },
+  "1972 Winter": {
+   "lat": 43.0342,
+   "lon": 141.3193,
+   "src": "median of venue coordinates"
+  },
+  "1976 Summer": {
+   "lat": 45.51,
+   "lon": -73.5568,
+   "src": "median of venue coordinates"
+  },
+  "1976 Winter": {
+   "lat": 47.2529,
+   "lon": 11.4096,
+   "src": "median of venue coordinates"
+  },
+  "1980 Summer": {
+   "lat": 55.7721,
+   "lon": 37.5482,
+   "src": "median of venue coordinates"
+  },
+  "1980 Winter": {
+   "lat": 44.2629,
+   "lon": -73.964,
+   "src": "median of venue coordinates"
+  },
+  "1984 Summer": {
+   "lat": 34.0208,
+   "lon": -118.2775,
+   "src": "median of venue coordinates"
+  },
+  "1984 Winter": {
+   "lat": 43.8411,
+   "lon": 18.4091,
+   "src": "median of venue coordinates"
+  },
+  "1988 Summer": {
+   "lat": 37.5155,
+   "lon": 127.1227,
+   "src": "median of venue coordinates"
+  },
+  "1988 Winter": {
+   "lat": 51.0703,
+   "lon": -114.1264,
+   "src": "median of venue coordinates"
+  },
+  "1992 Summer": {
+   "lat": 41.394,
+   "lon": 2.1502,
+   "src": "median of venue coordinates"
+  },
+  "1992 Winter": {
+   "lat": 45.4595,
+   "lon": 6.5913,
+   "src": "median of venue coordinates"
+  },
+  "1994 Winter": {
+   "lat": 61.1238,
+   "lon": 10.4762,
+   "src": "median of venue coordinates"
+  },
+  "1996 Summer": {
+   "lat": 33.7568,
+   "lon": -84.3892,
+   "src": "median of venue coordinates"
+  },
+  "1998 Winter": {
+   "lat": 36.6779,
+   "lon": 138.2011,
+   "src": "median of venue coordinates"
+  },
+  "2000 Summer": {
+   "lat": -33.8542,
+   "lon": 151.0679,
+   "src": "median of venue coordinates"
+  },
+  "2002 Winter": {
+   "lat": 40.7078,
+   "lon": -111.6381,
+   "src": "median of venue coordinates"
+  },
+  "2004 Summer": {
+   "lat": 37.9761,
+   "lon": 23.7321,
+   "src": "median of venue coordinates"
+  },
+  "2006 Winter": {
+   "lat": 45.0069,
+   "lon": 7.3487,
+   "src": "median of venue coordinates"
+  },
+  "2008 Summer": {
+   "lat": 39.9792,
+   "lon": 116.384,
+   "src": "median of venue coordinates"
+  },
+  "2010 Winter": {
+   "lat": 49.2787,
+   "lon": -123.1119,
+   "src": "median of venue coordinates"
+  },
+  "2010 Youth Summer": {
+   "lat": 1.3226,
+   "lon": 103.8639,
+   "src": "median of venue coordinates"
+  },
+  "2012 Summer": {
+   "lat": 51.5394,
+   "lon": -0.0203,
+   "src": "median of venue coordinates"
+  },
+  "2012 Youth Winter": {
+   "lat": 47.2529,
+   "lon": 11.4044,
+   "src": "median of venue coordinates"
+  },
+  "2014 Winter": {
+   "lat": 43.4086,
+   "lon": 39.9584,
+   "src": "median of venue coordinates"
+  },
+  "2014 Youth Summer": {
+   "lat": 32.0471,
+   "lon": 118.7687,
+   "src": "median of venue coordinates"
+  },
+  "2016 Summer": {
+   "lat": -22.9669,
+   "lon": -43.394,
+   "src": "median of venue coordinates"
+  },
+  "2016 Youth Winter": {
+   "lat": 61.1235,
+   "lon": 10.4806,
+   "src": "median of venue coordinates"
+  },
+  "2018 Winter": {
+   "lat": 37.6656,
+   "lon": 128.6956,
+   "src": "median of venue coordinates"
+  },
+  "2018 Youth Summer": {
+   "lat": -34.5733,
+   "lon": -58.4461,
+   "src": "median of venue coordinates"
+  },
+  "2020 Summer": {
+   "lat": 35.6494,
+   "lon": 139.7642,
+   "src": "median of venue coordinates"
+  },
+  "2020 Youth Winter": {
+   "lat": 46.48,
+   "lon": 6.7468,
+   "src": "median of venue coordinates"
+  },
+  "2022 Winter": {
+   "lat": 39.9982,
+   "lon": 116.2747,
+   "src": "median of venue coordinates"
+  },
+  "2024 Summer": {
+   "lat": 48.8556,
+   "lon": 2.3076,
+   "src": "median of venue coordinates"
+  },
+  "2024 Youth Winter": {
+   "lat": 37.6642,
+   "lon": 128.8261,
+   "src": "median of venue coordinates"
+  },
+  "2026 Winter": {
+   "lat": 45.8863,
+   "lon": 10.3717,
+   "src": "median of venue coordinates"
+  },
+  "2026 Youth Summer": {
+   "lat": 14.7332,
+   "lon": -17.2067,
+   "src": "median of venue coordinates"
+  },
+  "2028 Summer": {
+   "lat": 34.0431,
+   "lon": -118.261,
+   "src": "median of venue coordinates"
+  },
+  "2030 Winter": {
+   "lat": 45.6258,
+   "lon": 6.4962,
+   "src": "median of venue coordinates"
+  },
+  "2032 Summer": {
+   "lat": -27.4789,
+   "lon": 153.0222,
+   "src": "median of venue coordinates"
+  }
+ },
+ "games": [
+  {
+   "key": "1896 Summer",
+   "year": 1896,
+   "season": "Summer",
+   "city": "Athens",
+   "country": "Greece",
+   "region": "Europe",
+   "open": "1896-04-06",
+   "close": "1896-04-15",
+   "held": true,
+   "note": "",
+   "n": 7,
+   "built": 4,
+   "open_sites": 1,
+   "areas": 2,
+   "located": 7,
+   "median_km": 3.6,
+   "max_km": 28.6,
+   "far_name": "Marathon, Greece",
+   "within_10": 6,
+   "within_10_pct": 85.71,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 37.9683,
+   "clon": 23.7344,
+   "hlat": 37.9853,
+   "hlon": 23.7314,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 1,
+   "reused": 3
+  },
+  {
+   "key": "1900 Summer",
+   "year": 1900,
+   "season": "Summer",
+   "city": "Paris",
+   "country": "France",
+   "region": "Europe",
+   "open": "1900-05-14",
+   "close": "1900-10-28",
+   "held": true,
+   "note": "",
+   "n": 13,
+   "built": 1,
+   "open_sites": 4,
+   "areas": 8,
+   "located": 12,
+   "median_km": 8.4,
+   "max_km": 171.8,
+   "far_name": "Le Havre",
+   "within_10": 6,
+   "within_10_pct": 50.0,
+   "within_50_pct": 83.33,
+   "over_100": 1,
+   "clat": 48.862,
+   "clon": 2.2593,
+   "hlat": 48.8686,
+   "hlon": 2.3314,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 1
+   },
+   "known": 0,
+   "reused": 5
+  },
+  {
+   "key": "1904 Summer",
+   "year": 1904,
+   "season": "Summer",
+   "city": "St. Louis",
+   "country": "United States",
+   "region": "North America",
+   "open": "1904-07-01",
+   "close": "1904-11-23",
+   "held": true,
+   "note": "",
+   "n": 5,
+   "built": 3,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 5,
+   "median_km": 2.7,
+   "max_km": 16.6,
+   "far_name": "Creve Coeur Lake Memorial Park",
+   "within_10": 4,
+   "within_10_pct": 80.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 38.6488,
+   "clon": -90.3136,
+   "hlat": 38.637,
+   "hlon": -90.2419,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 0
+   },
+   "known": 3,
+   "reused": 0
+  },
+  {
+   "key": "1908 Summer",
+   "year": 1908,
+   "season": "Summer",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "open": "1908-04-27",
+   "close": "1908-10-31",
+   "held": true,
+   "note": "",
+   "n": 12,
+   "built": 8,
+   "open_sites": 2,
+   "areas": 2,
+   "located": 11,
+   "median_km": 9.7,
+   "max_km": 585.8,
+   "far_name": "Hunters Quay",
+   "within_10": 6,
+   "within_10_pct": 54.55,
+   "within_50_pct": 72.73,
+   "over_100": 3,
+   "clat": 51.4875,
+   "clon": -0.2274,
+   "hlat": 51.5019,
+   "hlon": -0.1187,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 3,
+   "reused": 2
+  },
+  {
+   "key": "1912 Summer",
+   "year": 1912,
+   "season": "Summer",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "region": "Europe",
+   "open": "1912-07-06",
+   "close": "1912-07-22",
+   "held": true,
+   "note": "",
+   "n": 12,
+   "built": 5,
+   "open_sites": 2,
+   "areas": 5,
+   "located": 12,
+   "median_km": 3.8,
+   "max_km": 51.2,
+   "far_name": "Mälaren",
+   "within_10": 9,
+   "within_10_pct": 75.0,
+   "within_50_pct": 91.67,
+   "over_100": 0,
+   "clat": 59.3418,
+   "clon": 18.0508,
+   "hlat": 59.3527,
+   "hlon": 18.0954,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 2
+   },
+   "known": 3,
+   "reused": 1
+  },
+  {
+   "key": "1920 Summer",
+   "year": 1920,
+   "season": "Summer",
+   "city": "Antwerp",
+   "country": "Belgium",
+   "region": "Europe",
+   "open": "1920-08-14",
+   "close": "1920-09-12",
+   "held": true,
+   "note": "",
+   "n": 17,
+   "built": 11,
+   "open_sites": 4,
+   "areas": 2,
+   "located": 10,
+   "median_km": 6.7,
+   "max_km": 102.6,
+   "far_name": "Ostend",
+   "within_10": 6,
+   "within_10_pct": 60.0,
+   "within_50_pct": 90.0,
+   "over_100": 1,
+   "clat": 51.1844,
+   "clon": 4.3912,
+   "hlat": 51.2223,
+   "hlon": 4.4131,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 2,
+    "demolished": 4,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 2
+   },
+   "known": 9,
+   "reused": 1
+  },
+  {
+   "key": "1924 Summer",
+   "year": 1924,
+   "season": "Summer",
+   "city": "Paris",
+   "country": "France",
+   "region": "Europe",
+   "open": "1924-07-05",
+   "close": "1924-07-27",
+   "held": true,
+   "note": "",
+   "n": 18,
+   "built": 12,
+   "open_sites": 2,
+   "areas": 4,
+   "located": 16,
+   "median_km": 8.5,
+   "max_km": 173.0,
+   "far_name": "Le Havre",
+   "within_10": 9,
+   "within_10_pct": 56.25,
+   "within_50_pct": 81.25,
+   "over_100": 2,
+   "clat": 48.8643,
+   "clon": 2.2794,
+   "hlat": 48.8686,
+   "hlon": 2.3314,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 8
+   },
+   "known": 4,
+   "reused": 5
+  },
+  {
+   "key": "1924 Winter",
+   "year": 1924,
+   "season": "Winter",
+   "city": "Chamonix",
+   "country": "France",
+   "region": "Europe",
+   "open": "1924-01-25",
+   "close": "1924-02-05",
+   "held": true,
+   "note": "",
+   "n": 3,
+   "built": 3,
+   "open_sites": 0,
+   "areas": 0,
+   "located": 3,
+   "median_km": 1.3,
+   "max_km": 3.0,
+   "far_name": "Tremplin Olympique du Mont",
+   "within_10": 3,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 45.9153,
+   "clon": 6.8719,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 1
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "1928 Summer",
+   "year": 1928,
+   "season": "Summer",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "Europe",
+   "open": "1928-07-28",
+   "close": "1928-08-12",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 7,
+   "open_sites": 2,
+   "areas": 5,
+   "located": 12,
+   "median_km": 6.0,
+   "max_km": 81.7,
+   "far_name": "Monnikenhuize",
+   "within_10": 7,
+   "within_10_pct": 58.33,
+   "within_50_pct": 75.0,
+   "over_100": 0,
+   "clat": 52.3433,
+   "clon": 4.8767,
+   "hlat": 52.3519,
+   "hlon": 4.9147,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 2,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 4,
+   "reused": 1
+  },
+  {
+   "key": "1928 Winter",
+   "year": 1928,
+   "season": "Winter",
+   "city": "St. Moritz",
+   "country": "Switzerland",
+   "region": "Europe",
+   "open": "1928-02-11",
+   "close": "1928-02-19",
+   "held": true,
+   "note": "",
+   "n": 5,
+   "built": 4,
+   "open_sites": 0,
+   "areas": 1,
+   "located": 5,
+   "median_km": 0.4,
+   "max_km": 3.3,
+   "far_name": "Olympiaschanze",
+   "within_10": 5,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 46.5014,
+   "clon": 9.845,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 1,
+   "reused": 5
+  },
+  {
+   "key": "1932 Summer",
+   "year": 1932,
+   "season": "Summer",
+   "city": "Los Angeles",
+   "country": "United States",
+   "region": "North America",
+   "open": "1932-07-30",
+   "close": "1932-08-14",
+   "held": true,
+   "note": "",
+   "n": 19,
+   "built": 7,
+   "open_sites": 7,
+   "areas": 5,
+   "located": 15,
+   "median_km": 8.4,
+   "max_km": 32.0,
+   "far_name": "Long Beach Marine Stadium",
+   "within_10": 8,
+   "within_10_pct": 53.33,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 34.0147,
+   "clon": -118.2851,
+   "hlat": 33.9919,
+   "hlon": -118.1819,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 6
+   },
+   "known": 1,
+   "reused": 7
+  },
+  {
+   "key": "1932 Winter",
+   "year": 1932,
+   "season": "Winter",
+   "city": "Lake Placid",
+   "country": "United States",
+   "region": "North America",
+   "open": "1932-02-04",
+   "close": "1932-02-13",
+   "held": true,
+   "note": "",
+   "n": 6,
+   "built": 6,
+   "open_sites": 0,
+   "areas": 0,
+   "located": 6,
+   "median_km": 0.1,
+   "max_km": 8.7,
+   "far_name": "Mt. Van Hoevenberg Olympic Bobsled Run",
+   "within_10": 6,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 44.2825,
+   "clon": -73.984,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 1,
+   "reused": 4
+  },
+  {
+   "key": "1936 Summer",
+   "year": 1936,
+   "season": "Summer",
+   "city": "Berlin",
+   "country": "Germany",
+   "region": "Europe",
+   "open": "1936-08-01",
+   "close": "1936-08-16",
+   "held": true,
+   "note": "",
+   "n": 23,
+   "built": 14,
+   "open_sites": 6,
+   "areas": 3,
+   "located": 20,
+   "median_km": 2.1,
+   "max_km": 291.0,
+   "far_name": "Bay of Kiel",
+   "within_10": 13,
+   "within_10_pct": 65.0,
+   "within_50_pct": 95.0,
+   "over_100": 1,
+   "clat": 52.5162,
+   "clon": 13.2393,
+   "hlat": 52.5238,
+   "hlon": 13.3996,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 9
+   },
+   "known": 5,
+   "reused": 1
+  },
+  {
+   "key": "1936 Winter",
+   "year": 1936,
+   "season": "Winter",
+   "city": "Garmisch-Partenkirchen",
+   "country": "Germany",
+   "region": "Europe",
+   "open": "1936-02-06",
+   "close": "1936-02-16",
+   "held": true,
+   "note": "",
+   "n": 7,
+   "built": 3,
+   "open_sites": 4,
+   "areas": 0,
+   "located": 7,
+   "median_km": 1.7,
+   "max_km": 2.9,
+   "far_name": "Kreuzeck (Wetterstein)",
+   "within_10": 7,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 47.4775,
+   "clon": 11.0956,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 1
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "1948 Summer",
+   "year": 1948,
+   "season": "Summer",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "open": "1948-07-29",
+   "close": "1948-08-14",
+   "held": true,
+   "note": "",
+   "n": 25,
+   "built": 19,
+   "open_sites": 1,
+   "areas": 5,
+   "located": 24,
+   "median_km": 15.8,
+   "max_km": 256.5,
+   "far_name": "Torbay",
+   "within_10": 8,
+   "within_10_pct": 33.33,
+   "within_50_pct": 87.5,
+   "over_100": 1,
+   "clat": 51.4755,
+   "clon": -0.2741,
+   "hlat": 51.5019,
+   "hlon": -0.1187,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 4,
+    "demolished": 5,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 14,
+   "reused": 3
+  },
+  {
+   "key": "1948 Winter",
+   "year": 1948,
+   "season": "Winter",
+   "city": "St. Moritz",
+   "country": "Switzerland",
+   "region": "Europe",
+   "open": "1948-01-30",
+   "close": "1948-02-08",
+   "held": true,
+   "note": "",
+   "n": 6,
+   "built": 4,
+   "open_sites": 1,
+   "areas": 1,
+   "located": 6,
+   "median_km": 0.6,
+   "max_km": 4.2,
+   "far_name": "Piz Nair",
+   "within_10": 6,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 46.5015,
+   "clon": 9.8414,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 1,
+   "reused": 5
+  },
+  {
+   "key": "1952 Summer",
+   "year": 1952,
+   "season": "Summer",
+   "city": "Helsinki",
+   "country": "Finland",
+   "region": "Europe",
+   "open": "1952-07-19",
+   "close": "1952-08-03",
+   "held": true,
+   "note": "",
+   "n": 27,
+   "built": 13,
+   "open_sites": 1,
+   "areas": 13,
+   "located": 25,
+   "median_km": 4.0,
+   "max_km": 157.0,
+   "far_name": "Tampere",
+   "within_10": 17,
+   "within_10_pct": 68.0,
+   "within_50_pct": 76.0,
+   "over_100": 3,
+   "clat": 60.2056,
+   "clon": 24.9256,
+   "hlat": 60.1775,
+   "hlon": 24.9322,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 6,
+   "reused": 0
+  },
+  {
+   "key": "1952 Winter",
+   "year": 1952,
+   "season": "Winter",
+   "city": "Oslo",
+   "country": "Norway",
+   "region": "Europe",
+   "open": "1952-02-14",
+   "close": "1952-02-25",
+   "held": true,
+   "note": "",
+   "n": 13,
+   "built": 9,
+   "open_sites": 4,
+   "areas": 0,
+   "located": 12,
+   "median_km": 7.7,
+   "max_km": 73.8,
+   "far_name": "Norefjell",
+   "within_10": 7,
+   "within_10_pct": 58.33,
+   "within_50_pct": 83.33,
+   "over_100": 0,
+   "clat": 59.9607,
+   "clon": 10.6647,
+   "hlat": 59.9186,
+   "hlon": 10.748,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 6,
+   "reused": 0
+  },
+  {
+   "key": "1956 Summer",
+   "year": 1956,
+   "season": "Summer",
+   "city": "Melbourne",
+   "country": "Australia",
+   "region": "Oceania",
+   "open": "1956-11-22",
+   "close": "1956-12-08",
+   "held": true,
+   "note": "Equestrian events were held in Stockholm",
+   "n": 17,
+   "built": 10,
+   "open_sites": 4,
+   "areas": 3,
+   "located": 16,
+   "median_km": 6.9,
+   "max_km": 15597.3,
+   "far_name": "Stockholm Olympic Stadium",
+   "within_10": 9,
+   "within_10_pct": 56.25,
+   "within_50_pct": 81.25,
+   "over_100": 3,
+   "clat": -37.8183,
+   "clon": 144.9357,
+   "hlat": -37.8181,
+   "hlon": 144.9731,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 2,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 6
+   },
+   "known": 4,
+   "reused": 2
+  },
+  {
+   "key": "1956 Winter",
+   "year": 1956,
+   "season": "Winter",
+   "city": "Cortina d'Ampezzo",
+   "country": "Italy",
+   "region": "Europe",
+   "open": "1956-01-26",
+   "close": "1956-02-05",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 6,
+   "open_sites": 3,
+   "areas": 0,
+   "located": 9,
+   "median_km": 1.6,
+   "max_km": 10.6,
+   "far_name": "Lake Misurina",
+   "within_10": 8,
+   "within_10_pct": 88.89,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 46.5348,
+   "clon": 12.1331,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 3,
+   "reused": 2
+  },
+  {
+   "key": "1960 Summer",
+   "year": 1960,
+   "season": "Summer",
+   "city": "Rome",
+   "country": "Italy",
+   "region": "Europe",
+   "open": "1960-08-27",
+   "close": "1960-09-11",
+   "held": true,
+   "note": "",
+   "n": 34,
+   "built": 23,
+   "open_sites": 9,
+   "areas": 2,
+   "located": 23,
+   "median_km": 9.3,
+   "max_km": 251.6,
+   "far_name": "Stadio Armando Picchi",
+   "within_10": 14,
+   "within_10_pct": 60.87,
+   "within_50_pct": 69.57,
+   "over_100": 6,
+   "clat": 41.9142,
+   "clon": 12.4744,
+   "hlat": 41.8979,
+   "hlon": 12.4813,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 2,
+    "planned": 0,
+    "unknown": 17
+   },
+   "known": 6,
+   "reused": 0
+  },
+  {
+   "key": "1960 Winter",
+   "year": 1960,
+   "season": "Winter",
+   "city": "Squaw Valley",
+   "country": "United States",
+   "region": "North America",
+   "open": "1960-02-18",
+   "close": "1960-02-28",
+   "held": true,
+   "note": "",
+   "n": 6,
+   "built": 4,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 4,
+   "median_km": 0.3,
+   "max_km": 18.0,
+   "far_name": "Ed Z'berg Sugar Pine Point State Park",
+   "within_10": 3,
+   "within_10_pct": 75.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 39.195,
+   "clon": -120.2319,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 2
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "1964 Summer",
+   "year": 1964,
+   "season": "Summer",
+   "city": "Tokyo",
+   "country": "Japan",
+   "region": "Asia",
+   "open": "1964-10-10",
+   "close": "1964-10-24",
+   "held": true,
+   "note": "",
+   "n": 34,
+   "built": 20,
+   "open_sites": 4,
+   "areas": 10,
+   "located": 30,
+   "median_km": 10.7,
+   "max_km": 394.2,
+   "far_name": "Nagai Stadium",
+   "within_10": 14,
+   "within_10_pct": 46.67,
+   "within_50_pct": 93.33,
+   "over_100": 2,
+   "clat": 35.6682,
+   "clon": 139.6581,
+   "hlat": 35.687,
+   "hlon": 139.7495,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 2,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 11
+   },
+   "known": 9,
+   "reused": 6
+  },
+  {
+   "key": "1964 Winter",
+   "year": 1964,
+   "season": "Winter",
+   "city": "Innsbruck",
+   "country": "Austria",
+   "region": "Europe",
+   "open": "1964-01-29",
+   "close": "1964-02-09",
+   "held": true,
+   "note": "",
+   "n": 10,
+   "built": 7,
+   "open_sites": 1,
+   "areas": 2,
+   "located": 10,
+   "median_km": 2.9,
+   "max_km": 18.6,
+   "far_name": "Toni-Seelos-Olympiaschanze",
+   "within_10": 7,
+   "within_10_pct": 70.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 47.2574,
+   "clon": 11.4062,
+   "hlat": 47.2804,
+   "hlon": 11.41,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 2,
+   "reused": 9
+  },
+  {
+   "key": "1968 Summer",
+   "year": 1968,
+   "season": "Summer",
+   "city": "Mexico City",
+   "country": "Mexico",
+   "region": "North America",
+   "open": "1968-10-12",
+   "close": "1968-10-27",
+   "held": true,
+   "note": "",
+   "n": 26,
+   "built": 24,
+   "open_sites": 1,
+   "areas": 1,
+   "located": 22,
+   "median_km": 7.6,
+   "max_km": 457.9,
+   "far_name": "Estadio Jalisco",
+   "within_10": 16,
+   "within_10_pct": 72.73,
+   "within_50_pct": 77.27,
+   "over_100": 5,
+   "clat": 19.4053,
+   "clon": -99.1685,
+   "hlat": 19.4444,
+   "hlon": -99.1329,
+   "fates": {
+    "in_use": 11,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 13
+   },
+   "known": 11,
+   "reused": 0
+  },
+  {
+   "key": "1968 Winter",
+   "year": 1968,
+   "season": "Winter",
+   "city": "Grenoble",
+   "country": "France",
+   "region": "Europe",
+   "open": "1968-02-06",
+   "close": "1968-02-18",
+   "held": true,
+   "note": "",
+   "n": 10,
+   "built": 5,
+   "open_sites": 1,
+   "areas": 4,
+   "located": 10,
+   "median_km": 8.0,
+   "max_km": 29.0,
+   "far_name": "Alpe d'Huez",
+   "within_10": 6,
+   "within_10_pct": 60.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 45.1689,
+   "clon": 5.7349,
+   "hlat": 45.1804,
+   "hlon": 5.72,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "1972 Summer",
+   "year": 1972,
+   "season": "Summer",
+   "city": "Munich",
+   "country": "West Germany",
+   "region": "Europe",
+   "open": "1972-08-26",
+   "close": "1972-09-11",
+   "held": true,
+   "note": "",
+   "n": 29,
+   "built": 23,
+   "open_sites": 4,
+   "areas": 2,
+   "located": 24,
+   "median_km": 17.5,
+   "max_km": 702.9,
+   "far_name": "Bay of Kiel",
+   "within_10": 9,
+   "within_10_pct": 37.5,
+   "within_50_pct": 70.83,
+   "over_100": 5,
+   "clat": 48.2374,
+   "clon": 11.5282,
+   "hlat": 48.1319,
+   "hlon": 11.573,
+   "fates": {
+    "in_use": 8,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 3,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 10
+   },
+   "known": 13,
+   "reused": 1
+  },
+  {
+   "key": "1972 Winter",
+   "year": 1972,
+   "season": "Winter",
+   "city": "Sapporo",
+   "country": "Japan",
+   "region": "Asia",
+   "open": "1972-02-03",
+   "close": "1972-02-13",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 7,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 8,
+   "median_km": 5.6,
+   "max_km": 26.9,
+   "far_name": "Mount Eniwa",
+   "within_10": 6,
+   "within_10_pct": 75.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 43.0342,
+   "clon": 141.3193,
+   "hlat": 43.0769,
+   "hlon": 141.3381,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "1976 Summer",
+   "year": 1976,
+   "season": "Summer",
+   "city": "Montreal",
+   "country": "Canada",
+   "region": "North America",
+   "open": "1976-07-17",
+   "close": "1976-08-01",
+   "held": true,
+   "note": "",
+   "n": 29,
+   "built": 22,
+   "open_sites": 5,
+   "areas": 2,
+   "located": 25,
+   "median_km": 5.9,
+   "max_km": 505.7,
+   "far_name": "Varsity Stadium",
+   "within_10": 16,
+   "within_10_pct": 64.0,
+   "within_50_pct": 68.0,
+   "over_100": 6,
+   "clat": 45.51,
+   "clon": -73.5568,
+   "hlat": 45.5019,
+   "hlon": -73.5852,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 17
+   },
+   "known": 5,
+   "reused": 0
+  },
+  {
+   "key": "1976 Winter",
+   "year": 1976,
+   "season": "Winter",
+   "city": "Innsbruck",
+   "country": "Austria",
+   "region": "Europe",
+   "open": "1976-02-04",
+   "close": "1976-02-15",
+   "held": true,
+   "note": "",
+   "n": 8,
+   "built": 6,
+   "open_sites": 1,
+   "areas": 1,
+   "located": 8,
+   "median_km": 1.5,
+   "max_km": 10.4,
+   "far_name": "Axamer Lizum",
+   "within_10": 7,
+   "within_10_pct": 87.5,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 47.2529,
+   "clon": 11.4096,
+   "hlat": 47.2804,
+   "hlon": 11.41,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 4
+   },
+   "known": 2,
+   "reused": 8
+  },
+  {
+   "key": "1980 Summer",
+   "year": 1980,
+   "season": "Summer",
+   "city": "Moscow",
+   "country": "Soviet Union",
+   "region": "Europe",
+   "open": "1980-07-19",
+   "close": "1980-08-03",
+   "held": true,
+   "note": "",
+   "n": 28,
+   "built": 26,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 22,
+   "median_km": 6.7,
+   "max_km": 859.8,
+   "far_name": "Tallinn Olympic Yachting Centre",
+   "within_10": 17,
+   "within_10_pct": 77.27,
+   "within_50_pct": 81.82,
+   "over_100": 4,
+   "clat": 55.7721,
+   "clon": 37.5482,
+   "hlat": 55.7541,
+   "hlon": 37.6136,
+   "fates": {
+    "in_use": 13,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 5,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 19,
+   "reused": 0
+  },
+  {
+   "key": "1980 Winter",
+   "year": 1980,
+   "season": "Winter",
+   "city": "Lake Placid",
+   "country": "United States",
+   "region": "North America",
+   "open": "1980-02-13",
+   "close": "1980-02-24",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 8,
+   "open_sites": 1,
+   "areas": 0,
+   "located": 9,
+   "median_km": 2.8,
+   "max_km": 12.4,
+   "far_name": "Whiteface Mountain",
+   "within_10": 8,
+   "within_10_pct": 88.89,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 44.2629,
+   "clon": -73.964,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 1,
+   "reused": 4
+  },
+  {
+   "key": "1984 Summer",
+   "year": 1984,
+   "season": "Summer",
+   "city": "Los Angeles",
+   "country": "United States",
+   "region": "North America",
+   "open": "1984-07-28",
+   "close": "1984-08-12",
+   "held": true,
+   "note": "",
+   "n": 37,
+   "built": 27,
+   "open_sites": 3,
+   "areas": 7,
+   "located": 34,
+   "median_km": 18.2,
+   "max_km": 4168.3,
+   "far_name": "Harvard Stadium",
+   "within_10": 10,
+   "within_10_pct": 29.41,
+   "within_50_pct": 73.53,
+   "over_100": 5,
+   "clat": 34.0208,
+   "clon": -118.2775,
+   "hlat": 33.9919,
+   "hlon": -118.1819,
+   "fates": {
+    "in_use": 9,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 2,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 15
+   },
+   "known": 12,
+   "reused": 11
+  },
+  {
+   "key": "1984 Winter",
+   "year": 1984,
+   "season": "Winter",
+   "city": "Sarajevo",
+   "country": "Yugoslavia",
+   "region": "Europe",
+   "open": "1984-02-08",
+   "close": "1984-02-19",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 7,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 9,
+   "median_km": 3.6,
+   "max_km": 23.6,
+   "far_name": "Igman",
+   "within_10": 5,
+   "within_10_pct": 55.56,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 43.8411,
+   "clon": 18.4091,
+   "hlat": 43.85,
+   "hlon": 18.383,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 2,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 2
+   },
+   "known": 5,
+   "reused": 0
+  },
+  {
+   "key": "1988 Summer",
+   "year": 1988,
+   "season": "Summer",
+   "city": "Seoul",
+   "country": "South Korea",
+   "region": "Asia",
+   "open": "1988-09-17",
+   "close": "1988-10-02",
+   "held": true,
+   "note": "",
+   "n": 32,
+   "built": 30,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 28,
+   "median_km": 8.4,
+   "max_km": 316.0,
+   "far_name": "Busan Gudeok Stadium",
+   "within_10": 17,
+   "within_10_pct": 60.71,
+   "within_50_pct": 82.14,
+   "over_100": 5,
+   "clat": 37.5155,
+   "clon": 127.1227,
+   "hlat": 37.5683,
+   "hlon": 126.9978,
+   "fates": {
+    "in_use": 9,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 3,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 18
+   },
+   "known": 12,
+   "reused": 0
+  },
+  {
+   "key": "1988 Winter",
+   "year": 1988,
+   "season": "Winter",
+   "city": "Calgary",
+   "country": "Canada",
+   "region": "North America",
+   "open": "1988-02-13",
+   "close": "1988-02-28",
+   "held": true,
+   "note": "",
+   "n": 10,
+   "built": 7,
+   "open_sites": 3,
+   "areas": 0,
+   "located": 9,
+   "median_km": 6.3,
+   "max_km": 88.3,
+   "far_name": "Canmore Nordic Centre Provincial Park",
+   "within_10": 7,
+   "within_10_pct": 77.78,
+   "within_50_pct": 77.78,
+   "over_100": 0,
+   "clat": 51.0703,
+   "clon": -114.1264,
+   "hlat": 51.0849,
+   "hlon": -114.0819,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 4
+   },
+   "known": 3,
+   "reused": 0
+  },
+  {
+   "key": "1992 Summer",
+   "year": 1992,
+   "season": "Summer",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "open": "1992-07-25",
+   "close": "1992-08-09",
+   "held": true,
+   "note": "",
+   "n": 42,
+   "built": 36,
+   "open_sites": 4,
+   "areas": 2,
+   "located": 33,
+   "median_km": 5.2,
+   "max_km": 255.5,
+   "far_name": "La Romareda",
+   "within_10": 20,
+   "within_10_pct": 60.61,
+   "within_50_pct": 87.88,
+   "over_100": 2,
+   "clat": 41.394,
+   "clon": 2.1502,
+   "hlat": 41.3852,
+   "hlon": 2.1814,
+   "fates": {
+    "in_use": 11,
+    "converted": 0,
+    "closed": 1,
+    "demolished": 2,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 21
+   },
+   "known": 15,
+   "reused": 0
+  },
+  {
+   "key": "1992 Winter",
+   "year": 1992,
+   "season": "Winter",
+   "city": "Albertville",
+   "country": "France",
+   "region": "Europe",
+   "open": "1992-02-08",
+   "close": "1992-02-23",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 7,
+   "open_sites": 4,
+   "areas": 3,
+   "located": 14,
+   "median_km": 18.3,
+   "max_km": 33.4,
+   "far_name": "Les Saisies",
+   "within_10": 4,
+   "within_10_pct": 28.57,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 45.4595,
+   "clon": 6.5913,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 4,
+   "reused": 3
+  },
+  {
+   "key": "1994 Winter",
+   "year": 1994,
+   "season": "Winter",
+   "city": "Lillehammer",
+   "country": "Norway",
+   "region": "Europe",
+   "open": "1994-02-12",
+   "close": "1994-02-27",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 13,
+   "open_sites": 1,
+   "areas": 0,
+   "located": 14,
+   "median_km": 1.6,
+   "max_km": 49.8,
+   "far_name": "Vikingskipet",
+   "within_10": 8,
+   "within_10_pct": 57.14,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 61.1238,
+   "clon": 10.4762,
+   "hlat": 61.1333,
+   "hlon": 10.5,
+   "fates": {
+    "in_use": 6,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 6,
+   "reused": 11
+  },
+  {
+   "key": "1996 Summer",
+   "year": 1996,
+   "season": "Summer",
+   "city": "Atlanta",
+   "country": "United States",
+   "region": "North America",
+   "open": "1996-07-19",
+   "close": "1996-08-04",
+   "held": true,
+   "note": "",
+   "n": 26,
+   "built": 23,
+   "open_sites": 3,
+   "areas": 0,
+   "located": 24,
+   "median_km": 24.4,
+   "max_km": 973.9,
+   "far_name": "Miami Orange Bowl",
+   "within_10": 10,
+   "within_10_pct": 41.67,
+   "within_50_pct": 58.33,
+   "over_100": 7,
+   "clat": 33.7568,
+   "clon": -84.3892,
+   "hlat": 33.832,
+   "hlon": -84.4019,
+   "fates": {
+    "in_use": 6,
+    "converted": 0,
+    "closed": 3,
+    "demolished": 5,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 9
+   },
+   "known": 14,
+   "reused": 0
+  },
+  {
+   "key": "1998 Winter",
+   "year": 1998,
+   "season": "Winter",
+   "city": "Nagano",
+   "country": "Japan",
+   "region": "Asia",
+   "open": "1998-02-07",
+   "close": "1998-02-22",
+   "held": true,
+   "note": "",
+   "n": 17,
+   "built": 9,
+   "open_sites": 7,
+   "areas": 1,
+   "located": 16,
+   "median_km": 20.4,
+   "max_km": 53.0,
+   "far_name": "Kazakoshi Park Arena",
+   "within_10": 7,
+   "within_10_pct": 43.75,
+   "within_50_pct": 87.5,
+   "over_100": 0,
+   "clat": 36.6779,
+   "clon": 138.2011,
+   "hlat": 36.65,
+   "hlon": 138.17,
+   "fates": {
+    "in_use": 6,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 6,
+   "reused": 1
+  },
+  {
+   "key": "2000 Summer",
+   "year": 2000,
+   "season": "Summer",
+   "city": "Sydney",
+   "country": "Australia",
+   "region": "Oceania",
+   "open": "2000-09-15",
+   "close": "2000-10-01",
+   "held": true,
+   "note": "",
+   "n": 34,
+   "built": 25,
+   "open_sites": 4,
+   "areas": 5,
+   "located": 34,
+   "median_km": 14.3,
+   "max_km": 1152.2,
+   "far_name": "Hindmarsh Stadium",
+   "within_10": 13,
+   "within_10_pct": 38.24,
+   "within_50_pct": 88.24,
+   "over_100": 4,
+   "clat": -33.8542,
+   "clon": 151.0679,
+   "hlat": -33.9181,
+   "hlon": 151.1832,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 3,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 18
+   },
+   "known": 7,
+   "reused": 2
+  },
+  {
+   "key": "2002 Winter",
+   "year": 2002,
+   "season": "Winter",
+   "city": "Salt Lake City",
+   "country": "United States",
+   "region": "North America",
+   "open": "2002-02-08",
+   "close": "2002-02-24",
+   "held": true,
+   "note": "",
+   "n": 15,
+   "built": 11,
+   "open_sites": 3,
+   "areas": 1,
+   "located": 15,
+   "median_km": 22.6,
+   "max_km": 59.4,
+   "far_name": "Snowbasin",
+   "within_10": 3,
+   "within_10_pct": 20.0,
+   "within_50_pct": 80.0,
+   "over_100": 0,
+   "clat": 40.7078,
+   "clon": -111.6381,
+   "hlat": 40.777,
+   "hlon": -111.932,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 10
+   },
+   "known": 1,
+   "reused": 0
+  },
+  {
+   "key": "2004 Summer",
+   "year": 2004,
+   "season": "Summer",
+   "city": "Athens",
+   "country": "Greece",
+   "region": "Europe",
+   "open": "2004-08-13",
+   "close": "2004-08-29",
+   "held": true,
+   "note": "",
+   "n": 44,
+   "built": 39,
+   "open_sites": 3,
+   "areas": 2,
+   "located": 38,
+   "median_km": 8.4,
+   "max_km": 318.0,
+   "far_name": "Pankritio Stadium",
+   "within_10": 27,
+   "within_10_pct": 71.05,
+   "within_50_pct": 89.47,
+   "over_100": 4,
+   "clat": 37.9761,
+   "clon": 23.7321,
+   "hlat": 37.9853,
+   "hlon": 23.7314,
+   "fates": {
+    "in_use": 11,
+    "converted": 0,
+    "closed": 2,
+    "demolished": 3,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 23
+   },
+   "known": 16,
+   "reused": 3
+  },
+  {
+   "key": "2006 Winter",
+   "year": 2006,
+   "season": "Winter",
+   "city": "Turin",
+   "country": "Italy",
+   "region": "Europe",
+   "open": "2006-02-10",
+   "close": "2006-02-26",
+   "held": true,
+   "note": "",
+   "n": 20,
+   "built": 14,
+   "open_sites": 0,
+   "areas": 6,
+   "located": 13,
+   "median_km": 25.3,
+   "max_km": 43.2,
+   "far_name": "Cesana Pariol",
+   "within_10": 0,
+   "within_10_pct": 0.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 45.0069,
+   "clon": 7.3487,
+   "hlat": 45.0723,
+   "hlon": 7.668,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 2,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 11
+   },
+   "known": 3,
+   "reused": 0
+  },
+  {
+   "key": "2008 Summer",
+   "year": 2008,
+   "season": "Summer",
+   "city": "Beijing",
+   "country": "China",
+   "region": "Asia",
+   "open": "2008-08-08",
+   "close": "2008-08-24",
+   "held": true,
+   "note": "",
+   "n": 37,
+   "built": 35,
+   "open_sites": 1,
+   "areas": 1,
+   "located": 37,
+   "median_km": 7.0,
+   "max_km": 1966.1,
+   "far_name": "Hong Kong Sports Institute",
+   "within_10": 21,
+   "within_10_pct": 56.76,
+   "within_50_pct": 83.78,
+   "over_100": 6,
+   "clat": 39.9792,
+   "clon": 116.384,
+   "hlat": 39.9308,
+   "hlon": 116.3863,
+   "fates": {
+    "in_use": 13,
+    "converted": 1,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 3,
+    "planned": 0,
+    "unknown": 17
+   },
+   "known": 18,
+   "reused": 7
+  },
+  {
+   "key": "2010 Winter",
+   "year": 2010,
+   "season": "Winter",
+   "city": "Vancouver",
+   "country": "Canada",
+   "region": "North America",
+   "open": "2010-02-12",
+   "close": "2010-02-28",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 10,
+   "open_sites": 4,
+   "areas": 0,
+   "located": 12,
+   "median_km": 4.4,
+   "max_km": 95.3,
+   "far_name": "Whistler Olympic Park",
+   "within_10": 8,
+   "within_10_pct": 66.67,
+   "within_50_pct": 83.33,
+   "over_100": 0,
+   "clat": 49.2787,
+   "clon": -123.1119,
+   "hlat": 49.2754,
+   "hlon": -123.1236,
+   "fates": {
+    "in_use": 3,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 3,
+   "reused": 0
+  },
+  {
+   "key": "2010 Youth Summer",
+   "year": 2010,
+   "season": "Youth Summer",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "Asia",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 16,
+   "built": 14,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 16,
+   "median_km": 3.9,
+   "max_km": 15.9,
+   "far_name": "Singapore Turf Club",
+   "within_10": 13,
+   "within_10_pct": 81.25,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 1.3226,
+   "clon": 103.8639,
+   "hlat": 1.295,
+   "hlon": 103.8539,
+   "fates": {
+    "in_use": 6,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 8
+   },
+   "known": 6,
+   "reused": 0
+  },
+  {
+   "key": "2012 Summer",
+   "year": 2012,
+   "season": "Summer",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "open": "2012-07-27",
+   "close": "2012-08-12",
+   "held": true,
+   "note": "",
+   "n": 37,
+   "built": 28,
+   "open_sites": 8,
+   "areas": 1,
+   "located": 34,
+   "median_km": 10.0,
+   "max_km": 551.9,
+   "far_name": "Hampden Park",
+   "within_10": 17,
+   "within_10_pct": 50.0,
+   "within_50_pct": 82.35,
+   "over_100": 6,
+   "clat": 51.5394,
+   "clon": -0.0203,
+   "hlat": 51.5019,
+   "hlon": -0.1187,
+   "fates": {
+    "in_use": 9,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 17
+   },
+   "known": 11,
+   "reused": 3
+  },
+  {
+   "key": "2012 Youth Winter",
+   "year": 2012,
+   "season": "Youth Winter",
+   "city": "Innsbruck",
+   "country": "Austria",
+   "region": "Europe",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 7,
+   "open_sites": 1,
+   "areas": 1,
+   "located": 8,
+   "median_km": 5.2,
+   "max_km": 29.1,
+   "far_name": "Kühtai",
+   "within_10": 5,
+   "within_10_pct": 62.5,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 47.2529,
+   "clon": 11.4044,
+   "hlat": 47.2804,
+   "hlon": 11.41,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 2,
+   "reused": 6
+  },
+  {
+   "key": "2014 Winter",
+   "year": 2014,
+   "season": "Winter",
+   "city": "Sochi",
+   "country": "Russia",
+   "region": "Europe",
+   "open": "2014-02-07",
+   "close": "2014-02-23",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 11,
+   "open_sites": 1,
+   "areas": 2,
+   "located": 13,
+   "median_km": 0.9,
+   "max_km": 43.3,
+   "far_name": "Laura Biathlon & Ski Complex",
+   "within_10": 7,
+   "within_10_pct": 53.85,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 43.4086,
+   "clon": 39.9584,
+   "hlat": 43.59,
+   "hlon": 39.73,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 9
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "2014 Youth Summer",
+   "year": 2014,
+   "season": "Youth Summer",
+   "city": "Nanjing",
+   "country": "China",
+   "region": "Asia",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 6,
+   "open_sites": 2,
+   "areas": 1,
+   "located": 8,
+   "median_km": 5.5,
+   "max_km": 18.7,
+   "far_name": "Jiangning Sports Center",
+   "within_10": 6,
+   "within_10_pct": 75.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 32.0471,
+   "clon": 118.7687,
+   "hlat": 32.052,
+   "hlon": 118.778,
+   "fates": {
+    "in_use": 1,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 1,
+   "reused": 0
+  },
+  {
+   "key": "2016 Summer",
+   "year": 2016,
+   "season": "Summer",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "region": "South America",
+   "open": "2016-08-05",
+   "close": "2016-08-21",
+   "held": true,
+   "note": "",
+   "n": 44,
+   "built": 36,
+   "open_sites": 5,
+   "areas": 3,
+   "located": 39,
+   "median_km": 12.1,
+   "max_km": 2845.5,
+   "far_name": "Arena da Amazônia",
+   "within_10": 14,
+   "within_10_pct": 35.9,
+   "within_50_pct": 87.18,
+   "over_100": 5,
+   "clat": -22.9669,
+   "clon": -43.394,
+   "hlat": -22.9231,
+   "hlon": -43.227,
+   "fates": {
+    "in_use": 11,
+    "converted": 1,
+    "closed": 1,
+    "demolished": 1,
+    "temporary": 2,
+    "planned": 0,
+    "unknown": 20
+   },
+   "known": 16,
+   "reused": 0
+  },
+  {
+   "key": "2016 Youth Winter",
+   "year": 2016,
+   "season": "Youth Winter",
+   "city": "Lillehammer",
+   "country": "Norway",
+   "region": "Europe",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 12,
+   "built": 12,
+   "open_sites": 0,
+   "areas": 0,
+   "located": 12,
+   "median_km": 1.5,
+   "max_km": 49.7,
+   "far_name": "Vikingskipet",
+   "within_10": 7,
+   "within_10_pct": 58.33,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 61.1235,
+   "clon": 10.4806,
+   "hlat": 61.1333,
+   "hlon": 10.5,
+   "fates": {
+    "in_use": 7,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 7,
+   "reused": 11
+  },
+  {
+   "key": "2018 Winter",
+   "year": 2018,
+   "season": "Winter",
+   "city": "Pyeongchang",
+   "country": "South Korea",
+   "region": "Asia",
+   "open": "2018-02-09",
+   "close": "2018-02-25",
+   "held": true,
+   "note": "",
+   "n": 14,
+   "built": 11,
+   "open_sites": 3,
+   "areas": 0,
+   "located": 14,
+   "median_km": 19.5,
+   "max_km": 34.4,
+   "far_name": "Phoenix Pyeongchang",
+   "within_10": 6,
+   "within_10_pct": 42.86,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 37.6656,
+   "clon": 128.6956,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 6,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 4
+   },
+   "known": 7,
+   "reused": 9
+  },
+  {
+   "key": "2018 Youth Summer",
+   "year": 2018,
+   "season": "Youth Summer",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "region": "South America",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 9,
+   "built": 7,
+   "open_sites": 2,
+   "areas": 0,
+   "located": 5,
+   "median_km": 3.5,
+   "max_km": 16.9,
+   "far_name": "Hurlingham Club (Argentina)",
+   "within_10": 3,
+   "within_10_pct": 60.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": -34.5733,
+   "clon": -58.4461,
+   "hlat": -34.6006,
+   "hlon": -58.3995,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 3
+   },
+   "known": 4,
+   "reused": 0
+  },
+  {
+   "key": "2020 Summer",
+   "year": 2020,
+   "season": "Summer",
+   "city": "Tokyo",
+   "country": "Japan",
+   "region": "Asia",
+   "open": "2021-07-23",
+   "close": "2021-08-08",
+   "held": true,
+   "note": "",
+   "n": 41,
+   "built": 33,
+   "open_sites": 8,
+   "areas": 0,
+   "located": 37,
+   "median_km": 8.3,
+   "max_km": 831.1,
+   "far_name": "Sapporo Dome",
+   "within_10": 19,
+   "within_10_pct": 51.35,
+   "within_50_pct": 83.78,
+   "over_100": 3,
+   "clat": 35.6494,
+   "clon": 139.7642,
+   "hlat": 35.687,
+   "hlon": 139.7495,
+   "fates": {
+    "in_use": 13,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 19
+   },
+   "known": 14,
+   "reused": 5
+  },
+  {
+   "key": "2020 Youth Winter",
+   "year": 2020,
+   "season": "Youth Winter",
+   "city": "Lausanne",
+   "country": "Switzerland",
+   "region": "Europe",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 11,
+   "built": 2,
+   "open_sites": 0,
+   "areas": 9,
+   "located": 10,
+   "median_km": 32.8,
+   "max_km": 236.6,
+   "far_name": "St. Moritz",
+   "within_10": 0,
+   "within_10_pct": 0.0,
+   "within_50_pct": 80.0,
+   "over_100": 1,
+   "clat": 46.48,
+   "clon": 6.7468,
+   "hlat": 46.5304,
+   "hlon": 6.65,
+   "fates": {
+    "in_use": 0,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 1,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 1
+   },
+   "known": 1,
+   "reused": 1
+  },
+  {
+   "key": "2022 Winter",
+   "year": 2022,
+   "season": "Winter",
+   "city": "Beijing",
+   "country": "China",
+   "region": "Asia",
+   "open": "2022-02-04",
+   "close": "2022-02-20",
+   "held": true,
+   "note": "",
+   "n": 15,
+   "built": 11,
+   "open_sites": 2,
+   "areas": 2,
+   "located": 15,
+   "median_km": 9.9,
+   "max_km": 122.2,
+   "far_name": "Snow Ruyi National Ski Jumping Centre",
+   "within_10": 8,
+   "within_10_pct": 53.33,
+   "within_50_pct": 66.67,
+   "over_100": 1,
+   "clat": 39.9982,
+   "clon": 116.2747,
+   "hlat": 39.9308,
+   "hlon": 116.3863,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 7
+   },
+   "known": 4,
+   "reused": 7
+  },
+  {
+   "key": "2024 Summer",
+   "year": 2024,
+   "season": "Summer",
+   "city": "Paris",
+   "country": "France",
+   "region": "Europe",
+   "open": "2024-07-26",
+   "close": "2024-08-11",
+   "held": true,
+   "note": "",
+   "n": 45,
+   "built": 30,
+   "open_sites": 8,
+   "areas": 7,
+   "located": 40,
+   "median_km": 10.8,
+   "max_km": 15723.6,
+   "far_name": "Teahupoʻo",
+   "within_10": 20,
+   "within_10_pct": 50.0,
+   "within_50_pct": 72.5,
+   "over_100": 11,
+   "clat": 48.8556,
+   "clon": 2.3076,
+   "hlat": 48.8686,
+   "hlon": 2.3314,
+   "fates": {
+    "in_use": 7,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 1,
+    "planned": 0,
+    "unknown": 22
+   },
+   "known": 8,
+   "reused": 3
+  },
+  {
+   "key": "2024 Youth Winter",
+   "year": 2024,
+   "season": "Youth Winter",
+   "city": "Gangwon",
+   "country": "South Korea",
+   "region": "Asia",
+   "open": "",
+   "close": "",
+   "held": true,
+   "note": "",
+   "n": 13,
+   "built": 10,
+   "open_sites": 2,
+   "areas": 1,
+   "located": 13,
+   "median_km": 13.5,
+   "max_km": 54.3,
+   "far_name": "Welli Hilli Park",
+   "within_10": 0,
+   "within_10_pct": 0.0,
+   "within_50_pct": 84.62,
+   "over_100": 0,
+   "clat": 37.6642,
+   "clon": 128.8261,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 5
+   },
+   "known": 5,
+   "reused": 9
+  },
+  {
+   "key": "2026 Winter",
+   "year": 2026,
+   "season": "Winter",
+   "city": "Milan and Cortina d'Ampezzo",
+   "country": "Italy",
+   "region": "Europe",
+   "open": "2026-02-06",
+   "close": "2026-02-22",
+   "held": true,
+   "note": "",
+   "n": 18,
+   "built": 14,
+   "open_sites": 2,
+   "areas": 2,
+   "located": 16,
+   "median_km": 104.3,
+   "max_km": 175.9,
+   "far_name": "South Tyrol Arena",
+   "within_10": 0,
+   "within_10_pct": 0.0,
+   "within_50_pct": 0.0,
+   "over_100": 9,
+   "clat": 45.8863,
+   "clon": 10.3717,
+   "hlat": 45.4719,
+   "hlon": 9.2031,
+   "fates": {
+    "in_use": 5,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 9
+   },
+   "known": 5,
+   "reused": 2
+  },
+  {
+   "key": "2026 Youth Summer",
+   "year": 2026,
+   "season": "Youth Summer",
+   "city": "Dakar",
+   "country": "Senegal",
+   "region": "Africa",
+   "open": "",
+   "close": "",
+   "held": false,
+   "note": "",
+   "n": 2,
+   "built": 2,
+   "open_sites": 0,
+   "areas": 0,
+   "located": 2,
+   "median_km": 0.6,
+   "max_km": 0.6,
+   "far_name": "Abdoulaye Wade Stadium",
+   "within_10": 2,
+   "within_10_pct": 100.0,
+   "within_50_pct": 100.0,
+   "over_100": 0,
+   "clat": 14.7332,
+   "clon": -17.2067,
+   "hlat": 14.7178,
+   "hlon": -17.4751,
+   "fates": {
+    "in_use": 2,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 0
+   },
+   "known": 2,
+   "reused": 0
+  },
+  {
+   "key": "2028 Summer",
+   "year": 2028,
+   "season": "Summer",
+   "city": "Los Angeles",
+   "country": "United States",
+   "region": "North America",
+   "open": "2028-07-14",
+   "close": "2028-07-30",
+   "held": false,
+   "note": "",
+   "n": 49,
+   "built": 33,
+   "open_sites": 8,
+   "areas": 8,
+   "located": 47,
+   "median_km": 20.4,
+   "max_km": 3951.0,
+   "far_name": "Etihad Park",
+   "within_10": 12,
+   "within_10_pct": 25.53,
+   "within_50_pct": 78.72,
+   "over_100": 9,
+   "clat": 34.0431,
+   "clon": -118.261,
+   "hlat": 33.9919,
+   "hlon": -118.1819,
+   "fates": {
+    "in_use": 9,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 1,
+    "unknown": 23
+   },
+   "known": 10,
+   "reused": 13
+  },
+  {
+   "key": "2030 Winter",
+   "year": 2030,
+   "season": "Winter",
+   "city": "French Alps",
+   "country": "France",
+   "region": "Europe",
+   "open": "2030-02-01",
+   "close": "2030-02-17",
+   "held": false,
+   "note": "Speed skating planned for Heerenveen, Netherlands",
+   "n": 12,
+   "built": 6,
+   "open_sites": 2,
+   "areas": 4,
+   "located": 12,
+   "median_km": 59.1,
+   "max_km": 814.1,
+   "far_name": "Thialf",
+   "within_10": 0,
+   "within_10_pct": 0.0,
+   "within_50_pct": 50.0,
+   "over_100": 4,
+   "clat": 45.6258,
+   "clon": 6.4962,
+   "hlat": null,
+   "hlon": null,
+   "fates": {
+    "in_use": 4,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 0,
+    "unknown": 2
+   },
+   "known": 4,
+   "reused": 3
+  },
+  {
+   "key": "2032 Summer",
+   "year": 2032,
+   "season": "Summer",
+   "city": "Brisbane",
+   "country": "Australia",
+   "region": "Oceania",
+   "open": "2032-07-23",
+   "close": "2032-08-08",
+   "held": false,
+   "note": "",
+   "n": 27,
+   "built": 23,
+   "open_sites": 3,
+   "areas": 1,
+   "located": 24,
+   "median_km": 67.5,
+   "max_km": 1389.7,
+   "far_name": "Barlow Park",
+   "within_10": 9,
+   "within_10_pct": 37.5,
+   "within_50_pct": 45.83,
+   "over_100": 6,
+   "clat": -27.4789,
+   "clon": 153.0222,
+   "hlat": -27.4531,
+   "hlon": 153.0331,
+   "fates": {
+    "in_use": 10,
+    "converted": 0,
+    "closed": 0,
+    "demolished": 0,
+    "temporary": 0,
+    "planned": 3,
+    "unknown": 10
+   },
+   "known": 13,
+   "reused": 2
+  }
+ ],
+ "source": {
+  "categories": 66,
+  "member_rows": 1344,
+  "titles": 1241,
+  "items": 1233,
+  "venues": 1153,
+  "excluded": 80,
+  "built": 840,
+  "open": 174,
+  "area": 139,
+  "located": 1038,
+  "unlocated": 115,
+  "located_pct": 90.03,
+  "with_extract": 488,
+  "with_extract_pct": 42.32,
+  "games": 66,
+  "games_main": 58,
+  "games_youth": 8,
+  "held_main": 55,
+  "held_summer": 30,
+  "held_winter": 25,
+  "held_youth": 7,
+  "planned": [
+   "2026 Youth Summer",
+   "2028 Summer",
+   "2030 Winter",
+   "2032 Summer"
+  ],
+  "first_year": 1896,
+  "today": "2026-11-02",
+  "wd_items": 1233,
+  "excl_rules": {
+   "E1 list, Games or disambiguation page": 59,
+   "E2 athletes' accommodation": 14,
+   "E4 event, not a place": 4,
+   "E3 media centre or railway station": 2,
+   "E4 ship": 1
+  },
+  "hosts_ne": 54,
+  "hosts_not_ne": 12,
+  "dropped_links": [
+   [
+    "Seefeld in Tirol",
+    "1972 Winter",
+    8836
+   ],
+   [
+    "Toni-Seelos-Olympiaschanze",
+    "1972 Winter",
+    8838
+   ]
+  ],
+  "linear": 27,
+  "revid_hosts": 1382947900,
+  "revid_games": 1381320135,
+  "revid_venues": 1374150233,
+  "venue_games_rows": 1252
+ },
+ "coverage": {
+  "n": 54,
+  "list_total": 985,
+  "cat_total": 1065,
+  "cat_bo_total": 939,
+  "corr": 0.98,
+  "rows": [
+   {
+    "key": "1896 Summer",
+    "list": 7,
+    "cat": 7,
+    "cat_built_open": 5
+   },
+   {
+    "key": "1900 Summer",
+    "list": 14,
+    "cat": 13,
+    "cat_built_open": 5
+   },
+   {
+    "key": "1904 Summer",
+    "list": 5,
+    "cat": 5,
+    "cat_built_open": 5
+   },
+   {
+    "key": "1908 Summer",
+    "list": 12,
+    "cat": 12,
+    "cat_built_open": 10
+   },
+   {
+    "key": "1912 Summer",
+    "list": 12,
+    "cat": 12,
+    "cat_built_open": 7
+   },
+   {
+    "key": "1920 Summer",
+    "list": 17,
+    "cat": 17,
+    "cat_built_open": 15
+   },
+   {
+    "key": "1924 Summer",
+    "list": 17,
+    "cat": 18,
+    "cat_built_open": 14
+   },
+   {
+    "key": "1928 Summer",
+    "list": 14,
+    "cat": 14,
+    "cat_built_open": 9
+   },
+   {
+    "key": "1932 Summer",
+    "list": 15,
+    "cat": 19,
+    "cat_built_open": 14
+   },
+   {
+    "key": "1936 Summer",
+    "list": 22,
+    "cat": 23,
+    "cat_built_open": 20
+   },
+   {
+    "key": "1948 Summer",
+    "list": 25,
+    "cat": 25,
+    "cat_built_open": 20
+   },
+   {
+    "key": "1952 Summer",
+    "list": 24,
+    "cat": 27,
+    "cat_built_open": 14
+   },
+   {
+    "key": "1956 Summer",
+    "list": 17,
+    "cat": 17,
+    "cat_built_open": 14
+   },
+   {
+    "key": "1960 Summer",
+    "list": 34,
+    "cat": 34,
+    "cat_built_open": 32
+   },
+   {
+    "key": "1964 Summer",
+    "list": 33,
+    "cat": 34,
+    "cat_built_open": 24
+   },
+   {
+    "key": "1968 Summer",
+    "list": 25,
+    "cat": 26,
+    "cat_built_open": 25
+   },
+   {
+    "key": "1972 Summer",
+    "list": 32,
+    "cat": 29,
+    "cat_built_open": 27
+   },
+   {
+    "key": "1976 Summer",
+    "list": 27,
+    "cat": 29,
+    "cat_built_open": 27
+   },
+   {
+    "key": "1980 Summer",
+    "list": 28,
+    "cat": 28,
+    "cat_built_open": 28
+   },
+   {
+    "key": "1984 Summer",
+    "list": 31,
+    "cat": 37,
+    "cat_built_open": 30
+   },
+   {
+    "key": "1988 Summer",
+    "list": 31,
+    "cat": 32,
+    "cat_built_open": 32
+   },
+   {
+    "key": "1992 Summer",
+    "list": 43,
+    "cat": 42,
+    "cat_built_open": 40
+   },
+   {
+    "key": "1996 Summer",
+    "list": 29,
+    "cat": 26,
+    "cat_built_open": 26
+   },
+   {
+    "key": "2000 Summer",
+    "list": 30,
+    "cat": 34,
+    "cat_built_open": 29
+   },
+   {
+    "key": "2004 Summer",
+    "list": 35,
+    "cat": 44,
+    "cat_built_open": 42
+   },
+   {
+    "key": "2008 Summer",
+    "list": 37,
+    "cat": 37,
+    "cat_built_open": 36
+   },
+   {
+    "key": "2012 Summer",
+    "list": 31,
+    "cat": 37,
+    "cat_built_open": 36
+   },
+   {
+    "key": "2016 Summer",
+    "list": 36,
+    "cat": 44,
+    "cat_built_open": 41
+   },
+   {
+    "key": "2020 Summer",
+    "list": 41,
+    "cat": 41,
+    "cat_built_open": 41
+   },
+   {
+    "key": "2024 Summer",
+    "list": 38,
+    "cat": 45,
+    "cat_built_open": 38
+   },
+   {
+    "key": "1924 Winter",
+    "list": 3,
+    "cat": 3,
+    "cat_built_open": 3
+   },
+   {
+    "key": "1928 Winter",
+    "list": 5,
+    "cat": 5,
+    "cat_built_open": 4
+   },
+   {
+    "key": "1932 Winter",
+    "list": 5,
+    "cat": 6,
+    "cat_built_open": 6
+   },
+   {
+    "key": "1936 Winter",
+    "list": 6,
+    "cat": 7,
+    "cat_built_open": 7
+   },
+   {
+    "key": "1948 Winter",
+    "list": 8,
+    "cat": 6,
+    "cat_built_open": 5
+   },
+   {
+    "key": "1952 Winter",
+    "list": 10,
+    "cat": 13,
+    "cat_built_open": 13
+   },
+   {
+    "key": "1956 Winter",
+    "list": 8,
+    "cat": 9,
+    "cat_built_open": 9
+   },
+   {
+    "key": "1960 Winter",
+    "list": 5,
+    "cat": 6,
+    "cat_built_open": 6
+   },
+   {
+    "key": "1964 Winter",
+    "list": 8,
+    "cat": 10,
+    "cat_built_open": 8
+   },
+   {
+    "key": "1968 Winter",
+    "list": 10,
+    "cat": 10,
+    "cat_built_open": 6
+   },
+   {
+    "key": "1972 Winter",
+    "list": 12,
+    "cat": 9,
+    "cat_built_open": 9
+   },
+   {
+    "key": "1976 Winter",
+    "list": 8,
+    "cat": 8,
+    "cat_built_open": 7
+   },
+   {
+    "key": "1980 Winter",
+    "list": 7,
+    "cat": 9,
+    "cat_built_open": 9
+   },
+   {
+    "key": "1984 Winter",
+    "list": 9,
+    "cat": 9,
+    "cat_built_open": 9
+   },
+   {
+    "key": "1988 Winter",
+    "list": 9,
+    "cat": 10,
+    "cat_built_open": 10
+   },
+   {
+    "key": "1992 Winter",
+    "list": 13,
+    "cat": 14,
+    "cat_built_open": 11
+   },
+   {
+    "key": "1994 Winter",
+    "list": 10,
+    "cat": 14,
+    "cat_built_open": 14
+   },
+   {
+    "key": "1998 Winter",
+    "list": 15,
+    "cat": 17,
+    "cat_built_open": 16
+   },
+   {
+    "key": "2002 Winter",
+    "list": 10,
+    "cat": 15,
+    "cat_built_open": 14
+   },
+   {
+    "key": "2006 Winter",
+    "list": 15,
+    "cat": 20,
+    "cat_built_open": 14
+   },
+   {
+    "key": "2010 Winter",
+    "list": 10,
+    "cat": 14,
+    "cat_built_open": 14
+   },
+   {
+    "key": "2014 Winter",
+    "list": 11,
+    "cat": 14,
+    "cat_built_open": 12
+   },
+   {
+    "key": "2018 Winter",
+    "list": 13,
+    "cat": 14,
+    "cat_built_open": 14
+   },
+   {
+    "key": "2022 Winter",
+    "list": 13,
+    "cat": 15,
+    "cat_built_open": 13
+   }
+  ]
+ },
+ "counts": {
+  "summer_first": 7,
+  "summer_max_key": "2024 Summer",
+  "summer_max": 45,
+  "winter_first": 3,
+  "winter_max_key": "2006 Winter",
+  "winter_max": 20,
+  "summer_median": 27.5,
+  "winter_median": 10.0,
+  "summer_pre1940": 14.0,
+  "summer_post1990": 38.9,
+  "winter_pre1940": 5.2,
+  "winter_post1990": 15.5,
+  "la28": 49,
+  "bris32": 27,
+  "paris24": 45,
+  "london12": 37,
+  "built_summer_post1990": 31.7,
+  "built_summer_pre1940": 7.2
+ },
+ "spread": {
+  "summer_median_of_medians": 8.4,
+  "winter_median_of_medians": 3.6,
+  "summer_most_compact": [
+   {
+    "key": "1936 Summer",
+    "median_km": 2.1,
+    "max_km": 291.0,
+    "far": "Bay of Kiel",
+    "city": "Berlin"
+   },
+   {
+    "key": "1904 Summer",
+    "median_km": 2.7,
+    "max_km": 16.6,
+    "far": "Creve Coeur Lake Memorial Park",
+    "city": "St. Louis"
+   },
+   {
+    "key": "1896 Summer",
+    "median_km": 3.6,
+    "max_km": 28.6,
+    "far": "Marathon, Greece",
+    "city": "Athens"
+   },
+   {
+    "key": "1912 Summer",
+    "median_km": 3.8,
+    "max_km": 51.2,
+    "far": "Mälaren",
+    "city": "Stockholm"
+   },
+   {
+    "key": "1952 Summer",
+    "median_km": 4.0,
+    "max_km": 157.0,
+    "far": "Tampere",
+    "city": "Helsinki"
+   }
+  ],
+  "summer_most_spread": [
+   {
+    "key": "1996 Summer",
+    "median_km": 24.4,
+    "max_km": 973.9,
+    "far": "Miami Orange Bowl",
+    "city": "Atlanta"
+   },
+   {
+    "key": "1984 Summer",
+    "median_km": 18.2,
+    "max_km": 4168.3,
+    "far": "Harvard Stadium",
+    "city": "Los Angeles"
+   },
+   {
+    "key": "1972 Summer",
+    "median_km": 17.5,
+    "max_km": 702.9,
+    "far": "Bay of Kiel",
+    "city": "Munich"
+   },
+   {
+    "key": "1948 Summer",
+    "median_km": 15.8,
+    "max_km": 256.5,
+    "far": "Torbay",
+    "city": "London"
+   },
+   {
+    "key": "2000 Summer",
+    "median_km": 14.3,
+    "max_km": 1152.2,
+    "far": "Hindmarsh Stadium",
+    "city": "Sydney"
+   }
+  ],
+  "winter_most_compact": [
+   {
+    "key": "1932 Winter",
+    "median_km": 0.1,
+    "max_km": 8.7,
+    "far": "Mt. Van Hoevenberg Olympic Bobsled Run",
+    "city": "Lake Placid"
+   },
+   {
+    "key": "1960 Winter",
+    "median_km": 0.3,
+    "max_km": 18.0,
+    "far": "Ed Z'berg Sugar Pine Point State Park",
+    "city": "Squaw Valley"
+   },
+   {
+    "key": "1928 Winter",
+    "median_km": 0.4,
+    "max_km": 3.3,
+    "far": "Olympiaschanze",
+    "city": "St. Moritz"
+   },
+   {
+    "key": "1948 Winter",
+    "median_km": 0.6,
+    "max_km": 4.2,
+    "far": "Piz Nair",
+    "city": "St. Moritz"
+   },
+   {
+    "key": "2014 Winter",
+    "median_km": 0.9,
+    "max_km": 43.3,
+    "far": "Laura Biathlon & Ski Complex",
+    "city": "Sochi"
+   }
+  ],
+  "winter_most_spread": [
+   {
+    "key": "2026 Winter",
+    "median_km": 104.3,
+    "max_km": 175.9,
+    "far": "South Tyrol Arena",
+    "city": "Milan and Cortina d'Ampezzo"
+   },
+   {
+    "key": "2006 Winter",
+    "median_km": 25.3,
+    "max_km": 43.2,
+    "far": "Cesana Pariol",
+    "city": "Turin"
+   },
+   {
+    "key": "2002 Winter",
+    "median_km": 22.6,
+    "max_km": 59.4,
+    "far": "Snowbasin",
+    "city": "Salt Lake City"
+   },
+   {
+    "key": "1998 Winter",
+    "median_km": 20.4,
+    "max_km": 53.0,
+    "far": "Kazakoshi Park Arena",
+    "city": "Nagano"
+   },
+   {
+    "key": "2018 Winter",
+    "median_km": 19.5,
+    "max_km": 34.4,
+    "far": "Phoenix Pyeongchang",
+    "city": "Pyeongchang"
+   }
+  ],
+  "farthest": [
+   {
+    "key": "2024 Summer",
+    "median_km": 10.8,
+    "max_km": 15723.6,
+    "far": "Teahupoʻo",
+    "city": "Paris"
+   },
+   {
+    "key": "1956 Summer",
+    "median_km": 6.9,
+    "max_km": 15597.3,
+    "far": "Stockholm Olympic Stadium",
+    "city": "Melbourne"
+   },
+   {
+    "key": "1984 Summer",
+    "median_km": 18.2,
+    "max_km": 4168.3,
+    "far": "Harvard Stadium",
+    "city": "Los Angeles"
+   },
+   {
+    "key": "2016 Summer",
+    "median_km": 12.1,
+    "max_km": 2845.5,
+    "far": "Arena da Amazônia",
+    "city": "Rio de Janeiro"
+   },
+   {
+    "key": "2008 Summer",
+    "median_km": 7.0,
+    "max_km": 1966.1,
+    "far": "Hong Kong Sports Institute",
+    "city": "Beijing"
+   },
+   {
+    "key": "2000 Summer",
+    "median_km": 14.3,
+    "max_km": 1152.2,
+    "far": "Hindmarsh Stadium",
+    "city": "Sydney"
+   },
+   {
+    "key": "1996 Summer",
+    "median_km": 24.4,
+    "max_km": 973.9,
+    "far": "Miami Orange Bowl",
+    "city": "Atlanta"
+   },
+   {
+    "key": "1980 Summer",
+    "median_km": 6.7,
+    "max_km": 859.8,
+    "far": "Tallinn Olympic Yachting Centre",
+    "city": "Moscow"
+   }
+  ],
+  "winter_over_summer_x": 0.4,
+  "summer_with_far": 6,
+  "summer_with_far_keys": [
+   "1956 Summer",
+   "1984 Summer",
+   "2000 Summer",
+   "2008 Summer",
+   "2016 Summer",
+   "2024 Summer"
+  ],
+  "summer_pre1990_mm": 7.6,
+  "summer_post1990_mm": 10.0,
+  "winter_pre1990_mm": 1.7,
+  "winter_post1990_mm": 18.9,
+  "1896_Summer": {
+   "key": "1896 Summer",
+   "median_km": 3.6,
+   "max_km": 28.6,
+   "far": "Marathon, Greece",
+   "city": "Athens",
+   "over_100": 0,
+   "within_10_pct": 85.71,
+   "n": 7
+  },
+  "1956_Summer": {
+   "key": "1956 Summer",
+   "median_km": 6.9,
+   "max_km": 15597.3,
+   "far": "Stockholm Olympic Stadium",
+   "city": "Melbourne",
+   "over_100": 3,
+   "within_10_pct": 56.25,
+   "n": 16
+  },
+  "2008_Summer": {
+   "key": "2008 Summer",
+   "median_km": 7.0,
+   "max_km": 1966.1,
+   "far": "Hong Kong Sports Institute",
+   "city": "Beijing",
+   "over_100": 6,
+   "within_10_pct": 56.76,
+   "n": 37
+  },
+  "2016_Summer": {
+   "key": "2016 Summer",
+   "median_km": 12.1,
+   "max_km": 2845.5,
+   "far": "Arena da Amazônia",
+   "city": "Rio de Janeiro",
+   "over_100": 5,
+   "within_10_pct": 35.9,
+   "n": 39
+  },
+  "2020_Summer": {
+   "key": "2020 Summer",
+   "median_km": 8.3,
+   "max_km": 831.1,
+   "far": "Sapporo Dome",
+   "city": "Tokyo",
+   "over_100": 3,
+   "within_10_pct": 51.35,
+   "n": 37
+  },
+  "2024_Summer": {
+   "key": "2024 Summer",
+   "median_km": 10.8,
+   "max_km": 15723.6,
+   "far": "Teahupoʻo",
+   "city": "Paris",
+   "over_100": 11,
+   "within_10_pct": 50.0,
+   "n": 40
+  },
+  "2012_Summer": {
+   "key": "2012 Summer",
+   "median_km": 10.0,
+   "max_km": 551.9,
+   "far": "Hampden Park",
+   "city": "London",
+   "over_100": 6,
+   "within_10_pct": 50.0,
+   "n": 34
+  },
+  "2026_Winter": {
+   "key": "2026 Winter",
+   "median_km": 104.3,
+   "max_km": 175.9,
+   "far": "South Tyrol Arena",
+   "city": "Milan and Cortina d'Ampezzo",
+   "over_100": 9,
+   "within_10_pct": 0.0,
+   "n": 16
+  },
+  "1928_Winter": {
+   "key": "1928 Winter",
+   "median_km": 0.4,
+   "max_km": 3.3,
+   "far": "Olympiaschanze",
+   "city": "St. Moritz",
+   "over_100": 0,
+   "within_10_pct": 100.0,
+   "n": 5
+  },
+  "1992_Winter": {
+   "key": "1992 Winter",
+   "median_km": 18.3,
+   "max_km": 33.4,
+   "far": "Les Saisies",
+   "city": "Albertville",
+   "over_100": 0,
+   "within_10_pct": 28.57,
+   "n": 14
+  },
+  "2006_Winter": {
+   "key": "2006 Winter",
+   "median_km": 25.3,
+   "max_km": 43.2,
+   "far": "Cesana Pariol",
+   "city": "Turin",
+   "over_100": 0,
+   "within_10_pct": 0.0,
+   "n": 13
+  },
+  "2022_Winter": {
+   "key": "2022 Winter",
+   "median_km": 9.9,
+   "max_km": 122.2,
+   "far": "Snow Ruyi National Ski Jumping Centre",
+   "city": "Beijing",
+   "over_100": 1,
+   "within_10_pct": 53.33,
+   "n": 15
+  },
+  "2018_Winter": {
+   "key": "2018 Winter",
+   "median_km": 19.5,
+   "max_km": 34.4,
+   "far": "Phoenix Pyeongchang",
+   "city": "Pyeongchang",
+   "over_100": 0,
+   "within_10_pct": 42.86,
+   "n": 14
+  },
+  "1980_Winter": {
+   "key": "1980 Winter",
+   "median_km": 2.8,
+   "max_km": 12.4,
+   "far": "Whiteface Mountain",
+   "city": "Lake Placid",
+   "over_100": 0,
+   "within_10_pct": 88.89,
+   "n": 9
+  },
+  "1932_Winter": {
+   "key": "1932 Winter",
+   "median_km": 0.1,
+   "max_km": 8.7,
+   "far": "Mt. Van Hoevenberg Olympic Bobsled Run",
+   "city": "Lake Placid",
+   "over_100": 0,
+   "within_10_pct": 100.0,
+   "n": 6
+  },
+  "2028_Summer": {
+   "key": "2028 Summer",
+   "median_km": 20.4,
+   "max_km": 3951.0,
+   "far": "Etihad Park",
+   "city": "Los Angeles",
+   "over_100": 9,
+   "within_10_pct": 25.53,
+   "n": 47
+  },
+  "2032_Summer": {
+   "key": "2032 Summer",
+   "median_km": 67.5,
+   "max_km": 1389.7,
+   "far": "Barlow Park",
+   "city": "Brisbane",
+   "over_100": 6,
+   "within_10_pct": 37.5,
+   "n": 24
+  },
+  "2030_Winter": {
+   "key": "2030 Winter",
+   "median_km": 59.1,
+   "max_km": 814.1,
+   "far": "Thialf",
+   "city": "French Alps",
+   "over_100": 4,
+   "within_10_pct": 0.0,
+   "n": 12
+  },
+  "1948_Winter": {
+   "key": "1948 Winter",
+   "median_km": 0.6,
+   "max_km": 4.2,
+   "far": "Piz Nair",
+   "city": "St. Moritz",
+   "over_100": 0,
+   "within_10_pct": 100.0,
+   "n": 6
+  },
+  "1984_Summer": {
+   "key": "1984 Summer",
+   "median_km": 18.2,
+   "max_km": 4168.3,
+   "far": "Harvard Stadium",
+   "city": "Los Angeles",
+   "over_100": 5,
+   "within_10_pct": 29.41,
+   "n": 34
+  }
+ },
+ "reuse": {
+  "n2": 88,
+  "n2_pct": 7.63,
+  "n3": 11,
+  "n4": 0,
+  "max": 3,
+  "main2": 67,
+  "summer_and_winter": 8,
+  "summer_and_winter_list": [
+   "Karuizawa, Nagano",
+   "Beijing National Stadium",
+   "Capital Indoor Stadium",
+   "China National Convention Center",
+   "National Indoor Stadium",
+   "Olympic Green",
+   "Water Cube",
+   "Wukesong Arena"
+  ],
+  "with_youth": 27,
+  "youth_and_main": 27,
+  "top": [
+   {
+    "name": "Seine",
+    "n": 3,
+    "games": [
+     "1900 Summer",
+     "1924 Summer",
+     "2024 Summer"
+    ],
+    "kind": "open",
+    "fate": ""
+   },
+   {
+    "name": "St. Moritz",
+    "n": 3,
+    "games": [
+     "1928 Winter",
+     "1948 Winter",
+     "2020 Youth Winter"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Exposition Park (urban park)",
+    "n": 3,
+    "games": [
+     "1932 Summer",
+     "1984 Summer",
+     "2028 Summer"
+    ],
+    "kind": "open",
+    "fate": ""
+   },
+   {
+    "name": "Los Angeles Memorial Coliseum",
+    "n": 3,
+    "games": [
+     "1932 Summer",
+     "1984 Summer",
+     "2028 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Rose Bowl (stadium)",
+    "n": 3,
+    "games": [
+     "1932 Summer",
+     "1984 Summer",
+     "2028 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Melbourne Cricket Ground",
+    "n": 3,
+    "games": [
+     "1956 Summer",
+     "2000 Summer",
+     "2032 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Bergisel Ski Jump",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Eisschnelllaufbahn Innsbruck",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Olympiahalle (Innsbruck)",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Olympic Sliding Centre Innsbruck",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Patscherkofel",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "open",
+    "fate": ""
+   },
+   {
+    "name": "Kallithea",
+    "n": 2,
+    "games": [
+     "1896 Summer",
+     "2004 Summer"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Marathon, Greece",
+    "n": 2,
+    "games": [
+     "1896 Summer",
+     "2004 Summer"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Panathenaic Stadium",
+    "n": 2,
+    "games": [
+     "1896 Summer",
+     "2004 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Le Havre",
+    "n": 2,
+    "games": [
+     "1900 Summer",
+     "1924 Summer"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Meulan-en-Yvelines",
+    "n": 2,
+    "games": [
+     "1900 Summer",
+     "1924 Summer"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Tuileries Garden",
+    "n": 2,
+    "games": [
+     "1900 Summer",
+     "2024 Summer"
+    ],
+    "kind": "open",
+    "fate": ""
+   },
+   {
+    "name": "Vélodrome de Vincennes",
+    "n": 2,
+    "games": [
+     "1900 Summer",
+     "1924 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "All England Lawn Tennis and Croquet Club",
+    "n": 2,
+    "games": [
+     "1908 Summer",
+     "2012 Summer"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "National Shooting Centre",
+    "n": 2,
+    "games": [
+     "1908 Summer",
+     "1948 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Stockholm Olympic Stadium",
+    "n": 2,
+    "games": [
+     "1912 Summer",
+     "1956 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "IJ (Amsterdam)",
+    "n": 2,
+    "games": [
+     "1920 Summer",
+     "1928 Summer"
+    ],
+    "kind": "open",
+    "fate": ""
+   },
+   {
+    "name": "Stade Yves-du-Manoir",
+    "n": 2,
+    "games": [
+     "1924 Summer",
+     "2024 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Cresta Run",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Olympiaschanze",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "St. Moritz Olympic Ice Rink",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "St. Moritz-Celerina Olympic Bobrun",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Exposition Park, Los Angeles",
+    "n": 2,
+    "games": [
+     "1932 Summer",
+     "1984 Summer"
+    ],
+    "kind": "area",
+    "fate": ""
+   },
+   {
+    "name": "Long Beach Marine Stadium",
+    "n": 2,
+    "games": [
+     "1932 Summer",
+     "2028 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Port of Los Angeles",
+    "n": 2,
+    "games": [
+     "1932 Summer",
+     "2028 Summer"
+    ],
+    "kind": "open",
+    "fate": ""
+   }
+  ],
+  "top_built": [
+   {
+    "name": "Los Angeles Memorial Coliseum",
+    "n": 3,
+    "games": [
+     "1932 Summer",
+     "1984 Summer",
+     "2028 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Rose Bowl (stadium)",
+    "n": 3,
+    "games": [
+     "1932 Summer",
+     "1984 Summer",
+     "2028 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Melbourne Cricket Ground",
+    "n": 3,
+    "games": [
+     "1956 Summer",
+     "2000 Summer",
+     "2032 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Bergisel Ski Jump",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Eisschnelllaufbahn Innsbruck",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Olympiahalle (Innsbruck)",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Olympic Sliding Centre Innsbruck",
+    "n": 3,
+    "games": [
+     "1964 Winter",
+     "1976 Winter",
+     "2012 Youth Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Panathenaic Stadium",
+    "n": 2,
+    "games": [
+     "1896 Summer",
+     "2004 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Vélodrome de Vincennes",
+    "n": 2,
+    "games": [
+     "1900 Summer",
+     "1924 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "All England Lawn Tennis and Croquet Club",
+    "n": 2,
+    "games": [
+     "1908 Summer",
+     "2012 Summer"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "National Shooting Centre",
+    "n": 2,
+    "games": [
+     "1908 Summer",
+     "1948 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Stockholm Olympic Stadium",
+    "n": 2,
+    "games": [
+     "1912 Summer",
+     "1956 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Stade Yves-du-Manoir",
+    "n": 2,
+    "games": [
+     "1924 Summer",
+     "2024 Summer"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   },
+   {
+    "name": "Cresta Run",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "in_use"
+   },
+   {
+    "name": "Olympiaschanze",
+    "n": 2,
+    "games": [
+     "1928 Winter",
+     "1948 Winter"
+    ],
+    "kind": "built",
+    "fate": "unknown"
+   }
+  ],
+  "top_built_n": 15,
+  "coliseum": [
+   "1932 Summer",
+   "1984 Summer",
+   "2028 Summer"
+  ],
+  "panathenaic_stadium": [
+   "1896 Summer",
+   "2004 Summer"
+  ],
+  "olympiastadion_berlin": [
+   "1936 Summer"
+  ],
+  "stockholm_olympic_stadium": [
+   "1912 Summer",
+   "1956 Summer"
+  ],
+  "games_share": [
+   {
+    "key": "1976 Winter",
+    "reused": 8,
+    "n": 8,
+    "pct": 100.0
+   },
+   {
+    "key": "2016 Youth Winter",
+    "reused": 11,
+    "n": 12,
+    "pct": 91.67
+   },
+   {
+    "key": "1964 Winter",
+    "reused": 9,
+    "n": 10,
+    "pct": 90.0
+   },
+   {
+    "key": "1994 Winter",
+    "reused": 11,
+    "n": 14,
+    "pct": 78.57
+   },
+   {
+    "key": "2024 Youth Winter",
+    "reused": 9,
+    "n": 13,
+    "pct": 69.23
+   },
+   {
+    "key": "2012 Youth Winter",
+    "reused": 6,
+    "n": 9,
+    "pct": 66.67
+   },
+   {
+    "key": "2018 Winter",
+    "reused": 9,
+    "n": 14,
+    "pct": 64.29
+   },
+   {
+    "key": "2022 Winter",
+    "reused": 7,
+    "n": 15,
+    "pct": 46.67
+   },
+   {
+    "key": "1980 Winter",
+    "reused": 4,
+    "n": 9,
+    "pct": 44.44
+   },
+   {
+    "key": "1900 Summer",
+    "reused": 5,
+    "n": 13,
+    "pct": 38.46
+   }
+  ]
+ },
+ "fates": {
+  "n": 788,
+  "counts": {
+   "in_use": 241,
+   "converted": 2,
+   "closed": 29,
+   "demolished": 56,
+   "temporary": 16,
+   "planned": 0,
+   "unknown": 444
+  },
+  "pct": {
+   "in_use": 30.58,
+   "converted": 0.25,
+   "closed": 3.68,
+   "demolished": 7.11,
+   "temporary": 2.03,
+   "planned": 0.0,
+   "unknown": 56.35
+  },
+  "known": 344,
+  "known_pct": 43.65,
+  "pct_known": {
+   "in_use": 70.06,
+   "converted": 0.58,
+   "closed": 8.43,
+   "demolished": 16.28,
+   "temporary": 4.65
+  },
+  "src": {
+   "none": 444,
+   "wikipedia": 271,
+   "wikidata": 73
+  },
+  "gone": 101,
+  "gone_pct_known": 29.36,
+  "with_extract": 313,
+  "with_extract_pct": 39.72,
+  "summer": {
+   "n": 580,
+   "known": 261,
+   "in_use_pct_known": 66.67,
+   "demolished": 50,
+   "gone_pct_known": 32.57
+  },
+  "winter": {
+   "n": 181,
+   "known": 72,
+   "in_use_pct_known": 79.17,
+   "demolished": 5,
+   "gone_pct_known": 20.83
+  },
+  "youth": {
+   "n": 58,
+   "known": 26,
+   "in_use_pct_known": 96.15,
+   "demolished": 1,
+   "gone_pct_known": 3.85
+  },
+  "examples": {
+   "closed": [
+    {
+     "name": "Prince's Skating Club",
+     "games": [
+      "1908 Summer"
+     ],
+     "evidence": "Wikidata: closing date 1917 (P3999)"
+    },
+    {
+     "name": "Tranebergs Idrottsplats",
+     "games": [
+      "1912 Summer"
+     ],
+     "evidence": "Wikidata: closing date 1935 (P3999)"
+    },
+    {
+     "name": "Hoogboom Military Camp",
+     "games": [
+      "1920 Summer"
+     ],
+     "evidence": "Hoogboom Military Camp was a military installation located in Brasschaat, Belgium, located 10 km northeast of neighboring Antwerp."
+    },
+    {
+     "name": "Garden City Velodrome",
+     "games": [
+      "1920 Summer"
+     ],
+     "evidence": "The Garden City Velodrome was a velodrome located in Antwerp, Belgium."
+    },
+    {
+     "name": "Krachtsportgebouw",
+     "games": [
+      "1928 Summer"
+     ],
+     "evidence": "Krachtsportgebouw (Dutch pronunciation: [ˌkrɑxtspɔrtxəˈbʌu]; \"strength sport building\") was a multi-purpose sports arena located in Amsterdam, Netherlands."
+    },
+    {
+     "name": "Grand Olympic Auditorium",
+     "games": [
+      "1932 Summer"
+     ],
+     "evidence": "The Grand Olympic Auditorium is a former multi-purpose sports venue in southern Downtown Los Angeles, California."
+    },
+    {
+     "name": "Stadion am Gesundbrunnen",
+     "games": [
+      "1936 Summer"
+     ],
+     "evidence": "Wikidata: closing date 1974 (P3999)"
+    },
+    {
+     "name": "Green Pond Road",
+     "games": [
+      "1948 Summer"
+     ],
+     "evidence": "Green Pond Road was a football stadium in Walthamstow, London and the home ground of Walthamstow Avenue until they merged with Leytonstone & Ilford to form Redbridge Forest, a precursor to Dagenham & Redbridge."
+    },
+    {
+     "name": "Griffin Park",
+     "games": [
+      "1948 Summer"
+     ],
+     "evidence": "Griffin Park was a football ground in Brentford in the London Borough of Hounslow, England."
+    },
+    {
+     "name": "Harringay Arena",
+     "games": [
+      "1948 Summer"
+     ],
+     "evidence": "Wikidata: closing date 1958 (P3999)"
+    },
+    {
+     "name": "Lynn Road",
+     "games": [
+      "1948 Summer"
+     ],
+     "evidence": "Lynn Road was a football ground in the Newbury Park area of Ilford, London."
+    },
+    {
+     "name": "Eugenio Monti Olympic Track (1923 to 2008)",
+     "games": [
+      "1956 Winter"
+     ],
+     "evidence": "Wikidata: closing date 2008 (P3999)"
+    }
+   ],
+   "converted": [
+    {
+     "name": "China Agricultural University Gymnasium",
+     "games": [
+      "2008 Summer"
+     ],
+     "evidence": "It was also turned into a sports complex for students of the China Agricultural University after the Olympic Games."
+    },
+    {
+     "name": "Carioca Arena 2",
+     "games": [
+      "2016 Summer"
+     ],
+     "evidence": "The arena has since been converted into a branch of the Federal Institute of Education, Science and Technology."
+    }
+   ],
+   "temporary": [
+    {
+     "name": "Olympic Sports Park Swim Stadium",
+     "games": [
+      "1928 Summer"
+     ],
+     "evidence": "Wikidata: opened 1928, demolished or dissolved 1929 (P1619, P576)"
+    },
+    {
+     "name": "Cesano Infantry School Range",
+     "games": [
+      "1960 Summer"
+     ],
+     "evidence": "The Cesano Infantry Shooting Range was a temporary firing range set up by the Italian Army for the infantry off the Via Cassia."
+    },
+    {
+     "name": "Lazio Pigeon Shooting Stand",
+     "games": [
+      "1960 Summer"
+     ],
+     "evidence": "The Lazio Pigeon Shooting Stand was a temporary firing range built near the Olympic village in Rome."
+    },
+    {
+     "name": "Hachioji Velodrome",
+     "games": [
+      "1964 Summer"
+     ],
+     "evidence": "Hachioji Velodrome (八王子自転車競技場, Hachiōji Jitenshakyōgijō) was a temporary velodrome located in the Hachiōji, Tokyo area."
+    },
+    {
+     "name": "Olympic Stadium (Grenoble)",
+     "games": [
+      "1968 Winter"
+     ],
+     "evidence": "Wikidata: opened 1968, demolished or dissolved 1968 (P1619, P576)"
+    },
+    {
+     "name": "Hockeyanlage",
+     "games": [
+      "1972 Summer"
+     ],
+     "evidence": "The Hockeyanlage was a temporary field hockey venue located at Olympiapark in Munich, Germany."
+    },
+    {
+     "name": "Camp Olímpic de Tir amb Arc",
+     "games": [
+      "1992 Summer"
+     ],
+     "evidence": "The Camp Olímpic de Tir amb Arc (English: Olympic Archery Field) was a temporary venue located in Barcelona."
+    },
+    {
+     "name": "Théâtre des Cérémonies",
+     "games": [
+      "1992 Winter"
+     ],
+     "evidence": "Wikidata: instance of temporary sports venue"
+    },
+    {
+     "name": "Laoshan Bicycle Moto Cross (BMX) Venue",
+     "games": [
+      "2008 Summer"
+     ],
+     "evidence": "The Laoshan Bicycle Moto Cross (BMX) (simplified Chinese: 老山小轮车赛场; traditional Chinese: 老山小輪車賽場; pinyin: Lǎoshān Xiǎolúnchē Sàichǎng) was one of 9 temporary venues used for the 2008 Summer Olympics."
+    },
+    {
+     "name": "Olympic Green Archery Field",
+     "games": [
+      "2008 Summer"
+     ],
+     "evidence": "The Olympic Green Archery Field (simplified Chinese: 北京奥林匹克公园射箭场; traditional Chinese: 北京奧林匹克公園射箭場; pinyin: Běijīng Àolínpǐkè Gōngyuán Shèjiànchǎng) was one of nine temporary venues for the 2008 Summer Olympics."
+    },
+    {
+     "name": "Olympic Green Hockey Field",
+     "games": [
+      "2008 Summer"
+     ],
+     "evidence": "The Olympic Green Hockey Field (simplified Chinese: 北京奥林匹克公园曲棍球场; traditional Chinese: 北京奧林匹克公園曲棍球場; pinyin: Běijīng Àolínpǐkè Gōngyuán Qūgùnqiú Chǎng) was one of nine temporary venues used for the 2008 Summer Olympics."
+    },
+    {
+     "name": "Basketball Arena (London)",
+     "games": [
+      "2012 Summer"
+     ],
+     "evidence": "Wikidata: opened 2010, demolished or dissolved 2013 (P1619, P576)"
+    }
+   ]
+  }
+ },
+ "fate_eras": [
+  {
+   "era": "1896 to 1936",
+   "n": 87,
+   "known": 39,
+   "known_pct": 44.83,
+   "in_use": 21,
+   "in_use_pct_known": 53.85,
+   "converted": 0,
+   "converted_pct_known": 0.0,
+   "closed": 7,
+   "closed_pct_known": 17.95,
+   "demolished": 10,
+   "demolished_pct_known": 25.64,
+   "temporary": 1,
+   "temporary_pct_known": 2.56,
+   "planned": 0,
+   "planned_pct_known": 0.0,
+   "unknown": 48,
+   "unknown_pct_known": 0.0,
+   "gone_pct_known": 46.15
+  },
+  {
+   "era": "1948 to 1988",
+   "n": 289,
+   "known": 137,
+   "known_pct": 47.4,
+   "in_use": 90,
+   "in_use_pct_known": 65.69,
+   "converted": 0,
+   "converted_pct_known": 0.0,
+   "closed": 13,
+   "closed_pct_known": 9.49,
+   "demolished": 29,
+   "demolished_pct_known": 21.17,
+   "temporary": 5,
+   "temporary_pct_known": 3.65,
+   "planned": 0,
+   "planned_pct_known": 0.0,
+   "unknown": 152,
+   "unknown_pct_known": 0.0,
+   "gone_pct_known": 34.31
+  },
+  {
+   "era": "1992 to 2026",
+   "n": 412,
+   "known": 168,
+   "known_pct": 40.78,
+   "in_use": 130,
+   "in_use_pct_known": 77.38,
+   "converted": 2,
+   "converted_pct_known": 1.19,
+   "closed": 9,
+   "closed_pct_known": 5.36,
+   "demolished": 17,
+   "demolished_pct_known": 10.12,
+   "temporary": 10,
+   "temporary_pct_known": 5.95,
+   "planned": 0,
+   "planned_pct_known": 0.0,
+   "unknown": 244,
+   "unknown_pct_known": 0.0,
+   "gone_pct_known": 21.43
+  }
+ ],
+ "demolished": {
+  "n": 56,
+  "with_year": 54,
+  "median_gap": 28.5,
+  "within_1": 6,
+  "since2000": 40,
+  "list": [
+   {
+    "name": "Stade Nautique d'Antwerp",
+    "year": 1920,
+    "games": [
+     "1920 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1920 (P576)"
+   },
+   {
+    "name": "Stadion Broodstraat",
+    "year": 1923,
+    "games": [
+     "1920 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1923 (P576)"
+   },
+   {
+    "name": "Old Stadion (Amsterdam)",
+    "year": 1929,
+    "games": [
+     "1928 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1929 (P576)"
+   },
+   {
+    "name": "Råsunda IP",
+    "year": 1937,
+    "games": [
+     "1912 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1937 (P576)"
+   },
+   {
+    "name": "Monnikenhuize",
+    "year": 1950,
+    "games": [
+     "1928 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1950 (P576)"
+   },
+   {
+    "name": "Squaw Valley Olympic Skating Rink",
+    "year": 1960,
+    "games": [
+     "1960 Winter"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1960 (P576)"
+   },
+   {
+    "name": "Stade Olympique de Chamonix",
+    "year": 1961,
+    "games": [
+     "1924 Winter"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1961 (P576)"
+   },
+   {
+    "name": "Tokorozawa Shooting Range",
+    "year": 1973,
+    "games": [
+     "1964 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1973 (P576)"
+   },
+   {
+    "name": "White City Stadium",
+    "year": 1985,
+    "games": [
+     "1908 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1985 (P576)"
+   },
+   {
+    "name": "Malmi shooting range",
+    "year": 1993,
+    "games": [
+     "1952 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1993 (P576)"
+   },
+   {
+    "name": "Atlanta-Fulton County Stadium",
+    "year": 1997,
+    "games": [
+     "1996 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1997 (P576)"
+   },
+   {
+    "name": "Goldstone Ground",
+    "year": 1997,
+    "games": [
+     "1948 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1997 (P576)"
+   },
+   {
+    "name": "Omni Coliseum",
+    "year": 1997,
+    "games": [
+     "1996 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1997 (P576)"
+   },
+   {
+    "name": "Sarrià Stadium",
+    "year": 1997,
+    "games": [
+     "1992 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 1997 (P576)"
+   },
+   {
+    "name": "Eastern Sportsground",
+    "year": 2001,
+    "games": [
+     "1956 Summer"
+    ],
+    "evidence": "The ground was demolished in 2001, and much of the site was replaced by Edwin Flack Field (a training ground for Collingwood Football Club)."
+   },
+   {
+    "name": "Wembley Stadium (1923)",
+    "year": 2002,
+    "games": [
+     "1948 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2002 (P576)"
+   },
+   {
+    "name": "Stanford Stadium",
+    "year": 2005,
+    "games": [
+     "1984 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2005 (P576)"
+   },
+   {
+    "name": "Arsenal Stadium",
+    "year": 2006,
+    "games": [
+     "1948 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2006 (P576)"
+   },
+   {
+    "name": "Kirov Stadium",
+    "year": 2006,
+    "games": [
+     "1980 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2006 (P576)"
+   },
+   {
+    "name": "Dongdaemun Stadium",
+    "year": 2008,
+    "games": [
+     "1988 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2008 (P576)"
+   },
+   {
+    "name": "Miami Orange Bowl",
+    "year": 2008,
+    "games": [
+     "1996 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2008 (P576)"
+   },
+   {
+    "name": "Olympic Velodrome, Rome",
+    "year": 2008,
+    "games": [
+     "1960 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2008 (P576)"
+   },
+   {
+    "name": "Sporthalle (Böblingen)",
+    "year": 2008,
+    "games": [
+     "1972 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2008 (P576)"
+   },
+   {
+    "name": "Central Dynamo Stadium",
+    "year": 2011,
+    "games": [
+     "1980 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2011 (P576)"
+   },
+   {
+    "name": "Deutschlandhalle",
+    "year": 2011,
+    "games": [
+     "1936 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2011 (P576)"
+   },
+   {
+    "name": "Gwangju Mudeung Stadium",
+    "year": 2011,
+    "games": [
+     "1988 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2011 (P576)"
+   },
+   {
+    "name": "Olympic Park Stadium (Melbourne)",
+    "year": 2012,
+    "games": [
+     "1956 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2012 (P576)"
+   },
+   {
+    "name": "Earls Court Exhibition Centre",
+    "year": 2014,
+    "games": [
+     "1948 Summer",
+     "2012 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2014 (P576)"
+   },
+   {
+    "name": "Jules Ottenstadion",
+    "year": 2014,
+    "games": [
+     "1920 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2014 (P576)"
+   },
+   {
+    "name": "National Stadium (Tokyo)",
+    "year": 2015,
+    "games": [
+     "1964 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2015 (P576)"
+   },
+   {
+    "name": "Radstadion",
+    "year": 2015,
+    "games": [
+     "1972 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2015 (P576)"
+   },
+   {
+    "name": "Los Angeles Memorial Sports Arena",
+    "year": 2016,
+    "games": [
+     "1984 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2016 (P576)"
+   },
+   {
+    "name": "Palais de Glace d'Anvers",
+    "year": 2016,
+    "games": [
+     "1920 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2016 (P576)"
+   },
+   {
+    "name": "Sydney Entertainment Centre",
+    "year": 2016,
+    "games": [
+     "2000 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2016 (P576)"
+   },
+   {
+    "name": "Young Pioneers Stadium",
+    "year": 2016,
+    "games": [
+     "1980 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2016 (P576)"
+   },
+   {
+    "name": "CIG de Malley",
+    "year": 2017,
+    "games": [
+     "2020 Youth Winter"
+    ],
+    "evidence": "It was demolished in April 2017 to be replaced by the Vaudoise Aréna which opened in September 2019."
+   },
+   {
+    "name": "Daegu Civic Stadium",
+    "year": 2017,
+    "games": [
+     "1988 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2017 (P576)"
+   },
+   {
+    "name": "Georgia Dome",
+    "year": 2017,
+    "games": [
+     "1996 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2017 (P576)"
+   },
+   {
+    "name": "Jordal Amfi (1951)",
+    "year": 2017,
+    "games": [
+     "1952 Winter"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2017 (P576)"
+   },
+   {
+    "name": "White Hart Lane",
+    "year": 2017,
+    "games": [
+     "1948 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2017 (P576)"
+   },
+   {
+    "name": "Volleyballhalle",
+    "year": 2018,
+    "games": [
+     "1972 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2018 (P576)"
+   },
+   {
+    "name": "Sydney Football Stadium (1988)",
+    "year": 2019,
+    "games": [
+     "2000 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2019 (P576)"
+   },
+   {
+    "name": "Workers' Stadium (1959)",
+    "year": 2020,
+    "games": [
+     "2008 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2020 (P576)"
+   },
+   {
+    "name": "Stampede Corral",
+    "year": 2021,
+    "games": [
+     "1988 Winter"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2021 (P576)"
+   },
+   {
+    "name": "Alexander Gomelsky Universal Sports Hall CSKA",
+    "year": 2022,
+    "games": [
+     "1980 Summer"
+    ],
+    "evidence": "The arena was demolished in early 2022."
+   },
+   {
+    "name": "Future Arena",
+    "year": 2022,
+    "games": [
+     "2016 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2022 (P576)"
+   },
+   {
+    "name": "Hellinikon Fencing Hall",
+    "year": 2022,
+    "games": [
+     "2004 Summer"
+    ],
+    "evidence": "It was demolished in 2022."
+   },
+   {
+    "name": "Hellinikon Olympic Arena",
+    "year": 2022,
+    "games": [
+     "2004 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2022 (P576)"
+   },
+   {
+    "name": "Hellinikon Olympic Complex",
+    "year": 2022,
+    "games": [
+     "2004 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2022 (P576)"
+   },
+   {
+    "name": "Luzhniki Palace of Sports",
+    "year": 2023,
+    "games": [
+     "1980 Summer"
+    ],
+    "evidence": "Demolition of the arena began in December 2023, which surprised some residents who did not expect that the reconstruction of the building meant its complete demolition."
+   },
+   {
+    "name": "Tokyo Tatsumi International Swimming Center",
+    "year": 2023,
+    "games": [
+     "2020 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2023 (P576)"
+   },
+   {
+    "name": "Montreal Forum",
+    "year": 2024,
+    "games": [
+     "1976 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2024 (P576)"
+   },
+   {
+    "name": "Robert F. Kennedy Memorial Stadium",
+    "year": 2024,
+    "games": [
+     "1996 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2024 (P576)"
+   },
+   {
+    "name": "La Romareda",
+    "year": 2025,
+    "games": [
+     "1992 Summer"
+    ],
+    "evidence": "Wikidata: dissolved, abolished or demolished date 2025 (P576)"
+   },
+   {
+    "name": "Dauphine (ski jump hill)",
+    "year": null,
+    "games": [
+     "1968 Winter"
+    ],
+    "evidence": "Wikidata: instance of destroyed building or structure"
+   },
+   {
+    "name": "Sydney Convention and Exhibition Centre",
+    "year": null,
+    "games": [
+     "2000 Summer"
+    ],
+    "evidence": "Wikidata: instance of destroyed building or structure"
+   }
+  ]
+ },
+ "temporary": {
+  "n": 16,
+  "list": [
+   {
+    "name": "Olympic Sports Park Swim Stadium",
+    "games": [
+     "1928 Summer"
+    ],
+    "evidence": "Wikidata: opened 1928, demolished or dissolved 1929 (P1619, P576)"
+   },
+   {
+    "name": "Cesano Infantry School Range",
+    "games": [
+     "1960 Summer"
+    ],
+    "evidence": "The Cesano Infantry Shooting Range was a temporary firing range set up by the Italian Army for the infantry off the Via Cassia."
+   },
+   {
+    "name": "Lazio Pigeon Shooting Stand",
+    "games": [
+     "1960 Summer"
+    ],
+    "evidence": "The Lazio Pigeon Shooting Stand was a temporary firing range built near the Olympic village in Rome."
+   },
+   {
+    "name": "Hachioji Velodrome",
+    "games": [
+     "1964 Summer"
+    ],
+    "evidence": "Hachioji Velodrome (八王子自転車競技場, Hachiōji Jitenshakyōgijō) was a temporary velodrome located in the Hachiōji, Tokyo area."
+   },
+   {
+    "name": "Olympic Stadium (Grenoble)",
+    "games": [
+     "1968 Winter"
+    ],
+    "evidence": "Wikidata: opened 1968, demolished or dissolved 1968 (P1619, P576)"
+   },
+   {
+    "name": "Hockeyanlage",
+    "games": [
+     "1972 Summer"
+    ],
+    "evidence": "The Hockeyanlage was a temporary field hockey venue located at Olympiapark in Munich, Germany."
+   },
+   {
+    "name": "Camp Olímpic de Tir amb Arc",
+    "games": [
+     "1992 Summer"
+    ],
+    "evidence": "The Camp Olímpic de Tir amb Arc (English: Olympic Archery Field) was a temporary venue located in Barcelona."
+   },
+   {
+    "name": "Théâtre des Cérémonies",
+    "games": [
+     "1992 Winter"
+    ],
+    "evidence": "Wikidata: instance of temporary sports venue"
+   },
+   {
+    "name": "Laoshan Bicycle Moto Cross (BMX) Venue",
+    "games": [
+     "2008 Summer"
+    ],
+    "evidence": "The Laoshan Bicycle Moto Cross (BMX) (simplified Chinese: 老山小轮车赛场; traditional Chinese: 老山小輪車賽場; pinyin: Lǎoshān Xiǎolúnchē Sàichǎng) was one of 9 temporary venues used for the 2008 Summer Olympics."
+   },
+   {
+    "name": "Olympic Green Archery Field",
+    "games": [
+     "2008 Summer"
+    ],
+    "evidence": "The Olympic Green Archery Field (simplified Chinese: 北京奥林匹克公园射箭场; traditional Chinese: 北京奧林匹克公園射箭場; pinyin: Běijīng Àolínpǐkè Gōngyuán Shèjiànchǎng) was one of nine temporary venues for the 2008 Summer Olympics."
+   },
+   {
+    "name": "Olympic Green Hockey Field",
+    "games": [
+     "2008 Summer"
+    ],
+    "evidence": "The Olympic Green Hockey Field (simplified Chinese: 北京奥林匹克公园曲棍球场; traditional Chinese: 北京奧林匹克公園曲棍球場; pinyin: Běijīng Àolínpǐkè Gōngyuán Qūgùnqiú Chǎng) was one of nine temporary venues used for the 2008 Summer Olympics."
+   },
+   {
+    "name": "Basketball Arena (London)",
+    "games": [
+     "2012 Summer"
+    ],
+    "evidence": "Wikidata: opened 2010, demolished or dissolved 2013 (P1619, P576)"
+   },
+   {
+    "name": "Copacabana Stadium",
+    "games": [
+     "2016 Summer"
+    ],
+    "evidence": "Copacabana Stadium, also known as the Beach Volleyball Arena (Portuguese: Arena de Vôlei de Praia), was a temporary stadium located on Copacabana beach, in Rio de Janeiro, Brazil, that hosted the beach volleyball competition of the 2016 Summer Olympics."
+   },
+   {
+    "name": "Deodoro Stadium",
+    "games": [
+     "2016 Summer"
+    ],
+    "evidence": "Deodoro Stadium was a temporary stadium at Deodoro Modern Pentathlon Park in Rio de Janeiro, Brazil."
+   },
+   {
+    "name": "Pyeongchang Olympic Stadium",
+    "games": [
+     "2018 Winter"
+    ],
+    "evidence": "Wikidata: instance of temporary sports venue"
+   },
+   {
+    "name": "Grand Palais Éphémère",
+    "games": [
+     "2024 Summer"
+    ],
+    "evidence": "Wikidata: instance of temporary structure"
+   }
+  ]
+ },
+ "fate_games": [
+  {
+   "key": "1920 Summer",
+   "built": 11,
+   "known": 9,
+   "gone": 6,
+   "gone_pct_known": 66.67,
+   "in_use": 3
+  },
+  {
+   "key": "1948 Summer",
+   "built": 19,
+   "known": 14,
+   "gone": 9,
+   "gone_pct_known": 64.29,
+   "in_use": 5
+  },
+  {
+   "key": "1996 Summer",
+   "built": 23,
+   "known": 14,
+   "gone": 8,
+   "gone_pct_known": 57.14,
+   "in_use": 6
+  },
+  {
+   "key": "1972 Summer",
+   "built": 23,
+   "known": 13,
+   "gone": 5,
+   "gone_pct_known": 38.46,
+   "in_use": 8
+  },
+  {
+   "key": "1980 Summer",
+   "built": 26,
+   "known": 19,
+   "gone": 6,
+   "gone_pct_known": 31.58,
+   "in_use": 13
+  },
+  {
+   "key": "2008 Summer",
+   "built": 35,
+   "known": 18,
+   "gone": 4,
+   "gone_pct_known": 22.22,
+   "in_use": 13
+  },
+  {
+   "key": "1952 Winter",
+   "built": 9,
+   "known": 6,
+   "gone": 1,
+   "gone_pct_known": 16.67,
+   "in_use": 5
+  },
+  {
+   "key": "2018 Winter",
+   "built": 11,
+   "known": 7,
+   "gone": 1,
+   "gone_pct_known": 14.29,
+   "in_use": 6
+  },
+  {
+   "key": "1998 Winter",
+   "built": 9,
+   "known": 6,
+   "gone": 0,
+   "gone_pct_known": 0.0,
+   "in_use": 6
+  }
+ ],
+ "continents": {
+  "rows": [
+   {
+    "region": "Europe",
+    "summer": 17,
+    "winter": 15,
+    "youth": 3,
+    "planned": 1
+   },
+   {
+    "region": "North America",
+    "summer": 6,
+    "winter": 6,
+    "youth": 0,
+    "planned": 1
+   },
+   {
+    "region": "Asia",
+    "summer": 4,
+    "winter": 4,
+    "youth": 3,
+    "planned": 0
+   },
+   {
+    "region": "Oceania",
+    "summer": 2,
+    "winter": 0,
+    "youth": 0,
+    "planned": 1
+   },
+   {
+    "region": "South America",
+    "summer": 1,
+    "winter": 0,
+    "youth": 1,
+    "planned": 0
+   },
+   {
+    "region": "Africa",
+    "summer": 0,
+    "winter": 0,
+    "youth": 0,
+    "planned": 1
+   }
+  ],
+  "europe_pct": 58.18,
+  "europe_summer": 17,
+  "europe_winter": 15,
+  "na_summer": 6,
+  "na_winter": 6,
+  "asia_summer": 4,
+  "asia_winter": 4,
+  "oce_summer": 2,
+  "sa_summer": 1,
+  "africa_main": 0,
+  "southern_winter": 0,
+  "countries": 23,
+  "us_games": 8,
+  "cities_repeat": [
+   "Athens",
+   "Beijing",
+   "Innsbruck",
+   "Lake Placid",
+   "London",
+   "Los Angeles",
+   "Paris",
+   "St. Moritz",
+   "Tokyo"
+  ]
+ },
+ "ex": {
+  "los_angeles_memorial_coliseum": {
+   "name": "Los Angeles Memorial Coliseum",
+   "games": [
+    "1932 Summer",
+    "1984 Summer",
+    "2028 Summer"
+   ],
+   "fate": "unknown",
+   "evidence": "",
+   "capacity": 77500.0,
+   "kind": "built"
+  },
+  "panathenaic_stadium": {
+   "name": "Panathenaic Stadium",
+   "games": [
+    "1896 Summer",
+    "2004 Summer"
+   ],
+   "fate": "unknown",
+   "evidence": "",
+   "capacity": 80000.0,
+   "kind": "built"
+  },
+  "white_city_stadium": {
+   "name": "White City Stadium",
+   "games": [
+    "1908 Summer"
+   ],
+   "fate": "demolished",
+   "evidence": "Wikidata: dissolved, abolished or demolished date 1985 (P576)",
+   "capacity": 93000.0,
+   "kind": "built"
+  },
+  "wembley_stadium_1923": {
+   "name": "Wembley Stadium (1923)",
+   "games": [
+    "1948 Summer"
+   ],
+   "fate": "demolished",
+   "evidence": "Wikidata: dissolved, abolished or demolished date 2002 (P576)",
+   "capacity": 82000.0,
+   "kind": "built"
+  },
+  "basketball_arena_london": {
+   "name": "Basketball Arena (London)",
+   "games": [
+    "2012 Summer"
+   ],
+   "fate": "temporary",
+   "evidence": "Wikidata: opened 2010, demolished or dissolved 2013 (P1619, P576)",
+   "capacity": 12000.0,
+   "kind": "built"
+  },
+  "grand_palais_ephemere": {
+   "name": "Grand Palais Éphémère",
+   "games": [
+    "2024 Summer"
+   ],
+   "fate": "temporary",
+   "evidence": "Wikidata: instance of temporary structure",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "herndon_stadium": {
+   "name": "Herndon Stadium",
+   "games": [
+    "1996 Summer"
+   ],
+   "fate": "closed",
+   "evidence": "Alonzo Herndon Stadium, named for Alonzo Herndon, is an abandoned 15,011-seat stadium near the campus of Morris Brown College in Atlanta, Georgia, United States.",
+   "capacity": 15011.0,
+   "kind": "built"
+  },
+  "cesana_pariol": {
+   "name": "Cesana Pariol",
+   "games": [
+    "2006 Winter"
+   ],
+   "fate": "closed",
+   "evidence": "The track was closed in 2011 and has been abandoned since then.",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "sarajevo_olympic_bobsleigh_and_luge_track": {
+   "name": "Sarajevo Olympic Bobsleigh and Luge Track",
+   "games": [
+    "1984 Winter"
+   ],
+   "fate": "closed",
+   "evidence": "Wikidata: closing date 1992 (P3999)",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "carioca_arena_2": {
+   "name": "Carioca Arena 2",
+   "games": [
+    "2016 Summer"
+   ],
+   "fate": "converted",
+   "evidence": "The arena has since been converted into a branch of the Federal Institute of Education, Science and Technology.",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "igman_olympic_jumps": {
+   "name": "Igman Olympic Jumps",
+   "games": [
+    "1984 Winter"
+   ],
+   "fate": "closed",
+   "evidence": "Igman Olympic Jumps, also known as Malo Polje, is a defunct ski jumping hill on the mountain of Igman in Ilidža, Sarajevo, Bosnia and Herzegovina.",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "pyeongchang_olympic_stadium": {
+   "name": "Pyeongchang Olympic Stadium",
+   "games": [
+    "2018 Winter"
+   ],
+   "fate": "temporary",
+   "evidence": "Wikidata: instance of temporary sports venue",
+   "capacity": 35000.0,
+   "kind": "built"
+  },
+  "olympic_stadium_grenoble": {
+   "name": "Olympic Stadium (Grenoble)",
+   "games": [
+    "1968 Winter"
+   ],
+   "fate": "temporary",
+   "evidence": "Wikidata: opened 1968, demolished or dissolved 1968 (P1619, P576)",
+   "capacity": 60000.0,
+   "kind": "built"
+  },
+  "national_stadium_tokyo": {
+   "name": "National Stadium (Tokyo)",
+   "games": [
+    "1964 Summer"
+   ],
+   "fate": "demolished",
+   "evidence": "Wikidata: dissolved, abolished or demolished date 2015 (P576)",
+   "capacity": 48000.0,
+   "kind": "built"
+  },
+  "centennial_olympic_stadium": {
+   "name": "Centennial Olympic Stadium",
+   "games": [
+    "1996 Summer"
+   ],
+   "fate": "closed",
+   "evidence": "Wikidata: closing date 1996 (P3999)",
+   "capacity": 85000.0,
+   "kind": "built"
+  },
+  "copacabana_stadium": {
+   "name": "Copacabana Stadium",
+   "games": [
+    "2016 Summer"
+   ],
+   "fate": "temporary",
+   "evidence": "Copacabana Stadium, also known as the Beach Volleyball Arena (Portuguese: Arena de Vôlei de Praia), was a temporary stadium located on Copacabana beach, in Rio de Janeiro, Brazil, that hosted the beach volleyball competition of the 2016 Summer Olympics.",
+   "capacity": NaN,
+   "kind": "built"
+  },
+  "hellinikon_fencing_hall": {
+   "name": "Hellinikon Fencing Hall",
+   "games": [
+    "2004 Summer"
+   ],
+   "fate": "demolished",
+   "evidence": "It was demolished in 2022.",
+   "capacity": 5000.0,
+   "kind": "built"
+  },
+  "teahupoʻo": {
+   "name": "Teahupoʻo",
+   "games": [
+    "2024 Summer"
+   ],
+   "fate": "",
+   "evidence": "",
+   "capacity": NaN,
+   "kind": "area"
+  },
+  "stockholm_olympic_stadium": {
+   "name": "Stockholm Olympic Stadium",
+   "games": [
+    "1912 Summer",
+    "1956 Summer"
+   ],
+   "fate": "unknown",
+   "evidence": "",
+   "capacity": 14500.0,
+   "kind": "built"
+  }
+ },
+ "meta": {
+  "page": "https://maps.tristanhotham.com/olympic-venues/",
+  "repo": "https://github.com/Tristan-Hotham/olympic-venues",
+  "doi": "10.5281/zenodo.23878614",
+  "blog": "https://blog.tristanhotham.com/2026/10/31/olympic-venues/",
+  "slug": "olympic-venues"
+ }
+}
